@@ -1,0 +1,30 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+import pageCss from "../../assets/page.css?url";
+---
+<SiteLayout title="research :: library">
+	<link rel="stylesheet" href={pageCss} />
+	<style>
+		.sect{margin-top:26px}
+		.vflag{color:#5a5;margin-left:4px}
+		.thesis{color:#bbb}
+		.phdoc{max-height:480px;overflow:auto;padding-right:10px}
+		.phdoc .ph{color:#c84;margin:.9em 0 .3em;font-size:.95em}
+		h3.ph{font-size:1.05em}
+		.phdoc p,.phdoc li{color:#aaa;line-height:1.5}
+		.phdoc ul.ph{margin:.3em 0 .6em 1.2em}
+		.phdoc blockquote.ph{border-left:2px solid #444;margin:.5em 0;padding-left:12px;color:#888}
+	</style>
+	<main class="lib">
+<div class="wrap">
+<div class="zone">
+	<div class="zone-title">RESEARCH :: ARCH REP READING NOTES</div>
+	<div class="zone-sub"><span id="lib-count"></span> &nbsp; <a href="/library/">&lt; books</a> · <a href="/refs/">&lt; refs</a> · <a href="/philosophy/">&lt; philosophy</a></div>
+	<div style="margin:10px 0"><input id="rs-filter" placeholder="/ filter — title, author, venue" style="width:100%;background:#111;color:#ccc;border:1px solid #333;padding:6px 10px;font:inherit"></div>
+	<label style="font-size:.8em;color:#888;cursor:pointer"><input type="checkbox" onchange="onlyVerified=this.checked;render()"> only verified</label>
+	<div id="library" style="margin-top:10px"></div>
+</div>
+</div>
+	</main>
+	<script is:inline src="/assets/research-page.js"></script>
+</SiteLayout>
