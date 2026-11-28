@@ -10,6 +10,7 @@ image: "/assets/covers-multi/41-by-his-bootstraps.jpg"
 
 
 
+
 **Author:** Robert A. Heinlein | **Year:** 1941 | **Series:** Standalone
 
 ## Synopsis

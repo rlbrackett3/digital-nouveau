@@ -10,6 +10,7 @@ image: "/assets/covers-multi/83-a-desolation-called-peace.jpg"
 
 
 
+
 **Author:** Arkady Martine | **Year:** 2021 | **Series:** Teixcalaan Series #2
 
 ## Synopsis

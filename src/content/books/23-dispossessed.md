@@ -10,6 +10,7 @@ image: "/assets/covers-multi/23-dispossessed.jpg"
 
 
 
+
 **Author:** Ursula K. Le Guin | **Year:** 1974 | **Series:** Hainish Cycle
 
 ## Synopsis
@@ -103,3 +104,13 @@ The narrative interweaves two timelines: Shevek's present journey and flashbacks
 - Blog cross-reference: Le Guin's "complementary anarchy" resonates with DRA Lab's emphasis on co-equal aesthetics/performance.
 - The novel was Le Guin's most explicit political work — a sustained meditation on the costs and possibilities of living without a state.
 - Blog note: The novel's structure — two timelines interwoven — is itself a kind of temporal architecture. The reader experiences the General Temporal Theory through reading, not just through Shevek's theory.
+
+## Bibliography
+
+> Le Guin, Ursula K. *The Dispossessed*. Harper & Row, 1974. ISBN 0575016787 · [Open Library work](https://openlibrary.org/works/OL59863W)
+>
+>
+> US first edition (Harper & Row) carries no ISBN. The ISBN above is the 1974 UK first edition, Victor Gollancz (London), recorded whole-title as "The dispossessed" — the two first editions are named separately rather than merged.
+
+**Verified:** 2026-11-28 via Open Library edition record /books/OL58812494M (Harper & Row, 1974, 358 pp, whole-title match) plus ISBN record 0575016787 (/books/OL18548337M, Gollancz, London, 1974, 319 pp, subtitle "a novel"); work OL59863W first_publish_year 1974.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 6979680, the Orion Publishing Group 1999 edition (9781857988826) — a much later UK edition, not a 1974 jacket. See `assets/covers/23-dispossessed.jpg`.

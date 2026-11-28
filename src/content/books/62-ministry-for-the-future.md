@@ -10,6 +10,7 @@ image: "/assets/covers-multi/62-ministry-for-the-future.jpg"
 
 
 
+
 ## Synopsis
 
 The novel opens with a heat wave that kills millions in India — a climate catastrophe that serves as the catalyst for global action. In response, a new UN agency is created: the Ministry for the Future, tasked with representing the interests of future generations in current policy decisions. Led by Mary Murphy, a former diplomat, the Ministry navigates the complex political, economic, and technological landscape of a world on the brink of climate collapse.

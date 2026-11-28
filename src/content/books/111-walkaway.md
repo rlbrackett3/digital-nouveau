@@ -10,6 +10,7 @@ image: "/assets/covers-multi/111-walkaway.jpg"
 
 
 
+
 **Author:** Cory Doctorow | **Year:** 2017 | **Setting:** A near-future Earth of climate-racked cities and surveillance oligarchy — "Default" — ringed by improvised green communities in its interstices, and, eventually, the cloud tops of Venus
 
 ## Synopsis
@@ -75,3 +76,10 @@ Walkaway is the corpus's working draft of post-scarcity building practice: fabri
 > The novel's premise in one line: people walk away from "non-work," from surveillance and control by a brutal, rich oligarchical elite — because 3D printers and scavenger bots have made Default unnecessary for food, clothing, and shelter. (author's synopsis, condensed)
 
 > The first human upload succeeds in a walkaway research community — and the oligarchy's drones destroy the site within days; immortality, like shelter, was not meant to be open source. (paraphrase of the novel's turning point)
+
+## Bibliography
+
+> Doctorow, Cory. *Walkaway*. Head of Zeus, 2017. ISBN 9781786693051 · [Open Library work](https://openlibrary.org/works/OL17801248W)
+>
+> UK first edition (Apr 25, 2017); Open Library first_publish_year 2017 confirms the stamped year. The US Tor edition followed in 2018 as *Walkaway: A Novel* (9780765392770). Held cover md5-matches Open Library scan id 8458597.
+**Cover:** Edition scan via Open Library

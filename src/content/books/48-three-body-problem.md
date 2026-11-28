@@ -10,6 +10,7 @@ image: "/assets/covers-multi/48-three-body-problem.jpg"
 
 
 
+
 **Author:** Liu Cixin | **Year:** 2008 (CN) / 2014 (EN) | **Series:** Remembrance of Earth's Past #1
 
 ## Synopsis

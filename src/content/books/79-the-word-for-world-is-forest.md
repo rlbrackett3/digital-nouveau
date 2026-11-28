@@ -10,6 +10,7 @@ image: "/assets/covers-multi/79-the-word-for-world-is-forest.jpg"
 
 
 
+
 **Author:** Ursula K. Le Guin | **Year:** 1972 (novella in *Again, Dangerous Visions*), 1976 (expanded novel) | **Setting:** World 41, known to its native inhabitants as Athshe and to human colonists as "New Tahiti"; a forested planet in the Hainish Cycle; also references to Earth ("Terra"), now completely denuded of trees
 
 ## Synopsis

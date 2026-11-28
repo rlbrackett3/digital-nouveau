@@ -10,6 +10,7 @@ image: "/assets/covers-multi/69-dhalgren.jpg"
 
 
 
+
 **Author:** Samuel R. Delany | **Year:** 1975 | **Original Publisher:** Bantam Books
 
 ## Synopsis

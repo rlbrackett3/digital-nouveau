@@ -10,6 +10,7 @@ image: "/assets/covers-multi/98-leviathan-wakes.jpg"
 
 
 
+
 **Author:** James S.A. Corey | **Year:** 2011 (Orbit, June 15) | **Setting:** The inner Solar System as a built gradient — Ceres Station and the Belt's rock-hollowed towns, Eros Station, Martian warships, the ice haulers running Saturn's rings — plus one object on Phoebe that was never built by anyone here
 
 ## Synopsis

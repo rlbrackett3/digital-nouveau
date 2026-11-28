@@ -9,6 +9,7 @@ image: "/assets/covers-multi/118-the-big-sheep.jpg"
 # The Big Sheep
 
 
+
 **Author:** Robert Kroese | **Year:** 2016 | **Setting:** Los Angeles, 2039 — eleven years after "the Collapse," the city bifurcated between the incorporated core and the walled-off Disincorporated Zone (DZ)
 
 ## Synopsis
@@ -57,3 +58,10 @@ The Big Sheep is lightweight as prose but precise as a diagram: it draws the one
 > Keane prefers "phenomenological inquisitor" to the mundane "private investigator." (paraphrase of the recurring gag — detection as a claimed discipline, not a trade)
 
 > The government saved the city by walling off a section and disowning it: infrastructure as amputation, the wall as resignation letter. (paraphrase of the Collapse backstory)
+
+## Bibliography
+
+> Kroese, Robert. *The Big Sheep*. Thomas Dunne Books / St. Martin's Press, 2016. ISBN 9781250088444 · [Open Library work](https://openlibrary.org/works/OL20033741W)
+>
+> First edition (308 pp); Open Library first_publish_year 2016 confirms the stamped year. Open Library holds no scan for either edition of this title, so the held image cannot be matched to a real jacket (see cover note).
+**Cover:** US trade jacket (neon maze-sheep design, "author of Starship Grifters" credential line), sourced via Bing image search → Goodreads CDN; vision-verified title/subtitle/author. Replaces the earlier SDXL mock-up (2026-11-28)

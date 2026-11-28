@@ -10,6 +10,7 @@ image: "/assets/covers-multi/08-diamond-age.jpg"
 
 
 
+
 **Author:** Neal Stephenson | **Year:** 1995 | **Series:** Standalone
 
 ## Synopsis
@@ -103,3 +104,10 @@ The dual-use nature of nanotechnology as a design ethics problem. The same techn
 - The Primer's adaptive education was discussed as one of the most sophisticated models of educational design in SF.
 - The phyles concept was identified as a rich source of cultural design theory — how aesthetics organize social life.
 - The novel's treatment of post-scarcity was seen as both optimistic (abundance) and pessimistic (fragmentation).
+
+## Bibliography
+
+> Stephenson, Neal. *The Diamond Age*. Bantam Books, 1995. ISBN 0553096095 · [Open Library work](https://openlibrary.org/works/OL38499W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/0553096095).
+**Cover:** Edition scan via Open Library

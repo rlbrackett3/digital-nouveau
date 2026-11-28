@@ -10,6 +10,7 @@ image: "/assets/covers-multi/30-maddaddam.jpg"
 
 
 
+
 ## Synopsis
 
 The final volume of Atwood's MaddAddam trilogy picks up after the events of The Year of the Flood and Oryx and Crake. Years after the pandemic, a collection of survivors lives in a fortified compound called the Salvaged People, while the Crakers — Crake's engineered replacement species — roam the surrounding landscape.

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/17-idoru.jpg"
 
 
 
+
 **Author:** William Gibson | **Year:** 1996 | **Series:** Bridge #1 | **Setting:** Near-future Japan and USA
 
 ## Synopsis
@@ -138,3 +139,13 @@ The plot weaves between Japanese pop culture, American corporate intrigue, and t
 - The concept of the "virtual idol" as a distinct cultural form — Gibson's prescience regarding holographic performers and AI-generated entertainment.
 - Blog notes: The idoru concept has been validated by real-world developments — virtual YouTubers, holographic concerts, and AI-generated music confirm Gibson's vision of a media-saturated future.
 - The novel's exploration of parasocial relationships between audiences and digital entities is more relevant than ever in the age of social media influencers and AI companions.
+
+## Bibliography
+
+> Gibson, William. *Idoru*. G.P. Putnam's Sons, 1996. ISBN 0399141308 · [Open Library work](https://openlibrary.org/works/OL27255W)
+>
+>
+> US first edition. UK Victor Gollancz 1996; Berkley paperback 1997, ISBN 9780425158647.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 0399141308 (/books/OL980810M, G.P. Putnam's Sons, 1996, 292 pp, whole-title match); work OL27255W first_publish_year 1996.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 3850651 on the cited Putnam 1996 record — entry edition and jacket agree. See `assets/covers/17-idoru.jpg`.

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/68-gideon-the-ninth.jpg"
 
 
 
+
 **Author:** Tamsyn Muir | **Year:** 2019 | **Series:** The Locked Tomb #1
 
 ## Synopsis

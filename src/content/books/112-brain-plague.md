@@ -10,6 +10,7 @@ image: "/assets/covers-multi/112-brain-plague.jpg"
 
 
 
+
 **Author:** Joan Slonczewski | **Year:** 2000 (assignment year 1983 is incorrect — first edition Tor, 2000) | **Setting:** Iridis, capital of the planet Valedon, in Slonczewski's far-future Fold civilization — and, lining the ventricles of one artist's brain, a city of over a million microscopic persons
 
 ## Synopsis
@@ -76,3 +77,10 @@ Brain Plague gives design research a literal model of the building as inhabited 
 > "Will they raise human creativity to unimagined heights — or will they destroy humanity with their addictive power?" — Slonczewski's own framing of the novel's question
 
 > The Eleutherians speak to Chrys "in the voices of Old Testament supplicants praying to their god" — until observation of her actual behavior starts a slow reformation. (paraphrase, after the Publishers Weekly account)
+
+## Bibliography
+
+> Slonczewski, Joan. *Brain Plague*. Tor, 2000. ISBN 9780312867188 · [Open Library work](https://openlibrary.org/works/OL1882188W)
+>
+> Elysium Cycle. Open Library first_publish_year 2000 (Tor, 384 pp) confirms this page's correction of the assignment's stated 1983. Held cover md5-matches Open Library scan id 182976.
+**Cover:** Edition scan via Open Library

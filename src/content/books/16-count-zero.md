@@ -10,6 +10,7 @@ image: "/assets/covers-multi/16-count-zero.jpg"
 
 
 
+
 **Author:** William Gibson | **Year:** 1986 | **Series:** Sprawl #2 | **Setting:** 2013-2014
 
 ## Synopsis
@@ -122,3 +123,13 @@ The convergence: the AI twins orchestrate Bobby, Winfred, and the Fixer to free 
 - Blog cross-reference: Gibson's "agency in networks" concept is discussed across his oeuvre, with Count Zero representing the transitional phase between cyberspace-era cyberpunk and AI-era narratives.
 - The Sprawl trilogy is identified as foundational cyberpunk — the movement's founding text alongside Neuromancer.
 - Blog notes: The count zero concept — being unconnected in an increasingly networked world — resonates with contemporary discussions of digital minimalism, the right to offline existence, and privacy.
+
+## Bibliography
+
+> Gibson, William. *Count Zero*. Arbor House, 1986. ISBN 087795769X · [Open Library work](https://openlibrary.org/works/OL27256W)
+>
+>
+> US first edition. The UK edition appeared the same year from Victor Gollancz, ISBN 0575036966.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 087795769X (/books/OL2546755M, Arbor House, 1986, whole-title match); work OL27256W first_publish_year 1986.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 284322, the Ace Books 2006 paperback (0441013678) — a later US edition, not the 1986 Arbor House first. See `assets/covers/16-count-zero.jpg`.

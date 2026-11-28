@@ -10,6 +10,7 @@ image: "/assets/covers-multi/58-stand-on-zanzibar.jpg"
 
 
 
+
 ## Synopsis
 
 Set in 2010 — written in 1968 — Stand on Zanzibar envisions a world where the global population has exploded to nine billion. Megalopolises have swallowed entire continents. The world is governed not by nation-states but by multinational corporations that have rendered governments obsolete. The novel follows multiple narrative threads converging on a single event: the wedding of a Japanese multinational heir to an American heiress, staged on the tiny island of Zanzibar.

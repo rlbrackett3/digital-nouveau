@@ -10,6 +10,7 @@ image: "/assets/covers-multi/21-ancillary-sword.jpg"
 
 
 
+
 **Author:** Ann Leckie | **Year:** 2014 | **Series:** Imperial Radch #2
 
 ## Synopsis
@@ -137,3 +138,13 @@ The novel's central tension is not between good and evil but between two forms o
 - The group's discussion of "layered world-building, gender-shattering pronoun comedy" from *Ancillary Justice* deepens in *Sword* as Breq encounters the political realities of empire.
 - *Ancillary Sword* is where the trilogy transitions from personal revenge story to political philosophy — the most ambitious book in the trilogy in terms of scope.
 - The concept of "machinery" as foresight infrastructure was particularly discussed in blog posts exploring predictive governance and the ethics of anticipation technology.
+
+## Bibliography
+
+> Leckie, Ann. *Ancillary Sword*. Orbit, 2014. ISBN 9780316246651 · [Open Library work](https://openlibrary.org/works/OL17062642W)
+>
+>
+> Open Library carries no 2014 US hardcover record for this title; the Orbit paperback cited is the earliest English edition with an ISBN in the stamped year. UK Orbit (Little, Brown) same year, ISBN 9781405525855.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780316246651 (/books/OL25631967M, Orbit, October 2014, 400 pp, whole-title match); work OL17062642W first_publish_year 2014.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 7422984 on the cited Orbit 2014 record — entry edition and jacket agree. See `assets/covers/21-ancillary-sword.jpg`.

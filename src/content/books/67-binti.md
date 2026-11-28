@@ -10,6 +10,7 @@ image: "/assets/covers-multi/67-binti.jpg"
 
 
 
+
 **Author:** Nnedi Okorafor | **Year:** 2015 | **Series:** Binti Novella Series #1
 
 ## Synopsis

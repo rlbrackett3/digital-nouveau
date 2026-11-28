@@ -10,6 +10,7 @@ image: "/assets/covers-multi/80-mission-of-gravity.jpg"
 
 
 
+
 **Author:** Hal Clement | **Year:** 1953 | **Original Publisher:** Doubledock (Galaxy Science Fiction)
 **Retro-Hugo:** Best Novel, 1996
 

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/22-ancillary-mercy.jpg"
 
 
 
+
 **Author:** Ann Leckie | **Year:** 2015 | **Series:** Imperial Radch #3
 
 ## Synopsis
@@ -147,3 +148,13 @@ The resolution is not a clean ending. The empire does not fall neatly; it unrave
 - Ancillary Mercy was identified as the culmination of the SkyFi group's interest in distributed consciousness, identity, and the question of what it means to be a person.
 - The novel's treatment of mercy as a governing principle was particularly discussed in blog posts exploring the relationship between ethics and governance in science fiction.
 - The group noted that Mercy's refusal of a clean resolution — the empire does not fall neatly, Breq does not achieve simple victory — is one of its greatest strengths. It is science fiction that trusts its readers to live with ambiguity.
+
+## Bibliography
+
+> Leckie, Ann. *Ancillary Mercy*. Orbit, 2015. ISBN 9780316246682 · [Open Library work](https://openlibrary.org/works/OL17358701W)
+>
+>
+> US edition. The UK edition is Orbit, 2015, ISBN 9780356502427.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780316246682 (/books/OL27194297M, Orbit, 2015, whole-title match); work OL17358701W first_publish_year 2015.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 7436540, the UK Orbit 2015 paperback (9780356502427) — same year, UK jacket. See `assets/covers/22-ancillary-mercy.jpg`.

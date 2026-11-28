@@ -10,6 +10,7 @@ image: "/assets/covers-multi/115-three-moments-of-an-explosion.jpg"
 
 
 
+
 **Author:** China Miéville | **Year:** 2015 (collection, 28 stories) | **Setting:** Mostly London and the English periphery — a city skyline of floating icebergs, a council estate visited by burning deer, a farmhouse at the edge of a falling cliff, a trench spreading across a blighted world
 
 ## Synopsis
@@ -61,3 +62,10 @@ As a corpus node, Three Moments of an Explosion is the vault's **scenario drawer
 > "Moves effortlessly among realism, fantasy, and surrealism… the world is not just strange, but stranger than we can ever really comprehend." — Publishers Weekly (starred; paraphrased close)
 
 > Outside her window, men run through the night shouting "Hurry!" and "We'll miss it!" — and no one knows yet what it is they must not miss. ("Estate," opening scene, paraphrased)
+
+## Bibliography
+
+> Miéville, China. *Three Moments of an Explosion*. Macmillan (UK), 2015. ISBN 9780230770188 · [Open Library work](https://openlibrary.org/works/OL20788218W)
+>
+> Story collection; UK first (May 24, 2015, 431 pp). The US Del Rey edition followed in 2016 as *Three Moments of an Explosion: Stories* (9781101884782). Held cover md5-matches Open Library scan id 10080280.
+**Cover:** Edition scan via Open Library

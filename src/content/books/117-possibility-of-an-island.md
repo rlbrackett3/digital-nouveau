@@ -10,6 +10,7 @@ image: "/assets/covers-multi/117-possibility-of-an-island.jpg"
 
 
 
+
 **Author:** Michel Houellebecq | **Year:** 2005 (French; English trans. Gavin Bowd, 2006) | **Setting:** Paris, a Spanish estate, and — two millennia later — the fenced neohuman preserves of a depopulated Andalusia, and the ash wastes beyond them
 
 ## Synopsis
@@ -60,3 +61,10 @@ The Possibility of an Island is the vault's harshest **enclave stress test**: it
 > "I would avoid thought in the same way I would avoid suffering." (Daniel25, walking toward the puddles where the ocean was)
 
 > The island of the title is not a place but a direction: a speck on a map that may not exist — the only utopia Houellebecq leaves standing because it was never built. (paraphrase of the ending)
+
+## Bibliography
+
+> Houellebecq, Michel. *The Possibility of an Island*. Trans. Gavin Bowd. Headline Review (Orion), 2006. ISBN 9780752877365 · [Open Library work](https://openlibrary.org/works/OL35687765W)
+>
+> French original *La possibilité d'une île* (Fleuve Noir, 2005) — [Open Library work](https://openlibrary.org/works/OL2286739W); first_publish_year 2005 confirms the stamped year. Held cover md5-matches the French original's Open Library scan (id 1054299), not the English jacket.
+**Cover:** Edition scan via Open Library (French original *La possibilité d'une île*, scan id 1054299)

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/65-termination-shock.jpg"
 
 
 
+
 **Author:** Neal Stephenson | **Year:** 2021 | **Series:** Standalone
 
 ## Synopsis

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/70-the-order-of-things.jpg"
 
 
 
+
 **Author:** Michel Foucault | **Year:** 1966 | **Original:** *Les Mots et les Choses: Une Archéologie des Sciences Humaines*
 
 ## Synopsis

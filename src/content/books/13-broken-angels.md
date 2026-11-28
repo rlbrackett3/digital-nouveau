@@ -10,6 +10,7 @@ image: "/assets/covers-multi/13-broken-angels.jpg"
 
 
 
+
 **Author:** Richard K. Morgan | **Year:** 2003 | **Series:** Takeshi Kovacs Trilogy #2 | **Setting:** The frontier planet Sanction IV, 30 years after the events of *Altered Carbon*
 
 ## Expanded Synopsis
@@ -174,3 +175,13 @@ The SkyFi book club (Digital Nouveau) lists *Broken Angels* as a core recommenda
 - **The trilogy as spatial narrative:** The book club has begun analyzing the Takeshi Kovacs trilogy as a **spatial progression**: Bay City (urban, confined, vertical) → Sanction IV (frontier, open, territorial) → Harlan's World (ocean planet, extreme inequality, orbital). This progression mirrors Kovacs' own journey from detective to soldier to revolutionary, with each spatial context reflecting a different relationship to power, identity, and agency.
 
 - **The Martian civilisation as architectural precedent:** The Martians' galactic-scale infrastructure — orbitals, portals, automated defense systems — represents a form of **civilizational architecture** that operates on timescales far beyond human experience. The book club has identified this as a model for thinking about long-term spatial planning and the responsibilities of civilizations that know they will not endure forever.
+
+## Bibliography
+
+> Morgan, Richard K. *Broken Angels*. Victor Gollancz, 2003. ISBN 9780575073234 · [Open Library work](https://openlibrary.org/works/OL5730139W)
+>
+>
+> UK first edition. The US first edition is Del Rey/Ballantine, 2004, ISBN 0345457714 — named, not substituted.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780575073234 (/books/OL7878667M, Gollancz hardcover, 20 March 2003, whole-title match); work OL5730139W first_publish_year 2003.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 210814, which sits on the US Del Rey 2004 record (0345457714), not on the Gollancz first edition cited above. See `assets/covers/13-broken-angels.jpg`.

@@ -9,6 +9,7 @@ image: "/assets/covers-multi/18-peripheral.jpg"
 # The Peripheral 
 
 
+
 **Author:** William Gibson | **Year:** 2014 | **Series:** Jackpot #1
 
 ## Synopsis
@@ -209,3 +210,13 @@ image: "/assets/covers-multi/18-peripheral.jpg"
 - The novel's treatment of the Jackpot as an ambiguous catastrophe (rather than a specific event) is a deliberate narrative choice that shifts focus from cause to consequence — a design approach that resonates with architectural thinking about resilience and adaptation.
 - The parallel between Gibson's depowered Britain and contemporary concerns about infrastructure decay, climate change, and economic inequality makes the novel strikingly relevant to present-day design challenges.
 - The novel's exploration of AI consciousness through Eunice anticipates the current discourse on artificial general intelligence — Gibson was writing about genuine AI agency decades before it became a mainstream concern.
+
+## Bibliography
+
+> Gibson, William. *The Peripheral*. G.P. Putnam's Sons, 2014. ISBN 9780399158445 · [Open Library work](https://openlibrary.org/works/OL17268037W)
+>
+>
+> US first edition. The UK edition is Viking/Penguin, 2014, ISBN 0670921556.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780399158445 (/books/OL27164773M, G.P. Putnam's Sons, 2014, whole-title match); work OL17268037W first_publish_year 2014.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 8787492, the UK Viking (Penguin) 2014 hardcover record (0670921556) — same year, UK jacket. See `assets/covers/18-peripheral.jpg`.

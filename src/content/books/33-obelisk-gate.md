@@ -10,6 +10,7 @@ image: "/assets/covers-multi/33-obelisk-gate.jpg"
 
 
 
+
 **Author:** N.K. Jemisin | **Year:** 2016 | **Series:** The Broken Earth Trilogy (Book 2)
 
 ## Synopsis

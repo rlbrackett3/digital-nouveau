@@ -55,6 +55,8 @@ def find_post(title,author):
 BOOKPAGES=f"{PROJ}/src/content/books"
 
 def mdify(body,comp_titles):
+    body=re.sub(r'^\s*\*\*Cover:\*\*([^\n]*?)\s*[—-]\s*see\s+`?assets/[^`\n]+`?\.?\s*$',lambda m:'**Cover:**'+m.group(1),body,flags=re.M)  # vault path tail is site-internal
+    body=re.sub(r'!\[\[[^\]]*\]\]','',body)  # strip image embeds entirely: never leave !NNN junk
     body=re.sub(r'\[\[(comparison-[a-z0-9\-]+)\|([^\]]+)\]\]',r'\2',body)
     def comp(m):
         sl=m.group(1); t=comp_titles.get(sl,"")
@@ -104,9 +106,9 @@ for f in sorted(glob.glob(f"{VAULT}/Books/*.md")):
             else: missing_covers.append(key)
     fnote=open(f,encoding='utf-8').read()
     post=find_post(fm.get("title",""),fm.get("author",""))
-    deep=bool(post) or len(body)>=DEEP_MIN
+    deep=bool(post) or len(body)>=DEEP_MIN or '## Bibliography' in body  # librarian-verified bib entries always get a page regardless of length
     href=f"/blog/{post}/" if post else (f"/books/{key}/" if deep else "")
-    if len(body)>=DEEP_MIN and not post:
+    if deep and not post:
         os.makedirs(BOOKPAGES,exist_ok=True)
         upd=re.search(r"^updated:\s*['\"]?(\d{4}-\d{2}-\d{2})",fnote,re.M)
         d=upd.group(1) if upd else "2026-01-01"
@@ -121,6 +123,7 @@ for f in sorted(glob.glob(f"{VAULT}/Books/*.md")):
         "genre":str(fm.get("genre","") or "").strip(),"rating":rt,
         "status":str(fm.get("status","") or "").split(' #')[0].strip(),
         "tags":fm.get("tags") or [],"cover":cover,"file":fn,
+        "credit":str(fm.get("cover_credit","") or "").strip(),
         "words":len(re.sub(r'\[!?\[[^\]]*\]\]|[#*|>`\-]',' ',body).split()),
         "comps":len(comp_list),"comp_list":comp_list,"bar":bar(rt),"deep":deep,"href":href,
     })

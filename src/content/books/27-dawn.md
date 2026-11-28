@@ -10,6 +10,7 @@ image: "/assets/covers-multi/27-dawn.jpg"
 
 
 
+
 **Author:** Octavia E. Butler | **Year:** 1987 | **Series:** Patternist Trilogy (Book 1)
 
 ## Synopsis
@@ -143,3 +144,13 @@ The Oankali's ooloi (the third sex) serve as genetic intermediaries, mediating b
 - The concept of "sweet breath" as a mechanism of control resonates with discussions of how design and architecture subtly shape behavior.
 - The novel's treatment of consent under existential duress raises questions that are directly relevant to urban planning and architecture: when is intervention justified, and when does it become coercion?
 - Akin is perhaps Butler's most radical creation — a being that cannot be understood through existing categories, requiring entirely new frameworks of thought.
+
+## Bibliography
+
+> Butler, Octavia E. *Dawn*. Warner Books, 1987. ISBN 0446513636 · [Open Library work](https://openlibrary.org/works/OL35628W)
+>
+>
+> US first edition (hardcover, May 1987). First paperback: Questar/Popular Library, 1988; Open Library also carries a Victor Gollancz UK hardcover dated 1988 (9780575042681).
+
+**Verified:** 2026-11-28 via Open Library ISBN record 0446513636 (/books/OL2377782M, Warner Books, 1987, whole-title match); work OL35628W first_publish_year 1987; ISFDB publication record 9246 corroborates Warner Books, May 1987, 264 pp, "First Printing: May 1987".
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 285158, the Grand Central Publishing 1989 record (9780445207790) — a later printing from the same house, not the 1987 first jacket. See `assets/covers/27-dawn.jpg`.

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/53-authority.jpg"
 
 
 
+
 **Author:** Jeff VanderMeer | **Year:** 2014 | **Series:** Southern Reach #2 | **Setting:** The Southern Reach headquarters (urban institutional environment)
 
 ## Synopsis

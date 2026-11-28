@@ -10,6 +10,7 @@ image: "/assets/covers-multi/87-the-dying-earth.jpg"
 
 
 
+
 **Author:** Jack Vance | **Year:** 1950 | **Setting:** The far-future Earth at the end of its life, under a dying red sun, billions of years from the present
 
 ## Synopsis

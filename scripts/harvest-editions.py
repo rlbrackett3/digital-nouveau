@@ -7,7 +7,7 @@ import json, os, time, hashlib, re, difflib, urllib.request, urllib.parse, sys
 
 CD   = "/root/user-files/projects/digital-nouveau"
 OUT  = f"{CD}/public/assets/covers-multi"
-DATA = f"{CD}/public/assets/data/skyfi-v9.json"
+DATA = f"{CD}/public/assets/data/skyfi-v10.json"
 LOG  = f"{CD}/harvest-editions.log"
 DONEF= f"{CD}/harvest-editions.done.json"
 MAN  = f"{OUT}/manifest.json"

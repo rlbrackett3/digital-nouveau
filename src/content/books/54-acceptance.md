@@ -10,6 +10,7 @@ image: "/assets/covers-multi/54-acceptance.jpg"
 
 
 
+
 **Author:** Jeff VanderMeer | **Year: 2014 | **Series:** Southern Reach Trilogy #3 | **Setting:** The Southern Reach headquarters and Area X
 
 ## Synopsis

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/116-lovecraft-country.jpg"
 
 
 
+
 **Author:** Matt Ruff | **Year:** 2016 | **Setting:** Chicago and the Jim Crow road network, 1954–55 — plus Ardham, Massachusetts, a New England of manor houses, lodges, and geometry that behaves
 
 ## Synopsis
@@ -60,3 +61,10 @@ Lovecraft Country gives design research its sharpest figure for **architecture a
 > The Travel Guide lists where you may sleep, eat, and refuel; everything it omits is architecture's answer to your existence. (paraphrase of George Berry's project)
 
 > In suncraft the city stops mid-glare, and one man walks its frozen streets at will. (paraphrase — "The Narrow House"; the book's purest image of spatial privilege)
+
+## Bibliography
+
+> Ruff, Matt. *Lovecraft Country*. Harper (HarperCollins), 2016. ISBN 9780062292087 · [Open Library work](https://openlibrary.org/works/OL17356061W)
+>
+> First edition (Feb 16, 2016, 384 pp); Open Library first_publish_year 2016 confirms the stamped year. Held cover md5-matches Open Library scan id 7433971.
+**Cover:** Edition scan via Open Library

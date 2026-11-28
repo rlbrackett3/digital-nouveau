@@ -10,6 +10,7 @@ image: "/assets/covers-multi/61-chasm-city.jpg"
 
 
 
+
 ## Synopsis
 
 In the far future, humanity has spread across the galaxy but remains haunted by the "Invisible" (or Grey), an ancient alien civilization whose self-replicating machines consume star systems. The novel follows multiple characters whose paths converge in Chasm City, a mysterious orbital structure built by the long-vanished Cerebran civilization.

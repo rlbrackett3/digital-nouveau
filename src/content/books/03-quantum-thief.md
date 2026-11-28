@@ -10,6 +10,7 @@ image: "/assets/covers-multi/03-quantum-thief.jpg"
 
 
 
+
 **Author:** Hannu Rajaniemi | **Year:** 2010 | **Series:** Jean le Flambeur #1
 
 ## Synopsis
@@ -116,3 +117,10 @@ If consciousness can be copied, what is the architecture of identity? Jean le Fl
 - Quantum Thief series on the reading list. "Conscious code co-evolution" identified as a key evolutionary trajectory alongside Morgan's body-swapping and Stephenson's biological hybrids.
 - The series explores posthuman identity in ways that directly inform computational design thinking — memory as architecture, time as resource.
 - Rajaniemi's fractal narrative structure is not just stylistic — it is the architectural expression of a world where memory, identity, and story are all fractal objects.
+
+## Bibliography
+
+> Rajaniemi, Hannu. *The Quantum Thief*. Gollancz, 2010. ISBN 9780575088870 · [Open Library work](https://openlibrary.org/works/OL15916906W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/9780575088870).
+**Cover:** Edition scan via Open Library

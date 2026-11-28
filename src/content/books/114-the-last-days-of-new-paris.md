@@ -10,6 +10,7 @@ image: "/assets/covers-multi/114-the-last-days-of-new-paris.jpg"
 
 
 
+
 **Author:** China Miéville | **Year:** 2016 (novella) | **Setting:** Paris, 1950 — still occupied, still at war, walled off from the world and populated by its own liberated imagery
 
 ## Synopsis
@@ -59,3 +60,10 @@ New Paris is a thought experiment in **what planning becomes when its objects fi
 > "Beauty will be convulsive… or not at all." — André Breton, the novel's epigraph
 
 > The demons conscripted by the Nazi devil-church are ferocious and mostly want to go home. (paraphrase — the Occupation's own supernatural reinforcements as reluctant labor force)
+
+## Bibliography
+
+> Miéville, China. *The Last Days of New Paris*. Picador (Macmillan, UK), 2016. ISBN 9781447296577 · [Open Library work](https://openlibrary.org/works/OL19627650W)
+>
+> Novella; UK first (Aug 11, 2016). The US Del Rey edition followed Jan 16, 2018 as *The Last Days of New Paris: A Novel* (9781524797485) — the held cover md5-matches that edition's Open Library scan (id 8539248).
+**Cover:** Edition scan via Open Library (US Del Rey edition, scan id 8539248)

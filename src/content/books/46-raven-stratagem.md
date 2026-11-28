@@ -10,6 +10,7 @@ image: "/assets/covers-multi/46-raven-stratagem.jpg"
 
 
 
+
 **Author:** Yoon Ha Lee | **Year:** 2017 | **Series:** Machineries of Empire #2
 
 ## Synopsis

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/47-revenant-gun.jpg"
 
 
 
+
 **Author:** Yoon Ha Lee | **Year:** 2018 | **Series:** Machineries of Empire #3
 
 ## Synopsis

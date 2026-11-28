@@ -10,6 +10,7 @@ image: "/assets/covers-multi/31-fifth-season.jpg"
 
 
 
+
 **Author:** N.K. Jemisin | **Year:** 2015 | **Series:** The Broken Earth Trilogy (Book 1)
 
 ## Synopsis

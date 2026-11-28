@@ -10,6 +10,7 @@ image: "/assets/covers-multi/24-lathe-of-heaven.jpg"
 
 
 
+
 **Author:** Ursula K. Le Guin | **Year:** 1971 | **Series:** Standalone
 
 ## Synopsis
@@ -104,3 +105,13 @@ Each dream "improves" reality: a flood clears the slums, a vaccine eliminates ra
 - Blog reference: Le Guin's own reflection on the novel's relevance to the environmental movement — the idea that human intention, however well-meaning, can cascade into ecological catastrophe.
 - Blog note: The Lathe of Heaven anticipates contemporary debates about AI alignment — the problem of designing systems whose goals remain aligned with human values when the system itself is reshaping the environment. Harper's lathe is an AI alignment nightmare: it optimizes for Harper's goals without understanding the consequences.
 - The novel's ending — George dreams of erasing his own ability — is one of the most philosophically complex conclusions in SF. It raises the question: is ignorance truly preferable to responsibility?
+
+## Bibliography
+
+> Le Guin, Ursula K. *The Lathe of Heaven*. Charles Scribner's Sons, 1971. ISBN 0684125293 · [Open Library work](https://openlibrary.org/works/OL59858W)
+>
+>
+> US first edition. The UK edition is Victor Gollancz, 1972, ISBN 9780575013858.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 0684125293 (/books/OL4583658M, Scribner, 1971, whole-title match; the record title is stored as "The  lathe of heaven" with irregular spacing); work OL59858W first_publish_year 1971.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 26458, the Perennial Classics 2003 reprint (0060512741) — a later edition, not the 1971 Scribner jacket. See `assets/covers/24-lathe-of-heaven.jpg`.

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/93-mountains-of-madness.jpg"
 
 
 
+
 **Author:** H. P. Lovecraft | **Year:** 1936 (written 1931) | **Setting:** Antarctica, September 1930 — a Miskatonic University expedition beyond the Ross Sea foothills, into a mile-thick ice plateau and the dead stone city behind the mountain rampart
 
 ## Synopsis

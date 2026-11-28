@@ -10,6 +10,7 @@ image: "/assets/covers-multi/84-hexarchate-stories.jpg"
 
 
 
+
 **Author:** Yoon Ha Lee | **Year:** 2019 | **Series:** Machineries of Empire short fiction collection
 
 ## Synopsis

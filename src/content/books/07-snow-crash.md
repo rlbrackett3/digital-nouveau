@@ -10,6 +10,7 @@ image: "/assets/covers-multi/07-snow-crash.jpg"
 
 
 
+
 **Author:** Neal Stephenson | **Year:** 1992
 
 ## Synopsis
@@ -112,3 +113,10 @@ Open systems and noise as safeguards against linguistic totalitarianism — arch
 - Blog cross-reference: Stephenson's exploration of "biological hybrids" identified as one of SkyFi's core evolutionary trajectories.
 - The Metaverse concept, coined by Stephenson, has become the dominant framework for virtual reality discourse — validated by his prescient vision.
 - The novel's treatment of language as virus is a masterclass in speculative design: if language programs the mind, then linguistic diversity is a security feature, and monolingualism is a vulnerability.
+
+## Bibliography
+
+> Stephenson, Neal. *Snow Crash*. Bantam Books, 1992. ISBN 055308853X · [Open Library work](https://openlibrary.org/works/OL38501W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/055308853X).
+**Cover:** Edition scan via Open Library

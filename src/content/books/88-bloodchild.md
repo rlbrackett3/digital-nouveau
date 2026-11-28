@@ -10,6 +10,7 @@ image: "/assets/covers-multi/88-bloodchild.jpg"
 
 
 
+
 **Author:** Octavia E. Butler | **Year:** 1984 (Asimov's) | **Setting:** A planet where the insectoid Tlic are the majority species and human "Terran" refugees live as a protected, obligated minority
 
 ## Synopsis

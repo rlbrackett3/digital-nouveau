@@ -10,6 +10,7 @@ image: "/assets/covers-multi/100-speaker-for-the-dead.jpg"
 
 
 
+
 **Author:** Orson Scott Card | **Year:** 1986 (Tor, March) | **Setting:** Lusitania — a colonised planet whose human settlement is the Brazilian-Catholic town of Milagre, inside a forest ecosystem that is not for them — and the ansible-laced Hundred Worlds of Starways Congress, roughly 3,000 years after Ender's Game
 
 ## Synopsis
@@ -61,3 +62,10 @@ Jane is an artificial sentience resident inside the ansible system itself; by th
 - **60-memory-called-empire** — an empire that absorbs through narrative, versus a congress that tries to control it by switching off a mind.
 - **64-city-we-became / 75-the-overstory** — ecological agency as civic actor; Lusitania is the planet-scale version of both.
 - **Hubs:** Comparison: First Contact & Xenofiction — Architectures of the Alien · The Festival, Ritual & Ceremony as Temporal Spatial Architecture · Comparison: Death, Mortality, and Afterlife as Designed Spatial Practice · Colonial Extraction — Spatial Violence and Imperial Architecture · Comparison: The Garden, the Planted Ground & the Floor the Building Keeps Alive at the Scale of the Whole Tended Ground as Micro-Architecture
+
+## Bibliography
+
+> Card, Orson Scott. *Speaker for the Dead*. Tor, 1986. ISBN 0312937385 · [Open Library work](https://openlibrary.org/works/OL49580W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/0312937385).
+**Cover:** Edition scan via Open Library

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/109-the-girl-with-all-the-gifts.jpg"
 
 
 
+
 **Author:** M. R. Carey | **Year:** 2014 | **Setting:** England, twenty years after "the Breakdown": the underground research base Hotel Echo in Bedfordshire, the road to the survivor enclave Beacon, and a London outskirts reclaimed by fungal forest
 
 ## Synopsis
@@ -76,3 +77,10 @@ The Girl with All the Gifts contributes three liftable instruments: the *dual-pr
 > Melanie deduces that fire is the pods' environmental trigger, and has Parks burn through the forty-foot wall with Rosie's flamethrower — knowing the spores will end uninfected humanity as a species' sentence. (paraphrase of the climax)
 
 > The last scene: Justineau, sealed in Rosie's protective suit, marker in hand, begins teaching the alphabet to rows of children — Melanie's gathered feral class sitting obediently in the devastated landscape. (paraphrase of the ending)
+
+## Bibliography
+
+> Carey, M. R. *The Girl with All the Gifts*. Orbit, 2014. ISBN 9780316278157 · [Open Library work](https://openlibrary.org/works/OL17038327W)
+>
+> US first edition (hardcover, 407 pp, June 10, 2014). Open Library records the author as Mike Carey — the same writer behind the M. R. Carey pseudonym.
+**Cover:** Audiobook edition jacket (read by Finty Williams) — non-Open-Library source, vision-verified as genuine trade art; it is *not* the print jacket and does not md5-match any Open Library scan

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/75-the-overstory.jpg"
 
 
 
+
 **Author:** Richard Powers | **Year:** 2018 | **Setting:** Contemporary United States, spanning multiple forest ecosystems from Maine to the Pacific Northwest, with temporal reach from the 1950s to the present day
 
 ## Synopsis

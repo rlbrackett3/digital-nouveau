@@ -10,6 +10,7 @@ image: "/assets/covers-multi/57-high-rise.jpg"
 
 
 
+
 ## Synopsis
 
 The Tower — a luxury residential high-rise designed by architect Anthony Royke — stands as a self-contained vertical world in a nameless metropolis. Conceived as a modernist utopia, the building integrates shopping, entertainment, swimming pools, and living spaces into a single architectural organism. Royke's vision: a complete ecosystem where residents need never leave.

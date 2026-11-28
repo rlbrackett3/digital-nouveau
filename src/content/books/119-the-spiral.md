@@ -10,6 +10,7 @@ image: "/assets/covers-multi/119-the-spiral.jpg"
 
 
 
+
 **Author:** Paul McEuen (list reads "Paul McEwan" — see identity note) | **Year:** 2011 | **Setting:** The gorges of Ithaca, New York, and the Cornell campus — with a prologue in the Pacific, March 1946
 
 ## Identity note (for rooks)
@@ -62,3 +63,10 @@ Spiral's value to the library is narrow but real: it was written by a working ph
 > "The entire ship in four days?" (prologue — the fungal virulence that drives the modern plot, established sixty-five years early)
 
 > The Nobel laureate at the bottom of the gorge: the campus's greatest mind disposed of by its prettiest terrain. (paraphrase of the opening situation)
+
+## Bibliography
+
+> McEuen, Paul. *Spiral*. Dial Press, 2011. ISBN 9780385342117 · [Open Library work](https://openlibrary.org/works/OL15691325W)
+>
+> US first edition; Open Library first_publish_year 2011 confirms the stamped year and records the author as **Paul McEuen** — resolving this page's identity note against the reading list's "Paul McEwan". UK Headline edition same year (9780755374625, 320 pp). Held cover md5-matches Open Library scan id 6714081.
+**Cover:** Edition scan via Open Library

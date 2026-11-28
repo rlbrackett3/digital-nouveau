@@ -139,7 +139,7 @@ function renderIdx(kind,slug){
  (()=>{const c=document.getElementById('lib-count');if(c)c.textContent=bs.length+' books'})();
 }
 /* boot */
-Promise.all([fetch('/assets/data/skyfi-v9.json').then(r=>r.json()).catch(()=>({})),
+Promise.all([fetch('/assets/data/skyfi-v10.json').then(r=>r.json()).catch(()=>({})),
              fetch('/assets/covers-multi/manifest.json').then(r=>r.json()).catch(()=>({}))])
 .then(([D,M])=>{Object.assign(PAGEDATA,D);MULTI=M;boot()});
 function boot(){

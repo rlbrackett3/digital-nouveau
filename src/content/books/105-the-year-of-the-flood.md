@@ -10,6 +10,7 @@ image: "/assets/covers-multi/105-the-year-of-the-flood.jpg"
 
 
 
+
 **Author:** Margaret Atwood | **Year:** 2009 | **Setting:** The pleeblands of a nameless near-future city (Toronto-shaped): rooftop gardens, corporate compounds, sex clubs, spas — then the same ruins twenty-five years after the plague
 
 ## Synopsis
@@ -77,3 +78,10 @@ The Year of the Flood is the corpus's clearest statement of *sanctuary architect
 > "When the small creatures hush their singing, said Adam One, it's because they're afraid. You must listen for the sound of their fear."
 
 > "Beware of words. Be careful what you write." (Ren, opening of her thread)
+
+## Bibliography
+
+> Atwood, Margaret. *The Year of the Flood*. Bloomsbury, 2009. ISBN 9781408804445 · [Open Library work](https://openlibrary.org/works/OL675774W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/9781408804445).
+**Cover:** Edition scan via Open Library

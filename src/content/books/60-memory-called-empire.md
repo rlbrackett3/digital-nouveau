@@ -10,6 +10,7 @@ image: "/assets/covers-multi/60-memory-called-empire.jpg"
 
 
 
+
 ## Synopsis
 
 The Mazdawi — a small, isolated world with a population of 120,000 and barely a century of recorded history — face first contact with the Panhuman Sphere, a vast interstellar empire encompassing hundreds of worlds and millennia of cultural accumulation. The power differential is staggering: the Mazdawi possess neither the diplomatic vocabulary, the legal frameworks, nor the institutional memory to negotiate on equal terms. To bridge this gap, Mazdawi diplomats implant "memory spheres" — artificial memories derived from the lived experiences of native Sphere citizens. The spheres allow access to centuries of cultural knowledge, legal precedent, social nuance, and linguistic fluency that would otherwise take generations to acquire.

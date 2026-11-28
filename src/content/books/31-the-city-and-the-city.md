@@ -10,6 +10,7 @@ image: "/assets/covers-multi/31-the-city-and-the-city.jpg"
 
 
 
+
 **Author:** China Miéville | **Year:** 2009
 
 ## Expanded Synopsis

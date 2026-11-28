@@ -10,6 +10,7 @@ image: "/assets/covers-multi/85-book-of-the-new-sun.jpg"
 
 
 
+
 **Author:** Gene Wolfe | **Years:** 1980–1983 | **Setting:** The far-future Earth (Urth) under a dying red sun, millions of years from our present
 
 ## Synopsis

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/63-aurora.jpg"
 
 
 
+
 ## Synopsis
 
 The Aurora is a generation ship traveling to the Tau Ceti system, carrying 600 humans and the genetic material needed to establish a colony. Three generations have lived aboard without knowing its ultimate purpose — the truth is revealed only to the ship's AI and senior leadership. As the ship approaches its destination, the crew faces a critical decision: whether to establish a colony on the available planet or continue searching for a better one.

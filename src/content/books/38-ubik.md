@@ -10,6 +10,7 @@ image: "/assets/covers-multi/38-ubik.jpg"
 
 
 
+
 **Author:** Philip K. Dick | **Year:** 1969 | **Series:** Standalone
 
 ## Synopsis

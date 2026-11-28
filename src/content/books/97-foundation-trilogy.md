@@ -10,6 +10,7 @@ image: "/assets/covers-multi/97-foundation-trilogy.jpg"
 
 
 
+
 **Author:** Isaac Asimov | **Year:** 1951–1953 (volume one 1951) | **Setting:** The Galactic Empire's capital world Trantor, and Terminus — a mineral-poor agricultural planet at the Galaxy's rim with one settlement, Terminus City — across roughly five centuries of the Foundation Era
 
 ## Synopsis

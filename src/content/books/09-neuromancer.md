@@ -10,6 +10,7 @@ image: "/assets/covers-multi/09-neuromancer.jpg"
 
 
 
+
 **Author:** William Gibson | **Year:** 1984 | **Series:** Sprawl #1
 
 ## Synopsis
@@ -116,3 +117,10 @@ Wintermute's manipulation of the human world through infrastructure — intellig
 - Neuromancer, Agency, and the Periphery trilogy all on your reading list.
 - Blog cross-reference: Gibson's "agency in networks" concept specifically discussed in the Agency blog post.
 - The Sprawl trilogy (Neuromancer, Count Zero, Mona Lisa Overdrive) identified as foundational cyberpunk — the movement's founding text.
+
+## Bibliography
+
+> Gibson, William. *Neuromancer*. Ace Books, 1984. ISBN 0441569595 · [Open Library work](https://openlibrary.org/works/OL27258W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/0441569595).
+**Cover:** Edition scan via Open Library

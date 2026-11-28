@@ -10,6 +10,7 @@ image: "/assets/covers-multi/14-woke-furies.jpg"
 
 
 
+
 **Author:** Richard K. Morgan | **Year:** 2005 | **Series:** Takeshi Kovacs #3
 
 ## Synopsis
@@ -305,3 +306,13 @@ The adaptation's retention of Quellcrist Falconer as the revolutionary catalyst 
 - **The trilogy as a spatial progression:** The book club has analyzed the Takeshi Kovacs trilogy as a **spatial arc**: Bay City (urban, vertical, confined) → Sanction IV (frontier, horizontal, extractive) → Harlan's World (ocean planet, extreme inequality, orbital). This progression mirrors Kovacs's evolution from detective to soldier to revolutionary, with each spatial context demanding a different relationship to power, identity, and agency.
 
 - **Consciousness as archaeological layer:** Quellcrist's 300-year persistence has prompted the book club to reconsider the relationship between technology and historical preservation. Consciousness is not just a neurological state but a **techno-archaeological resource** — a pattern that can persist within the infrastructure of its time, waiting for the opportunity to re-emerge. This reframes how we think about the long-term preservation of human experience and the responsibility of technological design across centuries.
+
+## Bibliography
+
+> Morgan, Richard K. *Woken Furies*. Victor Gollancz, 2005. ISBN 9780575073258 · [Open Library work](https://openlibrary.org/works/OL5730142W)
+>
+>
+> UK first edition. The US first edition is Del Rey/Ballantine, 2005, ISBN 0345479718 — named, not substituted.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780575073258 (/books/OL27288691M, Gollancz hardcover, 17 March 2005, whole-title match); work OL5730142W first_publish_year 2005.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 211838, the US Del Rey/Ballantine 2005 jacket (0345479718) — same year, different imprint from the edition cited above. See `assets/covers/14-woke-furies.jpg`.

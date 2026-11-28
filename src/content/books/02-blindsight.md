@@ -10,6 +10,7 @@ image: "/assets/covers-multi/02-blindsight.jpg"
 
 
 
+
 **Author:** Peter Watts | **Year:** 2006 | **Series:** Firefall #1
 
 ## Synopsis
@@ -126,3 +127,10 @@ If perception is constructed from neural signals, architecture is literally a ha
 - Blog cross-reference: Listed under "unsettling uncertainty" as SkyFi's general thematic direction.
 - Required reading for university courses in Philosophy and Neuropsychology — bridges hard science and deep philosophy.
 - The "Shut up" message is one of the most devastating endings in SF — a first contact that is neither friendly nor hostile but simply dismissive.
+
+## Bibliography
+
+> Watts, Peter. *Blindsight*. Tor Books, 2006. ISBN 9780765312181 · [Open Library work](https://openlibrary.org/works/OL8514692W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/9780765312181).
+**Cover:** Edition scan via Open Library

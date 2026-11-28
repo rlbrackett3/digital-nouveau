@@ -10,6 +10,7 @@ image: "/assets/covers-multi/99-enders-game.jpg"
 
 
 
+
 **Author:** Orson Scott Card | **Year:** 1985 (novella 1977) | **Setting:** Earth under a two-child policy and the International Fleet; Battle School, an orbiting installation for trained children; Command School, light-years from the front it fights; and finally an unsettled colony world
 
 ## Synopsis

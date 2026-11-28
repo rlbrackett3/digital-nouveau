@@ -10,6 +10,7 @@ image: "/assets/covers-multi/89-woman-on-the-edge-of-time.jpg"
 
 
 
+
 **Author:** Marge Piercy | **Year:** 1976 | **Setting:** 1970s New York psychiatric hospital — and two contested futures: Mattapoisett, Massachusetts, 2104, and its dystopian shadow, the "Always"
 
 ## Synopsis

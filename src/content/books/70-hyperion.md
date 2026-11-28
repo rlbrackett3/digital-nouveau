@@ -10,6 +10,7 @@ image: "/assets/covers-multi/70-hyperion.jpg"
 
 
 
+
 **Author:** Dan Simmons | **Year:** 1989 | **Series:** Hyperion Cantos #1 | **Setting:** The Hegemony of Man, spanning dozens of star systems via wormhole relay; focal point is the terraformed planet Hyperion
 
 ## Synopsis

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/15-echopraxia.jpg"
 
 
 
+
 **Author:** Peter Watts | **Year:** 2014 | **Series:** Firefall #2 (Sidequel)
 
 ## Synopsis
@@ -182,3 +183,13 @@ The novel ends with Watts's essay grounding all scientific and philosophical the
 - Watts's closing essay is a significant component of the reading experience — it grounds the novel's speculative elements in academic literature on consciousness studies, evolutionary biology, and neuroscience, making the fiction inseparable from its scientific framework.
 
 - The concept of Heaven as voluntary urban abandonment is one of the novel's most provocative spatial ideas — a future where the most significant urban planning decision is the decision to stop planning at all.
+
+## Bibliography
+
+> Watts, Peter. *Echopraxia*. Tor Books, 2014. ISBN 9780765328021 · [Open Library work](https://openlibrary.org/works/OL19982983W)
+>
+>
+> US first edition. The UK edition is Head of Zeus, 2015, ISBN 9781784080488.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780765328021 (/books/OL27163118M, Tor Books, 2014, whole-title match); work OL19982983W first_publish_year 2014.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 8457790, which sits on the Tor 2014 ebook record (9781429948067) — same publisher and year, ebook rather than print jacket. See `assets/covers/15-echopraxia.jpg`.

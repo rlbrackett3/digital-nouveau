@@ -10,6 +10,7 @@ image: "/assets/covers-multi/64-city-we-became.jpg"
 
 
 
+
 ## Synopsis
 
 New York City is alive. Not metaphorically — literally. Great cities across the world have spirit incarnations: human beings who embody the city's essence and defend it from threats. When New York begins to awaken its incarnates — five people who represent different boroughs and aspects of the city — they must unite against a force that seeks to erase the city and replace it with a blank slate.

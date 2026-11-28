@@ -10,6 +10,7 @@ image: "/assets/covers-multi/29-oryx-crake.jpg"
 
 
 
+
 ## Synopsis
 
 Jimmy (later calls himself Snowman) is the sole survivor of a global pandemic that wipes out almost all of humanity. He lives among the ruins of corporate research facilities, the Encomodomes, and a settlement of genetically engineered "Crakers" — a new species created by his childhood friend Crake to replace humanity.
@@ -184,3 +185,13 @@ The novel's treatment of product design as a mechanism for both salvation and de
 5. How does product design become existential design when the product controls access to life itself?
 6. When the built environment is owned entirely by private entities, what replaces the public sphere?
 7. Is sustainability a design choice or a constraint that emerges from collapse?
+
+## Bibliography
+
+> Atwood, Margaret. *Oryx and Crake*. Nan A. Talese / Doubleday, 2003. ISBN 9780385503853 · [Open Library work](https://openlibrary.org/works/OL675722W)
+>
+>
+> US first edition. Year note: Open Library records first_publish_year 2002 for work OL675722W — the Canadian McClelland & Stewart first edition (0771008686). The stamped 2003 matches the US first edition, so the year is left as stamped with the 2002 Canadian priority on record.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780385503853 (/books/OL3570150M, Nan A. Talese, 2003, whole-title match).
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 12507658, the Bloomsbury (UK) 2003 edition (0747562598) — same year, UK jacket. See `assets/covers/29-oryx-crake.jpg`.

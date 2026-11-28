@@ -10,6 +10,7 @@ image: "/assets/covers-multi/51-dune-messiah.jpg"
 
 
 
+
 **Author:** Frank Herbert | **Year:** 1969 | **Series:** Dune #2 | **Setting:** The Imperium, 10,192 AG (After Guild), spanning the known universe; focal points are Arrakis (Dune), Caladan, and the political centers of the Great Houses
 
 ## Synopsis

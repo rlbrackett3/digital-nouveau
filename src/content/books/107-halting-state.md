@@ -10,6 +10,7 @@ image: "/assets/covers-multi/107-halting-state.jpg"
 
 
 
+
 **Author:** Charles Stross | **Year:** 2007 | **Setting:** Edinburgh and Glasgow, 2018 — an independent Scotland inside the EU, priced in euros — and the layered Metaverse running over both, plus the virtual fantasy world of Avalon Four
 
 ## Synopsis
@@ -76,3 +77,10 @@ Halting State is the corpus's most literal treatment of the Metaverse as a *buil
 > Sue Smith's CopSpace tags persons and objects of police interest directly in her field of view through her Specs, while every sight she sees is recorded and uploaded in real time. (paraphrase of the novel's policing technology)
 
 > "The effortless transformation of today's technological frustrations into tomorrow's nightmare realities is all too real for comfort." — Publishers Weekly, on the book's near-future Edinburgh
+
+## Bibliography
+
+> Stross, Charles. *Halting State*. Ace Books, 2007. ISBN 9780441014989 · [Open Library work](https://openlibrary.org/works/OL2465684W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/9780441014989).
+**Cover:** Edition scan via Open Library

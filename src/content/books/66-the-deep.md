@@ -10,6 +10,7 @@ image: "/assets/covers-multi/66-the-deep.jpg"
 
 
 
+
 **Author:** Rivers Solomon (with Daveed Diggs, William Hutson, Jonathan Snipes) | **Year:** 2019 | **Series:** Standalone
 
 ## Synopsis

@@ -10,6 +10,7 @@ image: "/assets/covers-multi/44-solaris.jpg"
 
 
 
+
 **Author:** Stanisław Lem | **Year:** 1961 | **Series:** Standalone
 
 ## Synopsis

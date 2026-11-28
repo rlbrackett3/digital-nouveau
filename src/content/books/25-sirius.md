@@ -10,6 +10,7 @@ image: "/assets/covers-multi/25-sirius.jpg"
 
 
 
+
 **Author:** Olaf Stapledon | **Year:** 1944 | **Series:** Standalone
 
 ## Synopsis
@@ -97,3 +98,13 @@ The novel is structured as a philosophical tragedy. Black is not a villain but a
 - Blog reference: the book's treatment of animal consciousness was remarkably ahead of its time, anticipating the animal cognition movement by decades.
 - The novel's central ethical question — can it be justified to enhance another being's consciousness if it increases their capacity for suffering? — remains unresolved and deeply relevant.
 - Stapledon's depiction of canine consciousness remains the most detailed and thoughtful portrayal of non-human intelligence in all of literature.
+
+## Bibliography
+
+> Stapledon, Olaf. *Sirius*. Secker & Warburg, 1944. No ISBN at first edition · [Open Library work](https://openlibrary.org/works/OL3290738W)
+>
+>
+> UK first edition; no ISBN assigned in 1944 and none invented here. The earliest ISBN-bearing English record Open Library holds is Penguin, ISBN 9780140019995, on a record dated 1972 (the 1964 Penguin reprint line).
+
+**Verified:** 2026-11-28 via Open Library edition record /books/OL6480617M (Secker & Warburg, 1944, 200 pp, whole-title match); the search index gives first_publish_year 1944 for work OL3290738W.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 379927, the Gollancz/Orion 2000 paperback (9780575070578) — a later edition, not the 1944 jacket. See `assets/covers/25-sirius.jpg`.

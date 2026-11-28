@@ -10,6 +10,7 @@ image: "/assets/covers-multi/20-seveneves.jpg"
 
 
 
+
 **Author:** Neal Stephenson | **Year:** 2015 | **Series:** Standalone
 
 ## Synopsis
@@ -102,3 +103,13 @@ The Kinsmen's genetic modifications represent a form of evolutionary design — 
 - Seveneves was on the SkyFi reading list alongside Cryptonomicon and Snow Crash.
 - The novel's "evolutionary divergence" theme was specifically mentioned by SkyFi as a core concept in the group's discussion of human evolution in SF.
 - The book was described as "mind-blowing" and "rekindling interest in space" — its hard science approach to catastrophe and survival resonated deeply with the group.
+
+## Bibliography
+
+> Stephenson, Neal. *Seveneves*. William Morrow, 2015. ISBN 9780062190376 · [Open Library work](https://openlibrary.org/works/OL17829905W)
+>
+>
+> US first edition. The UK edition is HarperCollins / The Borough Press, 2015, ISBN 9780008132514.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780062190376 (/books/OL26418025M, William Morrow hardcover, 2015, 861 pp, whole-title match); work OL17829905W first_publish_year 2015.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 9295719 on the cited Morrow 2015 hardcover record — entry edition and jacket agree. See `assets/covers/20-seveneves.jpg`.

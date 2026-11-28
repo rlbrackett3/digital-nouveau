@@ -10,6 +10,7 @@ image: "/assets/covers-multi/106-reamde.jpg"
 
 
 
+
 **Author:** Neal Stephenson | **Year:** 2011 | **Setting:** Present-day Earth — Prohibition Crick, Idaho; a cat-skiing lodge in the British Columbia interior; Xiamen, China; a corporate campus outside Spokane — and T'Rain, the MMORPG planet under all of it
 
 ## Synopsis
@@ -75,3 +76,10 @@ Reamde's gift to design research is methodological: T'Rain is the only environme
 > Gold's value in T'Rain derives from the effort required to mine it — which is why the game hired a geologist before it hired a decorator. (paraphrase of the novel's virtual-economics argument)
 
 > The players' new faction cultures "built on the created archaeology of the world, but... [are] something entirely new and unplanned." (paraphrase of the novel's emergent-culture theme)
+
+## Bibliography
+
+> Stephenson, Neal. *Reamde*. HarperCollins Publishers, 2011. ISBN 9780062101341 · [Open Library work](https://openlibrary.org/works/OL16099614W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/9780062101341).
+**Cover:** Edition scan via Open Library

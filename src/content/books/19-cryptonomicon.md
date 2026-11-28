@@ -10,6 +10,7 @@ image: "/assets/covers-multi/19-cryptonomicon.jpg"
 
 
 
+
 **Author:** Neal Stephenson | **Year:** 1999 | **Series:** Standalone (thematic link to Baroque Cycle)
 
 ## Synopsis
@@ -109,3 +110,13 @@ The novel's treatment of money as an information system anticipates the rise of 
 - The novel's treatment of information as a form of territory and sovereignty is one of the most sophisticated explorations of digital politics in science fiction.
 - Stephenson's meticulous reconstruction of WWII cryptography provides a historical precedent for contemporary concerns about digital surveillance and information control.
 - The 20-page essay on money is one of the most prescient passages in all of SF — written in 1999, it anticipated Bitcoin by nearly a decade.
+
+## Bibliography
+
+> Stephenson, Neal. *Cryptonomicon*. Avon Books, 1999. ISBN 9780380973460 · [Open Library work](https://openlibrary.org/works/OL38494W)
+>
+>
+> US first edition. The UK edition is Heinemann, 1999, ISBN 9780434008834.
+
+**Verified:** 2026-11-28 via Open Library ISBN record 9780380973460 (/books/OL31320M, Avon Books, 1999, whole-title match); work OL38494W first_publish_year 1999.
+**Cover:** Edition scan via Open Library — the held jpg md5-matches Open Library scan id 6424001, the HarperCollins 2003 electronic edition (9780060575502) — a later ebook edition, not the 1999 first. See `assets/covers/19-cryptonomicon.jpg`.

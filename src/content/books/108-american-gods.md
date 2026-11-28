@@ -10,6 +10,7 @@ image: "/assets/covers-multi/108-american-gods.jpg"
 
 
 
+
 **Author:** Neil Gaiman | **Year:** 2001 | **Setting:** The United States and its interstates, now: roadside shrines, tourist attractions, small towns, a nuclear-adjacent farm — with the old gods' shrines and the new gods' screens layered underneath
 
 ## Synopsis
@@ -75,3 +76,10 @@ American Gods hands designers a working theology of the built landscape: power i
 > "[In America] people feel themselves being pulled to places where, in other parts of the world, they would recognize a part of themselves that is truly transcendent, and buy a hot dog and walk around, feeling satisfied on a level they cannot truly describe, and profoundly dissatisfied on a level beneath that." (pp. 117–18)
 
 > The carousel "goes round and round without stopping because it is meant to be admired, not ridden." (on the House on the Rock's great machine)
+
+## Bibliography
+
+> Gaiman, Neil. *American Gods*. William Morrow and Company, 2001. ISBN 9780965221542 · [Open Library work](https://openlibrary.org/works/OL679360W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/9780965221542).
+**Cover:** Edition scan via Open Library

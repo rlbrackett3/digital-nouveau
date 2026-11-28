@@ -10,6 +10,7 @@ image: "/assets/covers-multi/110-the-passage.jpg"
 
 
 
+
 **Author:** Justin Cronin | **Year:** 2010 | **Setting:** America, 2016 to 2109 and beyond: a Bolivian jungle research station; "the Compound" in the Colorado mountains; an Oregon winter camp; then ninety-three years on, a fortified monastic colony in the San Jacinto Mountains of Southern California
 
 ## Synopsis
@@ -75,3 +76,10 @@ The Passage gives architectural research a matched pair — the sealed laborator
 > The title "is a reference to the characters' journeys, and the journey 'from life to death.'" — Cronin on the novel's name
 
 > Wolgast had been to the Compound only once... a van with blacked out windows... six hours west from Denver into the mountains. (opening of the Compound sequence, paraphrased from the excerpt)
+
+## Bibliography
+
+> Cronin, Justin. *The Passage*. New American Library (Random House Inc.), 2010. ISBN 9780345525222 · [Open Library work](https://openlibrary.org/works/OL15168588W)
+>
+> Open Library first_publish_year 2010 confirms the stamped year. Held cover md5-matches Open Library scan id 8261369; a UK Orion 2010 edition (9780752897844, 1265 pp) also passes the whole-title gate.
+**Cover:** Edition scan via Open Library

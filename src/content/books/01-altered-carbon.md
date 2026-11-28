@@ -10,6 +10,7 @@ image: "/assets/covers-multi/01-altered-carbon.jpg"
 
 
 
+
 **Author:** Richard K. Morgan | **Year:** 2002 | **Series:** Takeshi Kovacs #1
 
 ## Synopsis
@@ -115,3 +116,10 @@ The resleeving industry creates a new form of spatial politics: who gets access 
 - Top personal favorite. The entire Takeshi Kovacs series.
 - Blog cross-reference: Bester's immortals reminded you of "benevolent versions of the 'meths'" — connects body-swapping immortality across authors.
 - Cybernetic body-swapping noir listed as one of SkyFi's core evolutionary trajectory themes alongside Rajaniemi's conscious code and Stephenson's biological hybrids.
+
+## Bibliography
+
+> Morgan, Richard K.. *Altered Carbon*. Gollancz, 2002. ISBN 9780575073906 · [Open Library work](https://openlibrary.org/works/OL29914687W)
+
+**Verified:** 2026-11-28 via Open Library (https://openlibrary.org/isbn/9780575073906).
+**Cover:** Edition scan via Open Library
