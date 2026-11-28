@@ -11,7 +11,7 @@ likes: 0
 ---
 
 <figure>
-![California Cactus, Competition.](/images/dc9b92_9cb67210e1bf4702907b00868dc15302~mv2.jpg)
+<img src="/images/dc9b92_9cb67210e1bf4702907b00868dc15302~mv2.jpg" alt="California Cactus, Competition." loading="lazy">
 <figcaption>California Cactus, Competition.</figcaption>
 </figure>
 

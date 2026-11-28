@@ -11,12 +11,12 @@ likes: 0
 ---
 
 <figure>
-![Initial design information architecture map](/images/dc9b92_f0a63ac805974a189514dc497cebbaf2~mv2.jpg)
+<img src="/images/dc9b92_f0a63ac805974a189514dc497cebbaf2~mv2.jpg" alt="Initial design information architecture map" loading="lazy">
 <figcaption>Initial design information architecture map</figcaption>
 </figure>
 
 <figure>
-![Concept sketch produced during a planning meeting @ Pratt](/images/dc9b92_ff639d8f4f3b4720b3a5d075b750f304~mv2.jpg)
+<img src="/images/dc9b92_ff639d8f4f3b4720b3a5d075b750f304~mv2.jpg" alt="Concept sketch produced during a planning meeting @ Pratt" loading="lazy">
 <figcaption>Concept sketch produced during a planning meeting @ Pratt</figcaption>
 </figure>
 

@@ -11,12 +11,12 @@ likes: 0
 ---
 
 <figure>
-![Phantom Demi-Vertebrae](/images/dc9b92_a369befd54394119bd612753e4fbac30~mv2.jpg)
+<img src="/images/dc9b92_a369befd54394119bd612753e4fbac30~mv2.jpg" alt="Phantom Demi-Vertebrae" loading="lazy">
 <figcaption>Phantom Demi-Vertebrae</figcaption>
 </figure>
 
 <figure>
-![A quick inversion to explore greater geometry definition at the bifurcations.](/images/dc9b92_fdaee54903a34bd5940e8fd62ff0809c~mv2.jpg)
+<img src="/images/dc9b92_fdaee54903a34bd5940e8fd62ff0809c~mv2.jpg" alt="A quick inversion to explore greater geometry definition at the bifurcations." loading="lazy">
 <figcaption>A quick inversion to explore greater geometry definition at the bifurcations.</figcaption>
 </figure>
 

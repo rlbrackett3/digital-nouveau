@@ -20,7 +20,7 @@ likes: 0
 </figure>
 
 <figure>
-![The Mediterranean](/images/dc9b92_31f261c54b4f4a8082c406816f0ea644~mv2.jpg)
+<img src="/images/dc9b92_31f261c54b4f4a8082c406816f0ea644~mv2.jpg" alt="The Mediterranean" loading="lazy">
 <figcaption>The Mediterranean</figcaption>
 </figure>
 
@@ -30,7 +30,7 @@ likes: 0
 </figure>
 
 <figure>
-![Footyboots Coat of Arms](/images/dc9b92_8bb5d36db19147d88bce2473267a77d0~mv2.jpg)
+<img src="/images/dc9b92_8bb5d36db19147d88bce2473267a77d0~mv2.jpg" alt="Footyboots Coat of Arms" loading="lazy">
 <figcaption>Footyboots Coat of Arms</figcaption>
 </figure>
 

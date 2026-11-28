@@ -15,7 +15,7 @@ likes: 0
 </figure>
 
 <figure>
-![Sun-dried branch found near Ghost Ranch, NM. It is dyed red by the hot red soil filling a valley floor.](/images/dc9b92_8d6c17bfc5e74c44b692d900e9b7367f~mv2.jpg)
+<img src="/images/dc9b92_8d6c17bfc5e74c44b692d900e9b7367f~mv2.jpg" alt="Sun-dried branch found near Ghost Ranch, NM. It is dyed red by the hot red soil filling a valley floor." loading="lazy">
 <figcaption>Sun-dried branch found near Ghost Ranch, NM. It is dyed red by the hot red soil filling a valley floor.</figcaption>
 </figure>
 

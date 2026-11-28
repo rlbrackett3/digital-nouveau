@@ -15,12 +15,12 @@ likes: 0
 </figure>
 
 <figure>
-![Frei Otto self organization fibers](/images/dc9b92_4ee9da074946485ba15410f4b91cc9fa~mv2.jpg)
+<img src="/images/dc9b92_4ee9da074946485ba15410f4b91cc9fa~mv2.jpg" alt="Frei Otto self organization fibers" loading="lazy">
 <figcaption>Frei Otto self organization fibers</figcaption>
 </figure>
 
 <figure>
-![Frei Otto Self Organization Structures](/images/dc9b92_4d4de5db7c054704905935444329aecd~mv2.jpg)
+<img src="/images/dc9b92_4d4de5db7c054704905935444329aecd~mv2.jpg" alt="Frei Otto Self Organization Structures" loading="lazy">
 <figcaption>Frei Otto Self Organization Structures</figcaption>
 </figure>
 
@@ -30,12 +30,12 @@ likes: 0
 </figure>
 
 <figure>
-![Frei Otto Funicular Geometry](/images/dc9b92_0f8a898cdecf48649266b7ab9dfc709d~mv2.jpg)
+<img src="/images/dc9b92_0f8a898cdecf48649266b7ab9dfc709d~mv2.jpg" alt="Frei Otto Funicular Geometry" loading="lazy">
 <figcaption>Frei Otto Funicular Geometry</figcaption>
 </figure>
 
 <figure>
-![Frei Otto](/images/dc9b92_31ae27b994504f04803c7307448d6bd8~mv2.jpg)
+<img src="/images/dc9b92_31ae27b994504f04803c7307448d6bd8~mv2.jpg" alt="Frei Otto" loading="lazy">
 <figcaption>Frei Otto</figcaption>
 </figure>
 

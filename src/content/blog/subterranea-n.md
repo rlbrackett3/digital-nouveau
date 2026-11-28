@@ -11,7 +11,7 @@ likes: 0
 ---
 
 <figure>
-![Designing expressive landscapes with charcoal](/images/dc9b92_18a6de95d54f4a6e9c1bb42cda274647~mv2.jpg)
+<img src="/images/dc9b92_18a6de95d54f4a6e9c1bb42cda274647~mv2.jpg" alt="Designing expressive landscapes with charcoal" loading="lazy">
 <figcaption>Designing expressive landscapes with charcoal</figcaption>
 </figure>
 

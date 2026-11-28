@@ -11,17 +11,17 @@ likes: 0
 ---
 
 <figure>
-![Opal location and fit test](/images/dc9b92_62a114873e4c4583959cb8419727c130~mv2.jpg)
+<img src="/images/dc9b92_62a114873e4c4583959cb8419727c130~mv2.jpg" alt="Opal location and fit test" loading="lazy">
 <figcaption>Opal location and fit test</figcaption>
 </figure>
 
 <figure>
-![Resin and Nylon prototypes](/images/dc9b92_74f7d107fab9412498f532a8cced349b~mv2.jpg)
+<img src="/images/dc9b92_74f7d107fab9412498f532a8cced349b~mv2.jpg" alt="Resin and Nylon prototypes" loading="lazy">
 <figcaption>Resin and Nylon prototypes</figcaption>
 </figure>
 
 <figure>
-![Form and detail comparison](/images/dc9b92_d72109ec5708465fb65340945dd0aaa2~mv2.jpg)
+<img src="/images/dc9b92_d72109ec5708465fb65340945dd0aaa2~mv2.jpg" alt="Form and detail comparison" loading="lazy">
 <figcaption>Form and detail comparison</figcaption>
 </figure>
 

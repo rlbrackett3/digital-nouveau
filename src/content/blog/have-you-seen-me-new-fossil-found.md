@@ -11,7 +11,7 @@ likes: 0
 ---
 
 <figure>
-![Section of vertebrae found at North Brooklyn dig.](/images/dc9b92_2c6ac56071e24c4ba2873cc9c731fc85~mv2.jpg)
+<img src="/images/dc9b92_2c6ac56071e24c4ba2873cc9c731fc85~mv2.jpg" alt="Section of vertebrae found at North Brooklyn dig." loading="lazy">
 <figcaption>Section of vertebrae found at North Brooklyn dig.</figcaption>
 </figure>
 

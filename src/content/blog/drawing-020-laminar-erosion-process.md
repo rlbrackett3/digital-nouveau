@@ -11,7 +11,7 @@ likes: 0
 ---
 
 <figure>
-![DELAM](/images/dc9b92_3389cbbef5a84535ba02c9ae128d28c9~mv2.jpg)
+<img src="/images/dc9b92_3389cbbef5a84535ba02c9ae128d28c9~mv2.jpg" alt="DELAM" loading="lazy">
 <figcaption>DELAM</figcaption>
 </figure>
 

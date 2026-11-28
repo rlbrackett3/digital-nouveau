@@ -21,7 +21,7 @@ likes: 0
 </figure>
 
 <figure>
-![Gears (Rotating)](/images/dc9b92_232b1b2a7cd34cbc85b563e362cc5ee3~mv2.jpg)
+<img src="/images/dc9b92_232b1b2a7cd34cbc85b563e362cc5ee3~mv2.jpg" alt="Gears (Rotating)" loading="lazy">
 <figcaption>Gears (Rotating)</figcaption>
 </figure>
 

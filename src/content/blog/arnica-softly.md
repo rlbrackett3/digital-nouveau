@@ -25,12 +25,12 @@ likes: 0
 </figure>
 
 <figure>
-![The Initial Collection](/images/dc9b92_c320b399e5f448bea6fa9045ef5501da~mv2.jpg)
+<img src="/images/dc9b92_c320b399e5f448bea6fa9045ef5501da~mv2.jpg" alt="The Initial Collection" loading="lazy">
 <figcaption>The Initial Collection</figcaption>
 </figure>
 
 <figure>
-![ARNICA - Photo by LC](/images/dc9b92_ab11e3ea2a9d4b18babf097c7f590f6f~mv2.jpg)
+<img src="/images/dc9b92_ab11e3ea2a9d4b18babf097c7f590f6f~mv2.jpg" alt="ARNICA - Photo by LC" loading="lazy">
 <figcaption>ARNICA - Photo by LC</figcaption>
 </figure>
 

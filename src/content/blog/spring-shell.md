@@ -11,12 +11,12 @@ likes: 0
 ---
 
 <figure>
-![Determined little fellow.](/images/dc9b92_da588e0492424e6ba84b7615c488fdd7~mv2.jpg)
+<img src="/images/dc9b92_da588e0492424e6ba84b7615c488fdd7~mv2.jpg" alt="Determined little fellow." loading="lazy">
 <figcaption>Determined little fellow.</figcaption>
 </figure>
 
 <figure>
-![Dangerous territory](/images/dc9b92_24794e07b7eb4b02ad71362107787757~mv2.jpg)
+<img src="/images/dc9b92_24794e07b7eb4b02ad71362107787757~mv2.jpg" alt="Dangerous territory" loading="lazy">
 <figcaption>Dangerous territory</figcaption>
 </figure>
 

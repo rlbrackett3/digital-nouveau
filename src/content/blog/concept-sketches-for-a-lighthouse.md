@@ -11,7 +11,7 @@ likes: 0
 ---
 
 <figure>
-![Flickering Beacon](/images/dc9b92_35258d145bcd494ab50fc637782efe6a~mv2.jpg)
+<img src="/images/dc9b92_35258d145bcd494ab50fc637782efe6a~mv2.jpg" alt="Flickering Beacon" loading="lazy">
 <figcaption>Flickering Beacon</figcaption>
 </figure>
 
