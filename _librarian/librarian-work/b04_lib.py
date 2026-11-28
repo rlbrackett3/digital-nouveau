@@ -32,10 +32,14 @@ def norm_title(t):
     toks = [w for w in t.split() if w not in STOP]
     return ' '.join(toks) if toks else t.strip()
 
-def tmatch(a, b):
+def tmatch(a, b, strict=False):
     if not a or not b:
         return False
-    if a == b or a in b or b in a:
+    if a == b:
+        return True
+    if strict:
+        return False  # no author info to corroborate: require exact normalized equality
+    if a in b or b in a:
         return True
     return difflib.SequenceMatcher(None, a, b).ratio() >= 0.85
 
@@ -79,11 +83,11 @@ def merge_enrichment(key, record):
     finally:
         _unlock(fh)
 
-def merge_manifest(key, fname):
+def merge_manifest(key, fname, source='openlibrary'):
     fh = _lock()
     try:
         m = json.load(open(MAN))
-        m[key] = [{"f": fname, "prov": "harvest"}]
+        m[key] = [{"f": fname, "prov": "harvest", "verified": f"{TODAY} via {source}"}]
         tmp = MAN + '.tmp'
         json.dump(m, open(tmp, 'w'), indent=2, ensure_ascii=False)
         os.replace(tmp, MAN)

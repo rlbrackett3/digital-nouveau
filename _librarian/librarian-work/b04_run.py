@@ -14,7 +14,7 @@ for row in rows:
     result = None
     # 1) OpenLibrary
     for doc in ol_search(title, authors):
-        if tmatch(nt, norm_title(doc.get('title', ''))) and amatch(authors, doc.get('author_name', [])):
+        if tmatch(nt, norm_title(doc.get('title', '')), strict=not authors.strip()) and amatch(authors, doc.get('author_name', [])):
             rec = {'verified': f'{TODAY} via openlibrary'}
             if doc.get('first_publish_year'):
                 rec['year'] = str(doc['first_publish_year'])
@@ -36,8 +36,8 @@ for row in rows:
         for it in cr_search(title, authors):
             ctitle = (it.get('title') or [''])[0]
             cauth = [a.get('family', '') for a in it.get('author', [])] or \
-                    [c.get('name', '') for c in it.get('container-title', [])]
-            if tmatch(nt, norm_title(ctitle)) and amatch(authors, cauth):
+                    [c for c in it.get('container-title', []) if isinstance(c, str)]
+            if tmatch(nt, norm_title(ctitle), strict=not authors.strip()) and amatch(authors, cauth):
                 rec = {'verified': f'{TODAY} via crossref'}
                 dp = (it.get('published-print') or it.get('published') or {}).get('date-parts')
                 if dp and dp[0] and dp[0][0]:

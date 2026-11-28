@@ -744,6 +744,81 @@
    "with_cover": true
   },
   {
+   "key": "pale-blue-dot-a-vision-of-the-human-future-in-space",
+   "title": "Pale Blue Dot: A Vision of the Human Future in Space",
+   "authors": "Carl Sagan.",
+   "year": "1994",
+   "isbn": "9780679438410",
+   "cite": "Carl Sagan. *Pale Blue Dot: A Vision of the Human Future in Space*. Random House, 1994. ISBN 9780679438410 \u2014 [publisher page (PRH)](https://www.penguinrandomhouse.com/books/159735/pale-blue-dot-by-carl-sagan)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "pale-blue-dot-a-vision-of-the-human-future-in-space-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "carl-sagan",
+     "title": "10 Carl Sagan"
+    }
+   ],
+   "verified": "2026-11-28 via openlibrary",
+   "with_cover": true
+  },
+  {
+   "key": "perceptrons-an-introduction-to-computational-geometry",
+   "title": "Perceptrons: An Introduction to Computational Geometry",
+   "authors": "Marvin Minsky & Seymour Papert.",
+   "year": "1969",
+   "isbn": "9780262130431",
+   "cite": "Marvin Minsky & Seymour Papert. *Perceptrons: An Introduction to Computational Geometry*. Expanded ed. MIT Press, 1988. DOI [10.7551/mitpress/11301.001.0001](https://doi.org/10.7551/mitpress/11301.001.0001) (MIT Press e-edition) \u2014 [crossref](https://doi.org/10.7551/mitpress/11301.001.0001)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "perceptrons-an-introduction-to-computational-geometry-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "marvin-minsky",
+     "title": "05 Marvin Minsky"
+    }
+   ],
+   "verified": "2026-11-28 via openlibrary",
+   "with_cover": true
+  },
+  {
+   "key": "performative-architecture-beyond-instrumentality",
+   "title": "Performative Architecture: Beyond Instrumentality",
+   "authors": "B. Kolarevic",
+   "year": "2007",
+   "isbn": "9780415700832",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "performative-architecture-beyond-instrumentality-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "performative-architecture-beyond-instrumentality",
+     "title": "Performative Architecture: Beyond Instrumentality"
+    }
+   ],
+   "verified": "2026-11-28 via openlibrary",
+   "with_cover": true
+  },
+  {
    "key": "radical-cartography-how-changing-our-maps-can-change-our-wor",
    "title": "Radical Cartography: How Changing Our Maps Can Change Our World",
    "authors": "Rankin, William.",
@@ -766,6 +841,31 @@
     }
    ],
    "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "rainbows-end",
+   "title": "Rainbows End",
+   "authors": "Vernor Vinge.",
+   "year": "2006",
+   "isbn": "9780812536362",
+   "cite": "Vernor Vinge. *Rainbows End*. Tor Books, 2006. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975712W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "rainbows-end-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "vernor-vinge",
+     "title": "08 Vernor Vinge"
+    }
+   ],
+   "verified": "2026-11-28 via openlibrary",
    "with_cover": true
   },
   {
@@ -2647,7 +2747,8 @@
      "title": "15 Karen Barad"
     }
    ],
-   "verified": "",
+   "verified": "2026-11-28 via crossref",
+   "publisher": "Det Kgl. Bibliotek/Royal Danish Library",
    "with_cover": false
   },
   {
@@ -2655,7 +2756,7 @@
    "title": "Objectile: Fast-Wood \u2014 A Brouillon Project",
    "authors": "Bernard Cache & Patrick Beauc\u00e9.",
    "year": "2007",
-   "isbn": "",
+   "isbn": "9783990430408",
    "cite": "Bernard Cache & Patrick Beauc\u00e9. *Objectile: Fast-Wood \u2014 A Brouillon Project*. Springer Vienna (Springer record titled 'Objectile'), 2007. DOI [10.1007/978-3-211-69295-0](https://doi.org/10.1007/978-3-211-69295-0) \u2014 [crossref](https://doi.org/10.1007/978-3-211-69295-0)",
    "type": "book",
    "source": "bib",
@@ -2667,33 +2768,13 @@
      "title": "13 Bernard Cache"
     }
    ],
-   "verified": "",
-   "with_cover": false
-  },
-  {
-   "key": "pale-blue-dot-a-vision-of-the-human-future-in-space",
-   "title": "Pale Blue Dot: A Vision of the Human Future in Space",
-   "authors": "Carl Sagan.",
-   "year": "",
-   "isbn": "9780679438410",
-   "cite": "Carl Sagan. *Pale Blue Dot: A Vision of the Human Future in Space*. Random House, 1994. ISBN 9780679438410 \u2014 [publisher page (PRH)](https://www.penguinrandomhouse.com/books/159735/pale-blue-dot-by-carl-sagan)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "carl-sagan",
-     "title": "10 Carl Sagan"
-    }
-   ],
-   "verified": "",
+   "verified": "2026-11-28 via openlibrary",
    "with_cover": false
   },
   {
    "key": "parametricism-a-new-global-style-for-architecture-and-urban-",
    "title": "Parametricism: A New Global Style for Architecture and Urban Design",
-   "authors": "",
+   "authors": "Schumacher",
    "year": "2008",
    "isbn": "",
    "cite": "",
@@ -2707,47 +2788,8 @@
      "title": "Parametricism: A New Global Style for Architecture and Urban Design"
     }
    ],
-   "verified": "",
-   "with_cover": false
-  },
-  {
-   "key": "perceptrons-an-introduction-to-computational-geometry",
-   "title": "Perceptrons: An Introduction to Computational Geometry",
-   "authors": "Marvin Minsky & Seymour Papert.",
-   "year": "",
-   "isbn": "",
-   "cite": "Marvin Minsky & Seymour Papert. *Perceptrons: An Introduction to Computational Geometry*. Expanded ed. MIT Press, 1988. DOI [10.7551/mitpress/11301.001.0001](https://doi.org/10.7551/mitpress/11301.001.0001) (MIT Press e-edition) \u2014 [crossref](https://doi.org/10.7551/mitpress/11301.001.0001)",
-   "type": "paper",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "marvin-minsky",
-     "title": "05 Marvin Minsky"
-    }
-   ],
-   "verified": "",
-   "with_cover": false
-  },
-  {
-   "key": "performative-architecture-beyond-instrumentality",
-   "title": "Performative Architecture: Beyond Instrumentality",
-   "authors": "",
-   "year": "2007",
-   "isbn": "",
-   "cite": "",
-   "type": "book",
-   "source": "zotero",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "refs",
-     "key": "performative-architecture-beyond-instrumentality",
-     "title": "Performative Architecture: Beyond Instrumentality"
-    }
-   ],
-   "verified": "",
+   "verified": "2026-11-28 via crossref",
+   "publisher": "Wiley",
    "with_cover": false
   },
   {
@@ -2767,7 +2809,7 @@
      "title": "16 Manuel Delanda"
     }
    ],
-   "verified": "",
+   "verified": "2026-11-28 via openlibrary",
    "with_cover": false
   },
   {
@@ -2787,7 +2829,8 @@
      "title": "15 Karen Barad"
     }
    ],
-   "verified": "",
+   "verified": "2026-11-28 via crossref",
+   "publisher": "Springer International Publishing",
    "with_cover": false
   },
   {
@@ -2833,7 +2876,7 @@
   {
    "key": "programming-stiff-inflatable-shells-from-planar-patterned-fa",
    "title": "Programming stiff inflatable shells from planar patterned fabrics",
-   "authors": "",
+   "authors": "Si\u00e9fert & Reyssat & Bico & Roman",
    "year": "2020",
    "isbn": "",
    "cite": "",
@@ -2847,7 +2890,8 @@
      "title": "Programming stiff inflatable shells from planar patterned fabrics"
     }
    ],
-   "verified": "",
+   "verified": "2026-11-28 via crossref",
+   "publisher": "Royal Society of Chemistry (RSC)",
    "with_cover": false
   },
   {
@@ -2868,12 +2912,13 @@
     }
    ],
    "verified": "2026-11-28",
+   "publisher": "The MIT Press",
    "with_cover": false
   },
   {
    "key": "purposeful-pursuits-leveraging-the-epistemic-practices-of-th",
    "title": "Purposeful Pursuits: Leveraging the Epistemic Practices of the Arts and Sciences",
-   "authors": "",
+   "authors": "Bevan & Peppler & Rosin & Scarff",
    "year": "2019",
    "isbn": "",
    "cite": "",
@@ -2887,7 +2932,8 @@
      "title": "Purposeful Pursuits: Leveraging the Epistemic Practices of the Arts and Sciences"
     }
    ],
-   "verified": "",
+   "verified": "2026-11-28 via crossref",
+   "publisher": "Springer International Publishing",
    "with_cover": false
   },
   {
@@ -2907,27 +2953,8 @@
      "title": "15 Karen Barad"
     }
    ],
-   "verified": "",
-   "with_cover": false
-  },
-  {
-   "key": "rainbows-end",
-   "title": "Rainbows End",
-   "authors": "Vernor Vinge.",
-   "year": "2006",
-   "isbn": "",
-   "cite": "Vernor Vinge. *Rainbows End*. Tor Books, 2006. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975712W)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "vernor-vinge",
-     "title": "08 Vernor Vinge"
-    }
-   ],
-   "verified": "",
+   "verified": "2026-11-28 via crossref",
+   "publisher": "Edinburgh University Press",
    "with_cover": false
   },
   {
@@ -2968,6 +2995,7 @@
     }
    ],
    "verified": "2026-11-28",
+   "publisher": "Springer Science and Business Media LLC",
    "with_cover": false
   },
   {
@@ -2988,6 +3016,7 @@
     }
    ],
    "verified": "2026-11-28",
+   "publisher": "MDPI AG",
    "with_cover": false
   },
   {
@@ -4156,10 +4185,7 @@
   "natural-energy-and-vernacular-architecture",
   "nature-s-queer-performativity",
   "objectile-fast-wood-a-brouillon-project",
-  "pale-blue-dot-a-vision-of-the-human-future-in-space",
   "parametricism-a-new-global-style-for-architecture-and-urban-",
-  "perceptrons-an-introduction-to-computational-geometry",
-  "performative-architecture-beyond-instrumentality",
   "philosophy-and-simulation-the-emergence-of-synthetic-reason",
   "posthumanist-performativity-toward-an-understanding-of-how-m",
   "practice-education-representation",
@@ -4168,7 +4194,6 @@
   "proxistant-vision-motion-navigation-scale",
   "purposeful-pursuits-leveraging-the-epistemic-practices-of-th",
   "quantum-entanglements-and-hauntological-relations-of-inherit",
-  "rainbows-end",
   "references-zotero-bibliography",
   "reflection-in-co-action-ai-joins-the-crit",
   "reframing-bim-toward-epistemic-resilience-in-existing-buildi",
