@@ -12,7 +12,7 @@ function chip(kind,x){const s=slugof(x);return `<span class="clk" onclick="event
 function detGenres(b){const g=genlist(b);return `<div class="h">GENRES</div>`+L(g.length?g.map(x=>chip('genre',x)).join('  '):esc(b.genre||'\u2014'))}
 function bget(k){return PAGEDATA.BOOKS.find(x=>x.key==k)}
 function stat(b){var raw=b.status||'read';return raw.split('#')[0].trim()}
-function covers(b){const e=MULTI[b.key]||[];let c=e.map(f=>'/assets/covers-multi/'+b.key+'/'+f);if(!c.length&&b.cover)c=['/assets/covers/'+b.cover];return c}
+function covers(b){const e=MULTI[b.key]||[];let c=e.map(f=>'/assets/covers-multi/'+b.key+'/'+f);if(!c.length&&b.cover)c=['/assets/covers-multi/'+b.cover];return c}
 /* lightbox */
 let lbset=[],lbix=0;
 function lb(arr,i){if(!arr.length)return;lbset=arr;lbix=i||0;document.getElementById('lbimg').src=lbset[lbix];document.getElementById('lbcnt').textContent=(lbix+1)+' / '+lbset.length;document.getElementById('lightbox').style.display='flex'}
@@ -115,7 +115,7 @@ function renderIdx(kind,slug){
  (()=>{const c=document.getElementById('lib-count');if(c)c.textContent=bs.length+' books'})();
 }
 /* boot */
-Promise.all([fetch('/assets/data/skyfi-v8.json').then(r=>r.json()).catch(()=>({})),
+Promise.all([fetch('/assets/data/skyfi-v9.json').then(r=>r.json()).catch(()=>({})),
              fetch('/assets/covers-multi/manifest.json').then(r=>r.json()).catch(()=>({}))])
 .then(([D,M])=>{Object.assign(PAGEDATA,D);MULTI=M;boot()});
 function boot(){
