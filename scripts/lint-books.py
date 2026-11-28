@@ -59,13 +59,19 @@ orphans = [f for f in os.listdir(COVERS)
 if orphans:
     warns.append(f"orphan cover files (not in manifest): {orphans}")
 
-# 5) every registry cover reference resolves
+# 5) every registry cover reference resolves (bare filename in covers dir)
+deposits = 0
 for b in reg:
     for c in b.get("covers", []):
-        f = c["f"]
-        if not (f.startswith(COVERS) or os.path.isabs(f)):
-            if not os.path.exists(os.path.join(ROOT, f)):
+        if c.get("prov") == "deposit":
+            deposits += 1
+        f = os.path.basename(c["f"])
+        if not (os.path.isabs(c["f"]) or c["f"].startswith(COVERS)):
+            if not os.path.exists(os.path.join(COVERS, f)):
                 fails.append(f"book cover ref unresolvable: {b['key']}/{f}")
+if deposits:
+    warns.append(f"{deposits} cover(s) prov=deposit awaiting source_url provenance "
+                 f"in librarian card comments")
 
 for w in warns:
     print("WARN:", w)

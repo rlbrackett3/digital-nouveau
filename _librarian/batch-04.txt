@@ -1,11 +1,11 @@
-nature-s-queer-performativity	Nature's Queer Performativity	Karen Barad.	y=2011	cited=1	src=bib
-objectile-fast-wood-a-brouillon-project	Objectile: Fast-Wood — A Brouillon Project	Bernard Cache & Patrick Beaucé	y=2007	cited=1	src=bib
-pale-blue-dot-a-vision-of-the-human-future-in-space	Pale Blue Dot: A Vision of the Human Future in Space	Carl Sagan.	y=?	cited=1	src=bib
-parametricism-a-new-global-style-for-architecture-and-urban-	Parametricism: A New Global Style for Architecture and Urban Design		y=2008	cited=1	src=zotero
-perceptrons-an-introduction-to-computational-geometry	Perceptrons: An Introduction to Computational Geometry	Marvin Minsky & Seymour Papert	y=?	cited=1	src=bib
-performative-architecture-beyond-instrumentality	Performative Architecture: Beyond Instrumentality		y=2007	cited=1	src=zotero
-philosophy-and-simulation-the-emergence-of-synthetic-reason	Philosophy and Simulation: The Emergence of Synthetic Reason	Manuel DeLanda.	y=2004	cited=1	src=bib
-posthumanist-performativity-toward-an-understanding-of-how-m	Posthumanist Performativity: Toward an Understanding of How Matter Com	Karen Barad.	y=2003	cited=1	src=bib
+#nature-s-queer-performativity	Nature's Queer Performativity	Karen Barad.	y=2011	cited=1	src=bib
+#objectile-fast-wood-a-brouillon-project	Objectile: Fast-Wood — A Brouillon Project	Bernard Cache & Patrick Beaucé	y=2007	cited=1	src=bib
+#pale-blue-dot-a-vision-of-the-human-future-in-space	Pale Blue Dot: A Vision of the Human Future in Space	Carl Sagan.	y=?	cited=1	src=bib
+#parametricism-a-new-global-style-for-architecture-and-urban-	Parametricism: A New Global Style for Architecture and Urban Design		y=2008	cited=1	src=zotero
+#perceptrons-an-introduction-to-computational-geometry	Perceptrons: An Introduction to Computational Geometry	Marvin Minsky & Seymour Papert	y=?	cited=1	src=bib
+#performative-architecture-beyond-instrumentality	Performative Architecture: Beyond Instrumentality		y=2007	cited=1	src=zotero
+#philosophy-and-simulation-the-emergence-of-synthetic-reason	Philosophy and Simulation: The Emergence of Synthetic Reason	Manuel DeLanda.	y=2004	cited=1	src=bib
+#posthumanist-performativity-toward-an-understanding-of-how-m	Posthumanist Performativity: Toward an Understanding of How Matter Com	Karen Barad.	y=2003	cited=1	src=bib
 practice-education-representation	Practice, Education, Representation	Allen, Colin, and Paul Irwin.	y=2009	cited=1	src=bib
 practices-of-copying-in-early-modern-european-architecture-1	Practices of Copying in Early Modern European Architecture (1400–1700)	Merrill, Elizabeth & De Raedt,	y=2026	cited=1	src=bib
 programming-stiff-inflatable-shells-from-planar-patterned-fa	Programming stiff inflatable shells from planar patterned fabrics		y=2020	cited=1	src=zotero

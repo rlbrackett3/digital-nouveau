@@ -1,111 +1,159 @@
 {
- "a-deepness-in-the-sky": {
-  "authors": "Vernor Vinge",
-  "isbn": "1857988256",
-  "verified": "2026-11-28 via openlibrary"
- },
- "a-fire-upon-the-deep": {
-  "authors": "Vernor Vinge",
-  "isbn": "9780606159814",
-  "verified": "2026-11-28 via openlibrary"
- },
- "a-framework-for-k-12-science-education-practices-crosscuttin": {
-  "authors": "National Research Council (U.S.). Committee on a Conceptual Framework for New K-12 Science Education Standards",
-  "isbn": "0309217423",
-  "verified": "2026-11-28 via openlibrary"
- },
- "a-new-materialist-cartography-for-converging-architectural-t": {
-  "year": "2025",
-  "authors": "Çakan Ayşegül; Savaşır Gökçeçiçek",
-  "publisher": "ITU Press, Press of the Istanbul Technical University",
-  "doi": "10.58278/0.2025.78",
-  "verified": "2026-11-28 via crossref"
- },
- "a-new-philosophy-of-society-assemblage-theory-and-social-com": {
-  "authors": "Manuel DeLanda",
-  "isbn": "9781441114488",
-  "verified": "2026-11-28 via openlibrary"
- },
- "a-thousand-plateaus-capitalism-and-schizophrenia": {
-  "year": "1989",
-  "authors": "Gilman Sander L.; Deleuze Gilles; Guattari Felix; Massumi Brian",
-  "publisher": "JSTOR",
-  "verified": "2026-11-28 via openlibrary",
-  "isbn": "8573260505"
- },
- "a-thousand-years-of-nonlinear-history": {
-  "authors": "Manuel De Landa; Manuel DeLanda",
-  "isbn": "9780942299922",
-  "verified": "2026-11-28 via openlibrary"
- },
- "a-topological-picturebook": {
-  "authors": "George K. Francis",
-  "isbn": "9780387345420",
-  "verified": "2026-11-28 via openlibrary"
- },
- "anti-oedipus-capitalism-and-schizophrenia": {
-  "year": "2013",
-  "authors": "Deleuze Gilles; Guattari Félix",
-  "publisher": "Bloomsbury Publishing Plc",
-  "doi": "10.5040/9781350251984",
-  "verified": "2026-11-28 via crossref"
- },
- "architectural-representation-and-the-perspective-hinge": {
-  "authors": "Alberto Pérez-Gómez; Louise Pelletier",
-  "isbn": "0262661136",
-  "verified": "2026-11-28 via openlibrary"
- },
- "architecture": {
-  "year": "2025",
-  "authors": "Huang, Sheng-Yang",
-  "publisher": "MDPI AG (journal: Architecture, 5(4):132)",
-  "doi": "10.3390/architecture5040132",
-  "verified": "2026-11-28 via crossref (direct DOI lookup from registry cite field; earlier fuzzy match to 'Liquid Architecture' thesis rejected as false positive)"
- },
- "architecture-and-disjunction": {
-  "authors": "Bernard Tschumi",
-  "isbn": "0262200945",
-  "verified": "2026-11-28 via openlibrary"
- },
- "architecture-as-environmental-media-rendering-the-planetary": {
-  "year": "2025",
-  "authors": "Jacobs Daniel",
-  "publisher": "Routledge",
-  "doi": "10.4324/9781003489146",
-  "verified": "2026-11-28 via crossref"
- },
- "architecture-in-the-age-of-divided-representation": {
-  "authors": "Dalibor Vesely",
-  "isbn": "9781417561865",
-  "verified": "2026-11-28 via openlibrary"
- },
- "architecture-of-the-bight-of-biafra-spatial-entanglements": {
-  "authors": "Joseph Godlewski",
-  "isbn": "1003854923",
-  "verified": "2026-11-28 via openlibrary"
- },
- "artifact-driven-llm-integration-for-mouseless-design-workflo": {
-  "year": "2026",
-  "authors": "Lee Ghang; Park Sejin; Yang Soo-in",
-  "publisher": "Elsevier BV",
-  "doi": "10.1016/j.autcon.2026.106766",
-  "verified": "2026-11-28 via crossref"
- },
- "assemblage-theory": {
-  "authors": "Manuel DeLanda",
-  "isbn": "1474413641",
-  "verified": "2026-11-28 via openlibrary"
- },
- "science-fiction-ecophysical-apparatus-and-skizoid-machines-a": {
-  "year": "2010",
-  "authors": "Roche François",
-  "publisher": "Wiley",
-  "doi": "10.1002/ad.1164",
-  "verified": "2026-11-28 via crossref"
- },
- "translations-from-drawing-to-building-and-other-essays": {
-  "authors": "Robin Evans",
-  "isbn": "187089068X",
-  "verified": "2026-11-28 via openlibrary"
- }
+  "a-deepness-in-the-sky": {
+    "authors": "Vernor Vinge",
+    "isbn": "1857988256",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "a-fire-upon-the-deep": {
+    "authors": "Vernor Vinge",
+    "isbn": "9780606159814",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "a-framework-for-k-12-science-education-practices-crosscuttin": {
+    "authors": "National Research Council (U.S.). Committee on a Conceptual Framework for New K-12 Science Education Standards",
+    "isbn": "0309217423",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "a-new-materialist-cartography-for-converging-architectural-t": {
+    "authors": "Çakan Ayşegül; Savaşır Gökçeçiçek",
+    "doi": "10.58278/0.2025.78",
+    "publisher": "ITU Press, Press of the Istanbul Technical University",
+    "verified": "2026-11-28 via crossref",
+    "year": "2025"
+  },
+  "a-new-philosophy-of-society-assemblage-theory-and-social-com": {
+    "authors": "Manuel DeLanda",
+    "isbn": "9781441114488",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "a-thousand-plateaus-capitalism-and-schizophrenia": {
+    "authors": "Gilman Sander L.; Deleuze Gilles; Guattari Felix; Massumi Brian",
+    "isbn": "8573260505",
+    "publisher": "JSTOR",
+    "verified": "2026-11-28 via openlibrary",
+    "year": "1989"
+  },
+  "a-thousand-years-of-nonlinear-history": {
+    "authors": "Manuel De Landa; Manuel DeLanda",
+    "isbn": "9780942299922",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "a-topological-picturebook": {
+    "authors": "George K. Francis",
+    "isbn": "9780387345420",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "anti-oedipus-capitalism-and-schizophrenia": {
+    "authors": "Deleuze Gilles; Guattari Félix",
+    "doi": "10.5040/9781350251984",
+    "publisher": "Bloomsbury Publishing Plc",
+    "verified": "2026-11-28 via crossref",
+    "year": "2013"
+  },
+  "architectural-representation-and-the-perspective-hinge": {
+    "authors": "Alberto Pérez-Gómez; Louise Pelletier",
+    "isbn": "0262661136",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "architecture": {
+    "authors": "Huang, Sheng-Yang",
+    "doi": "10.3390/architecture5040132",
+    "publisher": "MDPI AG (journal: Architecture, 5(4):132)",
+    "verified": "2026-11-28 via crossref (direct DOI lookup from registry cite field; earlier fuzzy match to 'Liquid Architecture' thesis rejected as false positive)",
+    "year": "2025"
+  },
+  "architecture-and-disjunction": {
+    "authors": "Bernard Tschumi",
+    "isbn": "0262200945",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "architecture-as-environmental-media-rendering-the-planetary": {
+    "authors": "Jacobs Daniel",
+    "doi": "10.4324/9781003489146",
+    "publisher": "Routledge",
+    "verified": "2026-11-28 via crossref",
+    "year": "2025"
+  },
+  "architecture-in-the-age-of-divided-representation": {
+    "authors": "Dalibor Vesely",
+    "isbn": "9781417561865",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "architecture-of-the-bight-of-biafra-spatial-entanglements": {
+    "authors": "Joseph Godlewski",
+    "isbn": "1003854923",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "artifact-driven-llm-integration-for-mouseless-design-workflo": {
+    "authors": "Lee Ghang; Park Sejin; Yang Soo-in",
+    "doi": "10.1016/j.autcon.2026.106766",
+    "publisher": "Elsevier BV",
+    "verified": "2026-11-28 via crossref",
+    "year": "2026"
+  },
+  "assemblage-theory": {
+    "authors": "Manuel DeLanda",
+    "isbn": "1474413641",
+    "verified": "2026-11-28 via openlibrary"
+  },
+  "nature-s-queer-performativity": {
+    "authors": "Barad",
+    "publisher": "Det Kgl. Bibliotek/Royal Danish Library",
+    "verified": "2026-11-28 via crossref",
+    "year": "2012"
+  },
+  "objectile-fast-wood-a-brouillon-project": {
+    "authors": "Patrick Beaucé & Bernard Cache",
+    "isbn": "9783990430408",
+    "verified": "2026-11-28 via openlibrary",
+    "year": "2007"
+  },
+  "pale-blue-dot-a-vision-of-the-human-future-in-space": {
+    "authors": "Carl Sagan",
+    "isbn": "9788571645363",
+    "verified": "2026-11-28 via openlibrary",
+    "year": "1994"
+  },
+  "parametricism-a-new-global-style-for-architecture-and-urban-": {
+    "authors": "Schumacher",
+    "publisher": "Wiley",
+    "verified": "2026-11-28 via crossref",
+    "year": "2009"
+  },
+  "perceptrons-an-introduction-to-computational-geometry": {
+    "authors": "Marvin Minsky & Seymour Papert & Léon Bottou",
+    "isbn": "9780262130431",
+    "verified": "2026-11-28 via openlibrary",
+    "year": "1969"
+  },
+  "performative-architecture-beyond-instrumentality": {
+    "authors": "B. Kolarevic",
+    "isbn": "9780415700832",
+    "verified": "2026-11-28 via openlibrary",
+    "year": "2005"
+  },
+  "philosophy-and-simulation-the-emergence-of-synthetic-reason": {
+    "authors": "Manuel DeLanda",
+    "isbn": "9781350096776",
+    "verified": "2026-11-28 via openlibrary",
+    "year": "2011"
+  },
+  "posthumanist-performativity-toward-an-understanding-of-how-m": {
+    "authors": "Barad",
+    "publisher": "Springer International Publishing",
+    "verified": "2026-11-28 via crossref",
+    "year": "2018"
+  },
+  "science-fiction-ecophysical-apparatus-and-skizoid-machines-a": {
+    "authors": "Roche François",
+    "doi": "10.1002/ad.1164",
+    "publisher": "Wiley",
+    "verified": "2026-11-28 via crossref",
+    "year": "2010"
+  },
+  "translations-from-drawing-to-building-and-other-essays": {
+    "authors": "Robin Evans",
+    "isbn": "187089068X",
+    "verified": "2026-11-28 via openlibrary"
+  }
 }

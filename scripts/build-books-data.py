@@ -235,6 +235,19 @@ def main():
                 if os.path.exists(p) and not any(c["f"] == p for c in rec["covers"]):
                     rec["covers"].append({"f": p, "prov": prov})
 
+    # --- disk deposits: any <key>-*.jpg the librarian dropped without manifest bookkeeping ---
+    by_key = {r["key"]: r for r in reg.values()}
+    referenced = {os.path.basename(c["f"]) for r in reg.values() for c in r["covers"]}
+    for fn in sorted(os.listdir(COVERS_DIR)):
+        if not fn.endswith((".jpg", ".jpeg", ".png")) or fn in referenced:
+            continue
+        stem = fn.rsplit(".", 1)[0]
+        for bkey in sorted(by_key, key=len, reverse=True):  # longest key first
+            if stem == bkey or stem.startswith(bkey + "-"):
+                by_key[bkey]["covers"].append(
+                    {"f": os.path.join(COVERS_DIR, fn), "prov": "deposit"})
+                break
+
     # --- librarian enrichments (API-verified metadata deposits) ---
     enr_path = os.path.join(OUT_DIR, "books-enrichments.json")
     if os.path.exists(enr_path):
