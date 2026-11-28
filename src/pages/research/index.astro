@@ -1,21 +1,11 @@
 ---
 import SiteLayout from '../../components/SiteLayout.astro';
 import pageCss from "../../assets/page.css?url";
+import kbCss from "../../assets/kb-lib.css?url";
 ---
 <SiteLayout title="research :: library">
 	<link rel="stylesheet" href={pageCss} />
-	<link rel="stylesheet" href="/assets/kb-lib.css" />
-	<style>
-		.sect{margin-top:26px}
-		.vflag{color:#5a5;margin-left:4px}
-		.thesis{color:#bbb}
-		.phdoc{max-height:480px;overflow:auto;padding-right:10px}
-		.phdoc .ph{color:#c84;margin:.9em 0 .3em;font-size:.95em}
-		h3.ph{font-size:1.05em}
-		.phdoc p,.phdoc li{color:#aaa;line-height:1.5}
-		.phdoc ul.ph{margin:.3em 0 .6em 1.2em}
-		.phdoc blockquote.ph{border-left:2px solid #444;margin:.5em 0;padding-left:12px;color:#888}
-	</style>
+	<link rel="stylesheet" href={kbCss} />
 	<main class="lib">
 <div class="wrap">
 <div class="zone">

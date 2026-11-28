@@ -1,16 +1,11 @@
 ---
 import SiteLayout from '../../components/SiteLayout.astro';
 import pageCss from "../../assets/page.css?url";
+import kbCss from "../../assets/kb-lib.css?url";
 ---
 <SiteLayout title="references :: library">
 	<link rel="stylesheet" href={pageCss} />
-	<link rel="stylesheet" href="/assets/kb-lib.css" />
-	<style>
-		.tchip{display:inline-block;border:1px solid #444;padding:1px 8px;margin-right:6px;cursor:pointer;font-size:.8em}
-		.tchip.on{border-color:#c84;color:#c84}
-		.vflag{color:#5a5;margin-left:4px}
-		.notep{white-space:pre-wrap;max-height:220px;overflow:auto}
-	</style>
+	<link rel="stylesheet" href={kbCss} />
 	<main class="lib">
 <div class="wrap">
 <div class="zone">
