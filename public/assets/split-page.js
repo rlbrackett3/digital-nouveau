@@ -55,7 +55,7 @@ function detMeta(b){let m=[L(esc(b.author)+' · '+cleanYear(b.year)),L(esc(b.gen
 function detSee(b){return b.comp_list.length?`<div class="h">APPEARS IN</div>`+b.comp_list.map(c=>L(`<span class="dim">${esc(c.title.replace(/^Comparison:\s*/i,''))}</span>`)).join(' · '):''}
 function detTags(b){const t=pub(b);return t.length?`<div class="h">TAGS</div>`+L(t.map(x=>chip('tag',x)).join('  ')):''}
 function detAxes(b){return b.axes&&b.axes.length?`<div class="h">AXES</div>`+L(`<span class="dim">${b.axes.map(esc).join(' · ')}</span>`):''}
-function covBlock(b){const c=covers(b);return c.length?`<div class="cov"><img ${c.length>1?`class="rot" data-urls='${JSON.stringify(c)}'`:''} src="${c[0]}">`:''}
+function covBlock(b){const c=covers(b);return c.length?`<div class="cov"><img ${c.length>1?`class="rot" data-urls='${JSON.stringify(c)}'`:''} src="${c[0]}"></div>`:''}
 function moreLink(b){return b.deep&&b.href?`<div class="more"><a href="${b.href}">would you like to know more? &rsaquo;</a></div>`:''}
 function panelCondensed(b){return covBlock(b)+`<div class="det">${detMeta(b)}${detTags(b)}${moreLink(b)}</div>`}
 function panelFull(b){return covBlock(b)+`<div class="det">${`<div class="h">PUBLISHED</div>`}${L(cleanYear(b.year))}${b.series?`<div class="h">SERIES</div>`+L(esc(b.series)):''}${detGenres(b)}${detAxes(b)}${`<div class="h">STATUS</div>`+L(stat(b)+' · '+stars(b.rating))}${detTags(b)}${moreLink(b)}</div>`}
