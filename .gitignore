@@ -6,3 +6,5 @@ dist/
 backups/
 .vscode/
 assets/
+!public/assets/
+!public/assets/**
