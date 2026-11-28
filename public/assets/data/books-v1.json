@@ -1,0 +1,4181 @@
+{
+ "BOOKS": [
+  {
+   "key": "drawing-codes-experimental-protocols-of-architectural-repres",
+   "title": "Drawing Codes: Experimental Protocols of Architectural Representation",
+   "authors": "Andrew Kudless & Adam Marcus (with essays by Ila Berman, Sarah Hearne, Amelyn Ng, John McMorrough).",
+   "year": "2024",
+   "isbn": "9781957183398",
+   "cite": "Andrew Kudless & Adam Marcus (with essays by Ila Berman, Sarah Hearne, Amelyn Ng, John McMorrough). *Drawing Codes: Experimental Protocols of Architectural Representation*. ORO Editions / CCA Architecture Books, 2024. ISBN 9781957183398",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "drawing-codes-experimental-protocols-of-architectural-repres-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "drawing-codes-computational-representation",
+     "title": "'Drawing Codes: Experimental Protocols of Architectural Representation'"
+    },
+    {
+     "sec": "research",
+     "key": "delcampo-drawingcodes",
+     "title": "02 DelCampo DrawingCodes"
+    },
+    {
+     "sec": "research",
+     "key": "kudless-marcus-drawing-codes",
+     "title": "08 Kudless Marcus Drawing Codes"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "animate-form",
+   "title": "Animate form",
+   "authors": "Greg Lynn",
+   "year": "1999",
+   "isbn": "9781568980836",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "animate-form-v1.jpg",
+     "prov": "vault"
+    },
+    {
+     "f": "animate-form-oo1568980833.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "animate-form",
+     "title": "Animate form"
+    },
+    {
+     "sec": "philosophy",
+     "key": "greg-lynn",
+     "title": "17 Greg Lynn"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "bodies-and-space-in-architectural-drawing-line-movement-and-",
+   "title": "Bodies and Space in Architectural Drawing: Line, Movement and Scale",
+   "authors": "Marian Macken & Carl Douglas.",
+   "year": "2026",
+   "isbn": "9781350385610",
+   "cite": "Marian Macken & Carl Douglas. *Bodies and Space in Architectural Drawing: Line, Movement and Scale*. Bloomsbury Visual Arts (Drawing In series), 2026. DOI: [10.5040/9781350385610](https://doi.org/10.5040/9781350385610) \u00b7 ISBN 9781350385580",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "bodies-and-space-in-architectural-drawing-line-movement-and--v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "bodies-space-embodied-drawing",
+     "title": "'Bodies and Space in Architectural Drawing: Line, Movement and Scale'"
+    },
+    {
+     "sec": "research",
+     "key": "macken-douglas-bodies-space-architectural-drawing",
+     "title": "18 Macken Douglas Bodies Space Architectural Drawing"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "graph-vision-digital-architecture-s-skeletons",
+   "title": "Graph Vision: Digital Architecture's Skeletons",
+   "authors": "Theodora Vardouli.",
+   "year": "2024",
+   "isbn": "9780262049016",
+   "cite": "Theodora Vardouli. *Graph Vision: Digital Architecture's Skeletons*. The MIT Press, 2024. ISBN 9780262049016",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "graph-vision-digital-architecture-s-skeletons-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "vardouli-graph-vision",
+     "title": "07 Vardouli Graph Vision"
+    },
+    {
+     "sec": "research",
+     "key": "vardouli-graph-vision-digital-skeletons",
+     "title": "10 Vardouli Graph Vision Digital Skeletons"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "the-logic-of-architecture-design-computation-and-cognition",
+   "title": "The Logic of Architecture: Design, Computation, and Cognition",
+   "authors": "Mitchell, William J.",
+   "year": "1990",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "the-logic-of-architecture-design-computation-and-cognition-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-logic-of-architecture-design-computation-and-cognition",
+     "title": "The Logic of Architecture: Design, Computation, and Cognition"
+    },
+    {
+     "sec": "research",
+     "key": "mitchell-computational-representation",
+     "title": "22 Mitchell Computational Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "also-known-as-uncovering-representational-frameworks-in-arch",
+   "title": "Also Known As: Uncovering Representational Frameworks in Architecture, Art, and Digital Media",
+   "authors": "Michelle JaJa Chang.",
+   "year": "2024",
+   "isbn": "9780262549110",
+   "cite": "Michelle JaJa Chang. *Also Known As: Uncovering Representational Frameworks in Architecture, Art, and Digital Media*. The MIT Press, 2024. ISBN 9780262549110",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "also-known-as-uncovering-representational-frameworks-in-arch-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "chang-also-known-as-representational-frameworks",
+     "title": "09 Chang Also Known As Representational Frameworks"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "architects-draw-freehand-fundamentals",
+   "title": "Architects Draw: Freehand Fundamentals",
+   "authors": "Gussow, Sue Ferguson.",
+   "year": "2008",
+   "isbn": "",
+   "cite": "Gussow, Sue Ferguson. *Architects Draw: Freehand Fundamentals*. Princeton Architectural Press, 2008.",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "architects-draw-freehand-fundamentals-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "gussow-architects-draw",
+     "title": "04 Gussow Architects Draw"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "architectural-drawings-as-investigating-devices-architecture",
+   "title": "Architectural Drawings as Investigating Devices: Architecture's Changing Scope in the 20th Century",
+   "authors": "Marianna Charitonidou.",
+   "year": "2023",
+   "isbn": "9781003372080",
+   "cite": "Marianna Charitonidou. *Architectural Drawings as Investigating Devices: Architecture's Changing Scope in the 20th Century*. Routledge (Routledge Research in Architecture), 2023. DOI: [10.4324/9781003372080](https://doi.org/10.4324/9781003372080) \u00b7 ISBN 9781032444185",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "architectural-drawings-as-investigating-devices-architecture-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "charitonidou-architectural-drawings-as-investigating-devices",
+     "title": "06 Charitonidou Architectural Drawings as Investigating Devices"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "architecture-and-ai-controlling-the-hallucination",
+   "title": "Architecture and AI: Controlling the Hallucination",
+   "authors": "El Moussaoui, M.",
+   "year": "2026",
+   "isbn": "9781003637691",
+   "cite": "El Moussaoui, M. *Architecture and AI: Controlling the Hallucination*. CRC Press (Taylor & Francis), 2026, 204 pp. DOI: [10.1201/9781003637691](https://doi.org/10.1201/9781003637691) \u00b7 ISBN 9781041067047 (print), 9781003637691 (e-book)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "architecture-and-ai-controlling-the-hallucination-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "elmoussaoui-architecture-ai-controlling-hallucination",
+     "title": "30 ElMoussaoui Architecture AI Controlling Hallucination"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "architecture-in-the-digital-age-design-and-manufacturing",
+   "title": "Architecture in the Digital Age: Design and Manufacturing",
+   "authors": "Branko Kolarevic (ed.)",
+   "year": "2003",
+   "isbn": "9780415278201",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "architecture-in-the-digital-age-design-and-manufacturing-v1.jpg",
+     "prov": "vault"
+    },
+    {
+     "f": "architecture-in-the-digital-age-design-and-manufacturing-oo9780415278201.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "architecture-in-the-digital-age-design-and-manufacturing",
+     "title": "Architecture in the Digital Age: Design and Manufacturing"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "architecture-form-space-and-order",
+   "title": "Architecture: Form, Space, and Order",
+   "authors": "Ching, Francis D. K.",
+   "year": "",
+   "isbn": "",
+   "cite": "Ching, Francis D. K. *Architecture: Form, Space, and Order*. Wiley.",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "architecture-form-space-and-order-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "ching-form-space-order",
+     "title": "01 Ching Form Space Order"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "compositional-intelligence-architectural-typology-through-ge",
+   "title": "Compositional Intelligence: Architectural Typology Through Generative AI",
+   "authors": "Koehler, D.",
+   "year": "2025",
+   "isbn": "9781003622055",
+   "cite": "Koehler, D. *Compositional Intelligence: Architectural Typology Through Generative AI*. Routledge, 2025, 256 pp. Foreword by Mario Carpo. DOI: [10.4324/9781003622055](https://doi.org/10.4324/9781003622055) \u00b7 ISBN 9781003622055 (ebook), 9781041030539 (pbk)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "compositional-intelligence-architectural-typology-through-ge-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "koehler-compositional-intelligence",
+     "title": "'Compositional Intelligence: Architectural Typology Through Generative AI'"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "computational-design-thinking",
+   "title": "Computational design thinking",
+   "authors": "Achim Menges; Sean Ahlquist",
+   "year": "2011",
+   "isbn": "9780470665657",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "computational-design-thinking-v1.jpg",
+     "prov": "vault"
+    },
+    {
+     "f": "computational-design-thinking-oo047066570X.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "computational-design-thinking",
+     "title": "Computational design thinking"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "de-re-aedificatoria-libri-decem",
+   "title": "De re aedificatoria libri decem",
+   "authors": "Alberti, Leon Battista.",
+   "year": "",
+   "isbn": "",
+   "cite": "Alberti, Leon Battista. *De re aedificatoria libri decem*. Composed 1443\u20131452; first printed Florence, 1485 (Nicolaus Laurentii). Modern English edition: *On the Art of Building in Ten Books*, trans. Rykwert/Leach/Tavernor, MIT Press, 1991 (ISBN 0-262-51060-X).",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "de-re-aedificatoria-libri-decem-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "alberti-de-re-aedificatoria",
+     "title": "20 Alberti De Re Aedificatoria"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "design-drawing",
+   "title": "Design Drawing",
+   "authors": "Ching, Francis D. K., and Steven P. Juroszek.",
+   "year": "2019",
+   "isbn": "",
+   "cite": "Ching, Francis D. K., and Steven P. Juroszek. *Design Drawing*. 5th ed., Wiley, 2019.",
+   "type": "paper",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "design-drawing-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "ching-design-drawing",
+     "title": "02 Ching Design Drawing"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "drawing-analogies-diagrams-in-art-theory-and-practice",
+   "title": "Drawing Analogies: Diagrams in Art, Theory and Practice",
+   "authors": "David Burrows, John Cussans, Dean Kenning & Mary Yacoob.",
+   "year": "2025",
+   "isbn": "9781350334762",
+   "cite": "David Burrows, John Cussans, Dean Kenning & Mary Yacoob. *Drawing Analogies: Diagrams in Art, Theory and Practice*. Bloomsbury Visual Arts, 2025 (open access). DOI: [10.5040/9781350334762](https://doi.org/10.5040/9781350334762) \u00b7 ISBN 9781350334731",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "drawing-analogies-diagrams-in-art-theory-and-practice-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "burrowscussanskenning-drawing-analogies-diagrammatic-reasoning",
+     "title": "15 BurrowsCussansKenning Drawing Analogies Diagrammatic Reasoning"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "drawing-as-placemaking-environment-history-and-identity",
+   "title": "Drawing as Placemaking: Environment, History and Identity",
+   "authors": "Jill Journeaux & Simon Woolham (eds.).",
+   "year": "2026",
+   "isbn": "9781350457072",
+   "cite": "Jill Journeaux & Simon Woolham (eds.). *Drawing as Placemaking: Environment, History and Identity*. Bloomsbury Visual Arts (Drawing In series), 2026. DOI: [10.5040/9781350457072](https://doi.org/10.5040/9781350457072) \u00b7 ISBN 9781350457072 (master) / 9781350457041 (hardback)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "drawing-as-placemaking-environment-history-and-identity-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "woolham-journeaux-drawing-as-placemaking",
+     "title": "13 Woolham Journeaux Drawing as Placemaking"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "eco-architecture",
+   "title": "Eco Architecture",
+   "authors": "",
+   "year": "2003",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "eco-architecture-oo9780737739961.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "eco-architecture",
+     "title": "Eco Architecture"
+    }
+   ],
+   "verified": "",
+   "with_cover": true
+  },
+  {
+   "key": "mapping-narratives-practices-and-spatial-inquiry",
+   "title": "Mapping: Narratives, Practices and Spatial Inquiry",
+   "authors": "Karunaratne, Gihan (ed.).",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Karunaratne, Gihan (ed.). *Mapping: Narratives, Practices and Spatial Inquiry*. Routledge Research in Planning and Urban Design. London: Routledge, 2025. ISBN 978-1-032-93420-4 \u00b7 332 pp. \u00b7 17 chapters",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "mapping-narratives-practices-and-spatial-inquiry-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "karunaratne-mapping-narratives-practices",
+     "title": "04 Karunaratne Mapping Narratives Practices"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "radical-cartography-how-changing-our-maps-can-change-our-wor",
+   "title": "Radical Cartography: How Changing Our Maps Can Change Our World",
+   "authors": "Rankin, William.",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Rankin, William. *Radical Cartography: How Changing Our Maps Can Change Our World*. New York: Viking (Penguin Random House), 2025. ISBN 978-0-525-55979-5 \u00b7 304 pp.",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "radical-cartography-how-changing-our-maps-can-change-our-wor-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "rankin-radical-cartography",
+     "title": "02 Rankin Radical Cartography"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "reality-modeled-after-images-architecture-and-aesthetics-aft",
+   "title": "Reality Modeled after Images: Architecture and Aesthetics after the Digital Image",
+   "authors": "Michael Young.",
+   "year": "2021",
+   "isbn": "9781003149682",
+   "cite": "Michael Young. *Reality Modeled after Images: Architecture and Aesthetics after the Digital Image*. Routledge, 2021. DOI: [10.4324/9781003149682](https://doi.org/10.4324/9781003149682) \u00b7 ISBN 9780367711832",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "reality-modeled-after-images-architecture-and-aesthetics-aft-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "young-reality-modeled-after-images",
+     "title": "05 Young Reality Modeled After Images"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "robotic-fabrication-in-architecture-art-and-design",
+   "title": "Robotic Fabrication in Architecture, Art and Design",
+   "authors": "",
+   "year": "2013",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "robotic-fabrication-in-architecture-art-and-design-oo3319046624.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "robotic-fabrication-in-architecture-art-and-design",
+     "title": "Robotic Fabrication in Architecture, Art and Design"
+    }
+   ],
+   "verified": "",
+   "with_cover": true
+  },
+  {
+   "key": "s-m-l-xl",
+   "title": "S,M,L,XL",
+   "authors": "Koolhaas, Rem / OMA & Mau, Bruce (ed. Jennifer Sigler; photography Hans Werlemann).",
+   "year": "",
+   "isbn": "",
+   "cite": "Koolhaas, Rem / OMA & Mau, Bruce (ed. Jennifer Sigler; photography Hans Werlemann). *S,M,L,XL*. New York: The Monacelli Press, 1995. 1,344 pp. ISBN 978-1-885254-01-6.",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "s-m-l-xl-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "koolhaas-collgraphs-layered-representation",
+     "title": "23 Koolhaas CollGraphs Layered Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "the-ai-design-revolution-from-representation-to-agentic-arch",
+   "title": "The AI Design Revolution: From Representation to Agentic Architecture",
+   "authors": "Neil Leach, Wanyu He, Daniel Bolojan & Theodoros Galanos.",
+   "year": "2026",
+   "isbn": "9781003347330",
+   "cite": "Neil Leach, Wanyu He, Daniel Bolojan & Theodoros Galanos. *The AI Design Revolution: From Representation to Agentic Architecture*. Routledge, 2026. DOI: [10.4324/9781003347330](https://doi.org/10.4324/9781003347330) \u00b7 ISBN 9781032388861",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "the-ai-design-revolution-from-representation-to-agentic-arch-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "leach-ai-design-revolution",
+     "title": "10 Leach AI Design Revolution"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "the-architectural-representation-of-islam-muslim-commissione",
+   "title": "The Architectural Representation of Islam: Muslim-Commissioned Mosque Design in the Netherlands",
+   "authors": "Roose, E.",
+   "year": "2025",
+   "isbn": "9789089641335",
+   "cite": "Roose, E. *The Architectural Representation of Islam: Muslim-Commissioned Mosque Design in the Netherlands*. Amsterdam University Press, 2009 (Leiden dissertation); Routledge reprint 2025. DOI: [10.5117/9789089641335](https://doi.org/10.5117/9789089641335) \u00b7 ISBN 9789089641335 (AUP), 9781003705222 (Routledge)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "the-architectural-representation-of-islam-muslim-commissione-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "roose-architectural-representation-of-islam",
+     "title": "'The Architectural Representation of Islam: Muslim-Commissioned Mosque Design in the Netherlands'"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "the-invention-of-order-on-the-coloniality-of-space",
+   "title": "The Invention of Order: On the Coloniality of Space",
+   "authors": "Deere, D.T.",
+   "year": "2026",
+   "isbn": "9781478029427",
+   "cite": "Deere, D.T. *The Invention of Order: On the Coloniality of Space*. Duke University Press (Radical Am\u00e9ricas), 2026, 160 pp. Foreword by Santiago Castro-G\u00f3mez. ISBN 9781478029427 (hardcover)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "the-invention-of-order-on-the-coloniality-of-space-v1.jpg",
+     "prov": "vault"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "deere-invention-of-order-coloniality-space",
+     "title": "22 Deere Invention of Order Coloniality Space"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "the-language-of-new-media",
+   "title": "The Language of New Media",
+   "authors": "",
+   "year": "2001",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "the-language-of-new-media-oo0262133741.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-language-of-new-media",
+     "title": "The Language of New Media"
+    }
+   ],
+   "verified": "",
+   "with_cover": true
+  },
+  {
+   "key": "the-reflective-practitioner",
+   "title": "The Reflective Practitioner",
+   "authors": "",
+   "year": "1983",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "the-reflective-practitioner-oo9780465068746.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-reflective-practitioner",
+     "title": "The Reflective Practitioner"
+    }
+   ],
+   "verified": "",
+   "with_cover": true
+  },
+  {
+   "key": "the-shape-of-design",
+   "title": "The Shape of Design",
+   "authors": "",
+   "year": "2012",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [
+    {
+     "f": "the-shape-of-design-oo9780985472207.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-shape-of-design",
+     "title": "The Shape of Design"
+    }
+   ],
+   "verified": "",
+   "with_cover": true
+  },
+  {
+   "key": "translations-from-drawing-to-building-and-other-essays",
+   "title": "Translations from Drawing to Building and Other Essays",
+   "authors": "Evans, Robin.",
+   "year": "2005",
+   "isbn": "",
+   "cite": "Evans, Robin. *Translations from Drawing to Building and Other Essays*. AA Publications, 2005.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "evans-translations",
+     "title": "06 Evans Translations"
+    },
+    {
+     "sec": "philosophy",
+     "key": "robin-evans",
+     "title": "02 Robin Evans"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "science-fiction-ecophysical-apparatus-and-skizoid-machines-a",
+   "title": "(Science) Fiction, Ecophysical Apparatus and Skizoid Machines: Animism, Vitalism and Machinism\u2026",
+   "authors": "Fran\u00e7ois Roche.",
+   "year": "2010",
+   "isbn": "",
+   "cite": "Fran\u00e7ois Roche. *(Science) Fiction, Ecophysical Apparatus and Skizoid Machines: Animism, Vitalism and Machinism\u2026*. Architectural Design 80(6), 2010. DOI [10.1002/ad.1164](https://doi.org/10.1002/ad.1164) \u2014 [crossref](https://doi.org/10.1002/ad.1164)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "francois-roche",
+     "title": "03 Francois Roche"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "02-digital-morphogenesis",
+   "title": "02 Digital Morphogenesis",
+   "authors": "Branko Kolarevic (Zotero; not confirmed externally)",
+   "year": "2003",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "digital-morphogenesis",
+     "title": "02 Digital Morphogenesis"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "39-etc-heinz-isler-s-infinite-spectrum-of-new-shapes-for-she",
+   "title": "39 etc\u2026 : Heinz Isler\u2019s infinite spectrum of new shapes for shells",
+   "authors": "John Chilton",
+   "year": "2009",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "etc-heinz-islers-infinite-spectrum-of-new-shapes-for-shells",
+     "title": "39 etc\u2026 : Heinz Isler\u2019s infinite spectrum of new shapes for shells"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "a-deepness-in-the-sky",
+   "title": "A Deepness in the Sky",
+   "authors": "Vernor Vinge.",
+   "year": "",
+   "isbn": "",
+   "cite": "Vernor Vinge. *A Deepness in the Sky*. Tor Books (Zones of Thought), 1999. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975705W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "vernor-vinge",
+     "title": "08 Vernor Vinge"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "a-designed-generation-maker-s-maturity-and-social-responsibi",
+   "title": "A designed generation: Maker's maturity and social responsibility",
+   "authors": "Luca D'Elia",
+   "year": "2021",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "a-designed-generation-makers-maturity-and-social-responsibility",
+     "title": "A designed generation: Maker's maturity and social responsibility"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "a-fire-upon-the-deep",
+   "title": "A Fire Upon the Deep",
+   "authors": "Vernor Vinge.",
+   "year": "",
+   "isbn": "",
+   "cite": "Vernor Vinge. *A Fire Upon the Deep*. Tor Books, 1992. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975714W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "vernor-vinge",
+     "title": "08 Vernor Vinge"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "a-framework-for-k-12-science-education-practices-crosscuttin",
+   "title": "A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas",
+   "authors": "Committee on Conceptual Frameworks for New K-12 Science Education Standards, National Research Council",
+   "year": "2013",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "a-framework-for-k-12-science-education-practices-crosscutting-concepts-and-core",
+     "title": "A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "a-new-materialist-cartography-for-converging-architectural-t",
+   "title": "A new materialist cartography for converging architectural theory to practice",
+   "authors": "Ay\u015feg\u00fcl \u00c7akan & G\u00f6k\u00e7e\u00e7i\u00e7ek Sava\u015f\u0131r.",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Ay\u015feg\u00fcl \u00c7akan & G\u00f6k\u00e7e\u00e7i\u00e7ek Sava\u015f\u0131r. *A new materialist cartography for converging architectural theory to practice*. ITU Press A+ Journal, 2025. DOI: [10.58278/0.2025.78](https://doi.org/10.58278/0.2025.78)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "cakan-savasir-new-materialist-cartography",
+     "title": "12 Cakan Savasir New Materialist Cartography"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "a-new-philosophy-of-society-assemblage-theory-and-social-com",
+   "title": "A New Philosophy of Society: Assemblage Theory and Social Complexity",
+   "authors": "Manuel DeLanda.",
+   "year": "2006",
+   "isbn": "9781472546043",
+   "cite": "Manuel DeLanda. *A New Philosophy of Society: Assemblage Theory and Social Complexity*. Continuum, 2006. DOI [10.5040/9781472546043](https://doi.org/10.5040/9781472546043) \u2014 [crossref](https://doi.org/10.5040/9781472546043)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "a-thousand-plateaus-capitalism-and-schizophrenia",
+   "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+   "authors": "Gilles Deleuze & F\u00e9lix Guattari.",
+   "year": "",
+   "isbn": "",
+   "cite": "Gilles Deleuze & F\u00e9lix Guattari. *A Thousand Plateaus: Capitalism and Schizophrenia*. Trans. Brian Massumi. U of Minnesota Press, 1987. \u2014 [publisher page](https://www.upress.umn.edu/book-division/books/a-thousand-plateaus)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "deleuze-guattari",
+     "title": "01 Deleuze Guattari"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "a-thousand-years-of-nonlinear-history",
+   "title": "A Thousand Years of Nonlinear History",
+   "authors": "Manuel DeLanda.",
+   "year": "2021",
+   "isbn": "",
+   "cite": "Manuel DeLanda. *A Thousand Years of Nonlinear History*. Zone Books / U of Minnesota Press, 1997. DOI [10.2307/j.ctv1qgnqhr](https://doi.org/10.2307/j.ctv1qgnqhr) (2021 Minnesota e-edition) \u2014 [crossref](https://doi.org/10.2307/j.ctv1qgnqhr)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "a-topological-picturebook",
+   "title": "A Topological Picturebook",
+   "authors": "George K. Francis.",
+   "year": "2007",
+   "isbn": "9780387681207",
+   "cite": "George K. Francis. *A Topological Picturebook*. Springer (paperback reprint), 2007. DOI [10.1007/978-0-387-68120-7](https://doi.org/10.1007/978-0-387-68120-7) \u00b7 ISBN 9780387681207 \u2014 [crossref + openlibrary isbn](https://doi.org/10.1007/978-0-387-68120-7)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "george-francis",
+     "title": "07 George Francis"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "aa-files",
+   "title": "AA Files",
+   "authors": "Evans, Robin. \"In Front of Lines.\"",
+   "year": "",
+   "isbn": "",
+   "cite": "Evans, Robin. \"In Front of Lines.\" *AA Files* 6, 1984.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "evans-in-front-of-lines",
+     "title": "07 Evans In Front of Lines"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "abstracting-the-message",
+   "title": "Abstracting the Message",
+   "authors": "Marilou McCullough (Zotero; possibly Malcolm McCullough)",
+   "year": "1995",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "abstracting-the-message",
+     "title": "Abstracting the Message"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "aecv-bench-benchmarking-multimodal-models-on-architectural-a",
+   "title": "AECV-Bench: Benchmarking Multimodal Models on Architectural and Engineering Drawings Understanding",
+   "authors": "Kondratenko, A., Birhane, M., Hsain, H.E., Maciocci, G.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Kondratenko, A., Birhane, M., Hsain, H.E., Maciocci, G. *AECV-Bench: Benchmarking Multimodal Models on Architectural and Engineering Drawings Understanding*. arXiv:2601.04819 [cs.GR], 2026, open access. arXiv: [2601.04819](https://arxiv.org/abs/2601.04819)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "aecv-bench-drawing-literacy-benchmark",
+     "title": "'AECV-Bench: Benchmarking Multimodal Models on Architectural and Engineering Drawings Understanding'"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "against-professional-philosophy",
+   "title": "Against Professional Philosophy",
+   "authors": "Paans, J.P. \"Opening Up the Space of Drawing: Lines and the Locus of Creation in Architectural Design.\"",
+   "year": "2024",
+   "isbn": "",
+   "cite": "Paans, J.P. \"Opening Up the Space of Drawing: Lines and the Locus of Creation in Architectural Design.\" *Against Professional Philosophy*, 23 June \u2013 4 Aug 2024 (six installments). Earlier version: \"Within the Space of Drawing: Lines and the Locus of Creation in Architectural Design,\" *Journal of Research in Philosophy and History* 7(1): 36\u201369, 2024.",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "paans-drawing-lines-locus-of-creation",
+     "title": "28 Paans Drawing Lines Locus of Creation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "an-outline-of-the-evolution-of-pneumatic-structures",
+   "title": "AN OUTLINE OF THE EVOLUTION OF PNEUMATIC STRUCTURES",
+   "authors": "Jung Yun Chi (Zotero) / 'Nan Chi' per CrossRef record",
+   "year": "2018",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "an-outline-of-the-evolution-of-pneumatic-structures",
+     "title": "AN OUTLINE OF THE EVOLUTION OF PNEUMATIC STRUCTURES"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "anti-oedipus-capitalism-and-schizophrenia",
+   "title": "Anti-Oedipus: Capitalism and Schizophrenia",
+   "authors": "Gilles Deleuze & F\u00e9lix Guattari.",
+   "year": "2013",
+   "isbn": "9781350251984",
+   "cite": "Gilles Deleuze & F\u00e9lix Guattari. *Anti-Oedipus: Capitalism and Schizophrenia*. Trans. Hurley/Seem/Lane. U of Minnesota Press, 1983. DOI [10.5040/9781350251984](https://doi.org/10.5040/9781350251984) (Bloomsbury 2013 e-edition of same work) \u2014 [crossref](https://doi.org/10.5040/9781350251984)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "deleuze-guattari",
+     "title": "01 Deleuze Guattari"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "architectural-design-profiles-morphogenesis",
+   "title": "Architectural Design Profiles: Morphogenesis",
+   "authors": "Michael Hensel; Achim Menges (Zotero)",
+   "year": "2006",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "architectural-design-profiles-morphogenesis",
+     "title": "Architectural Design Profiles: Morphogenesis"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "architectural-representation-and-the-perspective-hinge",
+   "title": "Architectural Representation and the Perspective Hinge",
+   "authors": "P\u00e9rez-G\u00f3mez, Alberto, and Stefano Pelletier.",
+   "year": "",
+   "isbn": "",
+   "cite": "P\u00e9rez-G\u00f3mez, Alberto, and Stefano Pelletier. *Architectural Representation and the Perspective Hinge*. MIT Press, 1997.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "perezgomezpelletier-perspective-hinge",
+     "title": "Architectural Representation and the Perspective Hinge"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "architectural-science-review",
+   "title": "Architectural Science Review",
+   "authors": "Gepshtein, Sergei & Malpas, Jeff. \"Horizons and Thresholds: Boundary and Representation in Architecture and Science.\"",
+   "year": "2024",
+   "isbn": "",
+   "cite": "Gepshtein, Sergei & Malpas, Jeff. \"Horizons and Thresholds: Boundary and Representation in Architecture and Science.\" *Architectural Science Review* 68(5): 343\u2013354, 2025. DOI: [10.1080/00038628.2024.2436490](https://doi.org/10.1080/00038628.2024.2436490)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "gepshtein-malpas-horizons-thresholds",
+     "title": "07 Gepshtein Malpas Horizons Thresholds"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "architecture",
+   "title": "Architecture",
+   "authors": "Huang, S.-Y. \"The Connectionist Turn: How Contemporary Generative AI Reshapes Architectural Rationality.\"",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Huang, S.-Y. \"The Connectionist Turn: How Contemporary Generative AI Reshapes Architectural Rationality.\" *Architecture* 5(4):132, MDPI AG, December 2025. DOI: [10.3390/architecture5040132](https://doi.org/10.3390/architecture5040132)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "huang-connectionist-turn-architectural-rationality",
+     "title": "35 Huang Connectionist Turn Architectural Rationality"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "architecture-and-disjunction",
+   "title": "Architecture and Disjunction",
+   "authors": "Bernard Tschumi.",
+   "year": "",
+   "isbn": "0262200945",
+   "cite": "Bernard Tschumi. *Architecture and Disjunction*. MIT Press, 1994. ISBN 0262200945 \u2014 [openlibrary work](https://openlibrary.org/works/OL1727574W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "bernard-tschumi",
+     "title": "14 Bernard Tschumi"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "architecture-as-environmental-media-rendering-the-planetary",
+   "title": "Architecture as Environmental Media: Rendering the Planetary",
+   "authors": "Jacobs, Daniel (ed.).",
+   "year": "2025",
+   "isbn": "9781003489146",
+   "cite": "Jacobs, Daniel (ed.). *Architecture as Environmental Media: Rendering the Planetary*. London: Routledge, 2025. ISBN 978-1-032-78711-4. DOI: [10.4324/9781003489146](https://doi.org/10.4324/9781003489146)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "jacobs-environmental-media-rendering-planetary",
+     "title": "05 Jacobs Environmental Media Rendering Planetary"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "architecture-in-the-age-of-divided-representation",
+   "title": "Architecture in the Age of Divided Representation",
+   "authors": "Vesel\u00fd, Dalibor.",
+   "year": "2004",
+   "isbn": "",
+   "cite": "Vesel\u00fd, Dalibor. *Architecture in the Age of Divided Representation*. MIT Press, 2004.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "vesely-divided-representation",
+     "title": "'Architecture in the Age of Divided Representation: The Question of Creativity in the Shadow of Production'"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "architecture-of-the-bight-of-biafra-spatial-entanglements",
+   "title": "Architecture of the Bight of Biafra: Spatial Entanglements",
+   "authors": "Godlewski, Joseph.",
+   "year": "2024",
+   "isbn": "",
+   "cite": "Godlewski, Joseph. *Architecture of the Bight of Biafra: Spatial Entanglements*. London: Routledge (Cecil B. Currey Book Award, ACLEAS 2025), 2024. 370 pp. ISBN 978-1-032-70823-2 (print)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "godlewski-architecture-bight-biafra-spatial-representation",
+     "title": "05 Godlewski architecture Bight Biafra Spatial Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "artifact-driven-llm-integration-for-mouseless-design-workflo",
+   "title": "Artifact-driven LLM integration for mouseless design workflows",
+   "authors": "Lee, G., Park, S., Yang, S.-i.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Lee, G., Park, S., Yang, S.-i. *Artifact-driven LLM integration for mouseless design workflows*. *Automation in Construction* 183: 106766, Elsevier, 2026. DOI: [10.1016/j.autcon.2026.106766](https://doi.org/10.1016/j.autcon.2026.106766)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "lee-mouseless-design-workflow",
+     "title": "21 Lee Mouseless Design Workflow"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "assemblage-theory",
+   "title": "Assemblage Theory",
+   "authors": "Manuel DeLanda.",
+   "year": "2016",
+   "isbn": "9781474413640",
+   "cite": "Manuel DeLanda. *Assemblage Theory*. Edinburgh University Press (page said Continuum \u2014 corrected), 2016. DOI [10.1515/9781474413640](https://doi.org/10.1515/9781474413640) \u2014 [crossref](https://doi.org/10.1515/9781474413640)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "athens-journal-of-architecture",
+   "title": "Athens Journal of Architecture",
+   "authors": "Dayem, A. & Yazdanseta, A. \"From the Eye to the Skin: Architectural Representation Beyond Vision.\"",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Dayem, A. & Yazdanseta, A. \"From the Eye to the Skin: Architectural Representation Beyond Vision.\" *Athens Journal of Architecture* 12(2), April 2026, pp. 149\u2013170. https://www.athensjournals.gr/architecture/2026-12-2-2-Dayem.pdf",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "dayem-yazdanseta-eye-to-skin-representation-beyond-vision",
+     "title": "34 Dayem Yazdanseta Eye to Skin Representation Beyond Vision"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "beyond-digital-computational-making-in-architecture",
+   "title": "Beyond Digital: Computational Making in Architecture",
+   "authors": "Carpo, Mario.",
+   "year": "2023",
+   "isbn": "",
+   "cite": "Carpo, Mario. *Beyond Digital: Computational Making in Architecture*. MIT Press, 2023.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "carpo-beyonddigital-computational-making",
+     "title": "'Beyond Digital: Design and Automation at the End of Modernity'"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "bioreboot-the-architecture-of-r-sie-n",
+   "title": "BioReboot: The Architecture of R&Sie(n)",
+   "authors": "Giovanni Corbellini, Alessandro Rocca & Fran\u00e7ois Roche.",
+   "year": "2009",
+   "isbn": "9781568988696",
+   "cite": "Giovanni Corbellini, Alessandro Rocca & Fran\u00e7ois Roche. *BioReboot: The Architecture of R&Sie(n)*. Princeton Architectural Press, 2009. ISBN 9781568988696 \u2014 [google books / PAP](https://books.google.com/books/about/Bioreboot_The_Architecture_of_R_sie_n.html?id=w-tYd-nQ_OoC)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "francois-roche",
+     "title": "03 Francois Roche"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "centring-p-r-kau-as-a-decolonising-force-in-land-based-desig",
+   "title": "Centring p\u016br\u0101kau as a decolonising force in land-based design in the age of he huringa \u0101huarangi",
+   "authors": "Antonia van Sitter & Hannah Hopewell.",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Antonia van Sitter & Hannah Hopewell. *Centring p\u016br\u0101kau as a decolonising force in land-based design in the age of he huringa \u0101huarangi*. MAI Journal: A New Zealand Journal of Indigenous Scholarship 14(1), 2025. DOI: [10.20507/maijournal.2025.14.1.7](https://doi.org/10.20507/maijournal.2025.14.1.7)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "vansitter-hopewell-purakau-decolonising-land-based-design",
+     "title": "08 vanSitter Hopewell Purakau Decolonising Land Based Design"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "closer-to-things-drawing-practices-as-spatial-research",
+   "title": "Closer to Things: Drawing Practices as Spatial Research",
+   "authors": "LeCavalier, J., Malterre-Barthes, C., Simpson, D.",
+   "year": "2026",
+   "isbn": "9783037787908",
+   "cite": "LeCavalier, J., Malterre-Barthes, C., Simpson, D. *Closer to Things: Drawing Practices as Spatial Research*. Lars M\u00fcller Publishers, 2026 (forthcoming, fall 2026 per distributor listings), 616 pp. ISBN 9783037787908",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "closer-to-things-drawing-spatial-research",
+     "title": "12 Closer to Things Drawing Spatial Research"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "cognitive-activities-in-architectural-design",
+   "title": "Cognitive Activities in Architectural Design",
+   "authors": "St\u00e9phane Safin (ed.).",
+   "year": "2025",
+   "isbn": "9781394411214",
+   "cite": "St\u00e9phane Safin (ed.). *Cognitive Activities in Architectural Design*. ISTE Editions / Wiley, 2025. DOI: [10.1002/9781394411214](https://doi.org/10.1002/9781394411214) \u00b7 ISBN 9781789452044",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "safin-cognitive-activities-architectural-design",
+     "title": "11 Safin Cognitive Activities Architectural Design"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "complexity-digital-consciousness-and-open-form-a-new-design-",
+   "title": "Complexity, Digital Consciousness and Open Form: A New Design Paradigm",
+   "authors": "Carlos L. Marcos",
+   "year": "2010",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "complexity-digital-consciousness-and-open-form-a-new-design-paradigm",
+     "title": "Complexity, Digital Consciousness and Open Form: A New Design Paradigm"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "computational-design-of-spatially-variable-structures",
+   "title": "Computational Design of Spatially Variable Structures",
+   "authors": "Achim Menges (Zotero)",
+   "year": "2011",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "computational-design-of-spatially-variable-structures",
+     "title": "Computational Design of Spatially Variable Structures"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "computational-design-a-handbook-for-advanced-design-and-engi",
+   "title": "Computational Design: A Handbook for Advanced Design and Engineering",
+   "authors": "Jonna Lang; Kathryn Shea (Zotero)",
+   "year": "2017",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "computational-design-a-handbook-for-advanced-design-and-engineering",
+     "title": "Computational Design: A Handbook for Advanced Design and Engineering"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "computational-fabrication-in-architecture",
+   "title": "Computational Fabrication in Architecture",
+   "authors": "Achim Menges (Zotero)",
+   "year": "2011",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "computational-fabrication-in-architecture",
+     "title": "Computational Fabrication in Architecture"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "concrete-reformed",
+   "title": "Concrete, Reformed",
+   "authors": "Tsz Yan Ng.",
+   "year": "2022",
+   "isbn": "",
+   "cite": "Tsz Yan Ng. *Concrete, Reformed*. The Architectural League of New York, March 16, 2022.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "concrete-reformed-the-architectural-league-of-new-york",
+     "title": "Concrete, Reformed - The Architectural League of New York"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "concrete-reformed-the-architectural-league-of-new-york",
+   "title": "Concrete, Reformed - The Architectural League of New York",
+   "authors": "Tsz Yan Ng (interview)",
+   "year": "",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "concrete-reformed-the-architectural-league-of-new-york",
+     "title": "Concrete, Reformed - The Architectural League of New York"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "cornell-university-experimental-cultures-on-the-end-of-the-d",
+   "title": "Cornell University Experimental Cultures: On the \u2018\u2018End\u2019\u2019 of the Design Thesis and the Rise of the Research Studio",
+   "authors": "David Salomon",
+   "year": "2011",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "cornell-university-experimental-cultures-on-the-end-of-the-design-thesis-and-the",
+     "title": "Cornell University Experimental Cultures: On the \u2018\u2018End\u2019\u2019 of the Design Thesis and the Rise of the Research Studio"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "cosmos",
+   "title": "Cosmos",
+   "authors": "Carl Sagan.",
+   "year": "",
+   "isbn": "",
+   "cite": "Carl Sagan. *Cosmos*. Random House, 1980. \u2014 [openlibrary work](https://openlibrary.org/works/OL15829966W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "carl-sagan",
+     "title": "10 Carl Sagan"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "craft-bot-physical-prototyping-through-large-language-models",
+   "title": "CRAFT BOT: Physical Prototyping Through Large Language Models",
+   "authors": "Pi\u0161korec, L.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Pi\u0161korec, L. *CRAFT BOT: Physical Prototyping Through Large Language Models*. Aalto University (research project page), 2026. No DOI assigned \u2014 https://www.aalto.fi/en/research-art/craft-bot-physical-prototyping-through-large-language-models",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "pi-korec-craft-bot-llm-prototyping",
+     "title": "16 Pi\u0161korec Craft Bot LLM Prototyping"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "critique-of-everyday-life-volume-1-introduction",
+   "title": "Critique of Everyday Life, Volume 1: Introduction",
+   "authors": "Henri Lefebvre.",
+   "year": "",
+   "isbn": "9781844671915",
+   "cite": "Henri Lefebvre. *Critique of Everyday Life, Volume 1: Introduction*. Trans. John Moore. Verso, 1991. ISBN 9781844671915 (Verso ed.) \u2014 [openlibrary work](https://openlibrary.org/works/OL1257927W)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "henri-lefebvre",
+     "title": "12 Henri Lefebvre"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "demystifying-design-research-design-is-not-research-research",
+   "title": "Demystifying 'Design Research': Design is not research, research is design",
+   "authors": "Trygve Faste, Haakon Faste.",
+   "year": "2012",
+   "isbn": "",
+   "cite": "Trygve Faste, Haakon Faste. *Demystifying 'Design Research': Design is not research, research is design*. IDSA Education Symposium, Boston, 2012.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "demystifying-design-research",
+     "title": "DEMYSTIFYING \u201cDESIGN RESEARCH\u201d:"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "demystifying-design-research",
+   "title": "DEMYSTIFYING \u201cDESIGN RESEARCH\u201d:",
+   "authors": "Trygve Faste; Haakon Faste",
+   "year": "2012",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "demystifying-design-research",
+     "title": "DEMYSTIFYING \u201cDESIGN RESEARCH\u201d:"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "design-in-the-age-of-predictive-architecture-from-digital-mo",
+   "title": "Design in the Age of Predictive Architecture: From Digital Models to Parametric Code to Latent Space",
+   "authors": "L\u00f3pez Cervantes, J.C., S\u00e1nchez Morales, C.E.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "L\u00f3pez Cervantes, J.C., S\u00e1nchez Morales, C.E. *Design in the Age of Predictive Architecture: From Digital Models to Parametric Code to Latent Space*. *Architecture* 6(1): 25, MDPI, 2026. DOI: [10.3390/architecture6010025](https://doi.org/10.3390/architecture6010025)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "predictive-architecture-plausibility-gap",
+     "title": "13 Predictive Architecture Plausibility Gap"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "design-issues",
+   "title": "Design Issues",
+   "authors": "Tufte, Edward. \"Escaping Flatland.\"",
+   "year": "",
+   "isbn": "",
+   "cite": "Tufte, Edward. \"Escaping Flatland.\" *Design Issues* 1, no. 1 (1990) [unverified].",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "tufte-escaping-flatland",
+     "title": "11 Tufte Escaping Flatland"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "design-research-methods-and-perspectives",
+   "title": "Design research: methods and perspectives",
+   "authors": "Brenda Laurel (ed.)",
+   "year": "2003",
+   "isbn": "9780262122634",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "design-research-methods-and-perspectives",
+     "title": "Design research: methods and perspectives"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "design-s-make-believe",
+   "title": "Design's Make Believe",
+   "authors": "",
+   "year": "2006",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "designs-make-believe",
+     "title": "Design's Make Believe"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "designerly-ways-of-knowing",
+   "title": "Designerly ways of knowing",
+   "authors": "Nigel Cross",
+   "year": "2024",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "designerly-ways-of-knowing",
+     "title": "Designerly ways of knowing"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "designing-inflatable-structures",
+   "title": "Designing inflatable structures",
+   "authors": "M\u00e9lina Skouras; Bernhard Thomaszewski; Peter Kaufmann; Akash Garg",
+   "year": "2014",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "designing-inflatable-structures",
+     "title": "Designing inflatable structures"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "diagrammatic-thinking-in-architecture-criticism-form-and-cul",
+   "title": "Diagrammatic Thinking in Architecture, Criticism, Form and Culture",
+   "authors": "Sequeira, J.B.M. de.",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Sequeira, J.B.M. de. *Diagrammatic Thinking in Architecture, Criticism, Form and Culture*. Zenodo preprint (v2), 2025. DOI: [10.5281/zenodo.15521552](https://doi.org/10.5281/zenodo.15521552)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "diagrammatic-thinking-eisenman-deleuze",
+     "title": "19 Diagrammatic Thinking Eisenman Deleuze"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "diffracting-diffraction-cutting-together-apart",
+   "title": "Diffracting Diffraction: Cutting Together-Apart",
+   "authors": "Karen Barad.",
+   "year": "2014",
+   "isbn": "",
+   "cite": "Karen Barad. *Diffracting Diffraction: Cutting Together-Apart*. Parallax 20(3): 168\u2013187, 2014. DOI [10.1080/13534645.2014.927623](https://doi.org/10.1080/13534645.2014.927623) \u2014 [crossref](https://doi.org/10.1080/13534645.2014.927623)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "karen-barad",
+     "title": "15 Karen Barad"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "digital-architecture-in-ten-books-on-the-heterogeneity-of-th",
+   "title": "Digital Architecture in Ten Books: On the Heterogeneity of the Digital",
+   "authors": "Hovestadt, Ludger.",
+   "year": "2023",
+   "isbn": "",
+   "cite": "Hovestadt, Ludger. *Digital Architecture in Ten Books: On the Heterogeneity of the Digital*. Birkh\u00e4user, 2023.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "hovestadt-digital-architecture-treatise",
+     "title": "12 Hovestadt Digital Architecture Treatise"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "digital-design-in-architecture",
+   "title": "Digital Design in Architecture",
+   "authors": "",
+   "year": "2018",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "digital-design-in-architecture",
+     "title": "Digital Design in Architecture"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "digital-fabrication-manufacturing-architecture-in-the-inform",
+   "title": "Digital Fabrication: Manufacturing Architecture in the Information Age",
+   "authors": "",
+   "year": "2001",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "digital-fabrication-manufacturing-architecture-in-the-information-age",
+     "title": "Digital Fabrication: Manufacturing Architecture in the Information Age"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "digital-fabrications-architectural-and-material-techniques",
+   "title": "Digital fabrications: architectural and material techniques",
+   "authors": "",
+   "year": "2009",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "digital-fabrications-architectural-and-material-techniques",
+     "title": "Digital fabrications: architectural and material techniques"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "drawing-beyond-ruins-speculative-spatial-practices-in-contes",
+   "title": "Drawing beyond ruins: Speculative spatial practices in contested spaces",
+   "authors": "Cekmez, C.",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Cekmez, C. *Drawing beyond ruins: Speculative spatial practices in contested spaces*. *Drawing: Research, Theory, Practice* 10(2): 253, Intellect, 2025. DOI: [10.1386/drtp_00162_1](https://doi.org/10.1386/drtp_00162_1)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "cekmez-drawing-beyond-ruins",
+     "title": "14 Cekmez Drawing Beyond Ruins"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "drawing-on-journal-of-architectural-research-by-design",
+   "title": "Drawing On: Journal of Architectural Research by Design",
+   "authors": "Wiszniewski, D. & Pierce, C. \"Re-appropriating Representation.\"",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Wiszniewski, D. & Pierce, C. \"Re-appropriating Representation.\" *Drawing On: Journal of Architectural Research by Design* 4, October 2026, pp. xvii\u2013xxxii. DOI: [10.2218/8fmpba89](https://doi.org/10.2218/8fmpba89)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "wiszniewski-pierce-re-appropriating-representation",
+     "title": "38 Wiszniewski Pierce Re appropriating Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "earth-moves-the-furnishing-of-territories",
+   "title": "Earth Moves: The Furnishing of Territories",
+   "authors": "Bernard Cache.",
+   "year": "",
+   "isbn": "9780262531306",
+   "cite": "Bernard Cache. *Earth Moves: The Furnishing of Territories*. Ed. Michael Speaks. MIT Press, 1995. ISBN 9780262531306 \u2014 [openlibrary isbn (MIT page: mitpress.mit.edu/9780262531306)](https://openlibrary.org/isbn/9780262531306)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "bernard-cache",
+     "title": "13 Bernard Cache"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "eleven-exercises-in-the-art-of-architectural-drawing",
+   "title": "Eleven Exercises in the Art of Architectural Drawing",
+   "authors": "Frascari, Marco.",
+   "year": "2011",
+   "isbn": "",
+   "cite": "Frascari, Marco. *Eleven Exercises in the Art of Architectural Drawing*. Routledge, 2011.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "frascari-eleven-exercises-drawing-theory",
+     "title": "06 Frascari Eleven Exercises Drawing Theory"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "environment-and-planning-b-planning-and-design",
+   "title": "Environment and Planning B: Planning and Design",
+   "authors": "Stiny, George. \"Introduction to Shape and Shape Grammars.\"",
+   "year": "",
+   "isbn": "",
+   "cite": "Stiny, George. \"Introduction to Shape and Shape Grammars.\" *Environment and Planning B: Planning and Design* 7(3): 343\u2013351, 1980. DOI: [10.1068/b070343](https://doi.org/10.1068/b070343)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "stiny-introduction-shape-grammars",
+     "title": "29 Stiny Introduction Shape Grammars"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "event-cities-praxis",
+   "title": "Event-Cities: Praxis",
+   "authors": "Bernard Tschumi.",
+   "year": "",
+   "isbn": "9780262700528",
+   "cite": "Bernard Tschumi. *Event-Cities: Praxis*. MIT Press (MoMA exhibition), 1994. ISBN 9780262700528 \u2014 [publisher page](https://mitpress.mit.edu/9780262700528/event-cities/)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "bernard-tschumi",
+     "title": "14 Bernard Tschumi"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "exploring-transdisciplinary-approaches-to-stem-teaching-and-",
+   "title": "Exploring Transdisciplinary Approaches to STEM Teaching and Learning",
+   "authors": "",
+   "year": "2022",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "exploring-transdisciplinary-approaches-to-stem-teaching-and-learning",
+     "title": "Exploring Transdisciplinary Approaches to STEM Teaching and Learning"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "fabric-formwork-for-concrete-structures-and-architecture",
+   "title": "FABRIC FORMWORK FOR CONCRETE STRUCTURES AND ARCHITECTURE",
+   "authors": "",
+   "year": "2011",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "fabric-formwork-for-concrete-structures-and-architecture",
+     "title": "FABRIC FORMWORK FOR CONCRETE STRUCTURES AND ARCHITECTURE"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "folding-in-architecture",
+   "title": "Folding in Architecture",
+   "authors": "Greg Lynn (ed.).",
+   "year": "2004",
+   "isbn": "9780470092187",
+   "cite": "Greg Lynn (ed.). *Folding in Architecture*. Architectural Design Profile 102. Academy Editions, 1993. ISBN 9780470092187 (2004 reprint) \u2014 [openlibrary work](https://openlibrary.org/works/OL849339W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "greg-lynn",
+     "title": "17 Greg Lynn"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "folds-bodies-blobs-collected-essays",
+   "title": "Folds, Bodies & Blobs: Collected Essays",
+   "authors": "Greg Lynn.",
+   "year": "",
+   "isbn": "9782873170684",
+   "cite": "Greg Lynn. *Folds, Bodies & Blobs: Collected Essays*. La Lettre vol\u00e9e (Books-by-architects), Brussels, 1998. ISBN 9782873170684 \u2014 [Getty Research Institute catalog](https://primo.getty.edu/primo-explore/fulldisplay/GETTY_ALMA21118613920001551/GRI)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "greg-lynn",
+     "title": "17 Greg Lynn"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "francis-bacon-the-logic-of-sensation",
+   "title": "Francis Bacon: the logic of sensation",
+   "authors": "",
+   "year": "2003",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "francis-bacon-the-logic-of-sensation",
+     "title": "Francis Bacon: the logic of sensation"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "franco-purini-the-drawing-of-architecture-and-the-architectu",
+   "title": "Franco Purini: The Drawing of Architecture and the Architecture of Drawing",
+   "authors": "Purini, Franco. \"Una ipotesi di architettura\" (1966\u20131968), recovered in",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Purini, Franco. \"Una ipotesi di architettura\" (1966\u20131968), recovered in *Franco Purini: The Drawing of Architecture and the Architecture of Drawing* \u2014 *A+BE | Architecture and the Built Environment* 17(02), 2026, 472 pp.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "purini-architecture-of-drawing",
+     "title": "27 Purini Architecture of Drawing"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "from-treatise-s-geometry-to-an-ai-driven-procedural-framewor",
+   "title": "From Treatise\u2019s Geometry to an AI-Driven Procedural Framework for Shape Grammars",
+   "authors": "Quattrini, R., Pieruccini, P., D\u2019Alessio, M., Clini, P.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Quattrini, R., Pieruccini, P., D\u2019Alessio, M., Clini, P. *From Treatise\u2019s Geometry to an AI-Driven Procedural Framework for Shape Grammars*. *Nexus Network Journal* 28, Springer, 2026. DOI: [10.1007/s00004-026-00893-9](https://doi.org/10.1007/s00004-026-00893-9)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "quattrini-treatise-geometry-ai-shape-grammars",
+     "title": "24 Quattrini Treatise Geometry AI Shape Grammars"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "genius-loci-towards-a-phenomenology-of-architecture",
+   "title": "Genius Loci: Towards a Phenomenology of Architecture",
+   "authors": "",
+   "year": "1994",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "genius-loci-towards-a-phenomenology-of-architecture",
+     "title": "Genius Loci: Towards a Phenomenology of Architecture"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "greg-lynn-form",
+   "title": "Greg Lynn FORM",
+   "authors": "Mark Rappolt (ed.).",
+   "year": "2008",
+   "isbn": "9780847831029",
+   "cite": "Mark Rappolt (ed.). *Greg Lynn FORM*. Rizzoli, 2008. ISBN 9780847831029 \u2014 [openlibrary work](https://openlibrary.org/works/OL18445267W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "greg-lynn",
+     "title": "17 Greg Lynn"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "historical-city-and-visual-representation",
+   "title": "Historical City and Visual Representation",
+   "authors": "Loffredo, Ramona & Girelli, Elena (eds.).",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Loffredo, Ramona & Girelli, Elena (eds.). *Historical City and Visual Representation*. The City Project, vol. 10. Cham: Springer Nature Switzerland, 2026. DOI: [10.1007/978-3-032-21160-6](https://doi.org/10.1007/978-3-032-21160-6)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "historical-city-visual-representation",
+     "title": "06 Historical City Visual Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "history-and-overview-of-fabric-formwork-using-fabrics-for-co",
+   "title": "History and overview of fabric formwork: using fabrics for concrete casting",
+   "authors": "",
+   "year": "",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "history-and-overview-of-fabric-formwork-using-fabrics-for-concrete-casting",
+     "title": "History and overview of fabric formwork: using fabrics for concrete casting"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "i-ve-heard-about-a-flat-fat-growing-urban-experiment-extract",
+   "title": "I've Heard About \u2026 (A Flat, Fat, Growing Urban Experiment): Extract of Neighbourhood Protocols",
+   "authors": "Fran\u00e7ois Roche.",
+   "year": "2009",
+   "isbn": "",
+   "cite": "Fran\u00e7ois Roche. *I've Heard About \u2026 (A Flat, Fat, Growing Urban Experiment): Extract of Neighbourhood Protocols*. Architectural Design 79(4), 2009. DOI [10.1002/ad.915](https://doi.org/10.1002/ad.915) \u2014 [crossref (stored DOI passed identity gate)](https://doi.org/10.1002/ad.915)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "francois-roche",
+     "title": "03 Francois Roche"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "information-processing-71",
+   "title": "Information Processing 71",
+   "authors": "Stiny, George & Gips, James. \"Shape Grammars and the Generative Specification of Painting and Sculpture.\" In",
+   "year": "",
+   "isbn": "",
+   "cite": "Stiny, George & Gips, James. \"Shape Grammars and the Generative Specification of Painting and Sculpture.\" In *Information Processing 71* (ed. C. V. Freiman), 1460\u20131465. Amsterdam: North-Holland, 1972. (IFIP Congress 71, Ljubljana; Best Submitted Paper.)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "stiny-gips-shape-grammar",
+     "title": "19 Stiny Gips Shape Grammar"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "intensive-science-and-virtual-philosophy",
+   "title": "Intensive Science and Virtual Philosophy",
+   "authors": "Manuel DeLanda.",
+   "year": "2002",
+   "isbn": "9780826456236",
+   "cite": "Manuel DeLanda. *Intensive Science and Virtual Philosophy*. Transversals. Continuum, 2002. ISBN 9780826456236 \u2014 [openlibrary work](https://openlibrary.org/works/OL3336345W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "international-journal-of-art-design-education",
+   "title": "International Journal of Art & Design Education",
+   "authors": "Meseld\u017eija, H. \"Beyond Representation: Drawing Literacy in Architectural Education, the Case of University of Belgrade, Faculty of Architecture.\"",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Meseld\u017eija, H. \"Beyond Representation: Drawing Literacy in Architectural Education, the Case of University of Belgrade, Faculty of Architecture.\" *International Journal of Art & Design Education* (Wiley), 2026, article jade.70054. DOI: [10.1111/jade.70054](https://doi.org/10.1111/jade.70054)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "meseldzija-beyond-representation-drawing-literacy",
+     "title": "40 Meseldzija Beyond Representation Drawing Literacy"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "journal-of-architecture-urbanism-and-planning",
+   "title": "Journal of Architecture, Urbanism and Planning",
+   "authors": "Koliji, Hooman. \"Architectural Representation in Persian Miniatures.\"",
+   "year": "2021",
+   "isbn": "",
+   "cite": "Koliji, Hooman. \"Architectural Representation in Persian Miniatures.\" *Journal of Architecture, Urbanism and Planning* 27, no. 4 (2021) [DOI broken].",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "koliji-persian-miniatures-architectural-representation",
+     "title": "14 Koliji Persian Miniatures Architectural Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "jtici-tici-journal",
+   "title": "JTICI (TICI Journal)",
+   "authors": "Manjusha K.A. \"Cartographies of Control and Care: Colonial Archives, Postcolonial Land Alienation, and the Reclamation of Indigenous Spatial Epistemologies.\"",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Manjusha K.A. \"Cartographies of Control and Care: Colonial Archives, Postcolonial Land Alienation, and the Reclamation of Indigenous Spatial Epistemologies.\" *JTICI (TICI Journal)* 8(4): 48\u201366, 2025. Open access.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "attappady-cartographies-control-care-indigenous-spatial-epistemologies",
+     "title": "06 Attappady Cartographies Control Care Indigenous Spatial Epistemologies"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "leonardo",
+   "title": "Leonardo",
+   "authors": "P\u00e9rez, B.J. \"XR Drawing: Immersive Experiences, Performativity, and Extended Corporeality in the Expanded Field with Open Brush.\"",
+   "year": "2025",
+   "isbn": "",
+   "cite": "P\u00e9rez, B.J. \"XR Drawing: Immersive Experiences, Performativity, and Extended Corporeality in the Expanded Field with Open Brush.\" *Leonardo* (MIT Press), 2025. DOI: [10.1162/leon.a.2660](https://doi.org/10.1162/leon.a.2660)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "perez-xr-drawing-extended-corporeality",
+     "title": "39 Perez XR Drawing Extended Corporeality"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "linear-double-folded-stripes",
+   "title": "Linear Double Folded Stripes",
+   "authors": "",
+   "year": "2015",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "linear-double-folded-stripes",
+     "title": "Linear Double Folded Stripes"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "mask-of-medusa",
+   "title": "Mask of Medusa",
+   "authors": "Hejduk, John.",
+   "year": "",
+   "isbn": "",
+   "cite": "Hejduk, John. *Mask of Medusa* (incl. Diamond projects). Rizzoli, 1985.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "hejduk-diamond-catalog",
+     "title": "10 Hejduk Diamond Catalog"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "material-and-artificial-intelligence-in-architecture",
+   "title": "Material and Artificial Intelligence in Architecture",
+   "authors": "Jonas Coersmeier.",
+   "year": "2026",
+   "isbn": "9781394318292",
+   "cite": "Jonas Coersmeier. *Material and Artificial Intelligence in Architecture*. Wiley, 2026. DOI: [10.1002/9781394318292](https://doi.org/10.1002/9781394318292) \u00b7 ISBN 9781394318261",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "coersmeier-material-ai-architecture",
+     "title": "09 Coersmeier Material AI Architecture"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "meeting-the-universe-halfway-quantum-physics-and-the-entangl",
+   "title": "Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning",
+   "authors": "Karen Barad.",
+   "year": "2007",
+   "isbn": "9780822388128",
+   "cite": "Karen Barad. *Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning*. Duke University Press, 2007. DOI [10.1215/9780822388128](https://doi.org/10.1215/9780822388128) \u2014 [crossref](https://doi.org/10.1215/9780822388128)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "karen-barad",
+     "title": "15 Karen Barad"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "more-with-less",
+   "title": "More with Less",
+   "authors": "",
+   "year": "2016",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "more-with-less",
+     "title": "More with Less"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "murmurs-of-earth-the-voyager-interstellar-record",
+   "title": "Murmurs of Earth: The Voyager Interstellar Record",
+   "authors": "Carl Sagan, Frank Drake, Ann Druyan et al..",
+   "year": "",
+   "isbn": "",
+   "cite": "Carl Sagan, Frank Drake, Ann Druyan et al.. *Murmurs of Earth: The Voyager Interstellar Record*. Random House, 1978. \u2014 [openlibrary work](https://openlibrary.org/works/OL2950921W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "carl-sagan",
+     "title": "10 Carl Sagan"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "natural-energy-and-vernacular-architecture",
+   "title": "Natural Energy and Vernacular Architecture",
+   "authors": "",
+   "year": "1973",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "natural-energy-and-vernacular-architecture",
+     "title": "Natural Energy and Vernacular Architecture"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "nature-s-queer-performativity",
+   "title": "Nature's Queer Performativity",
+   "authors": "Karen Barad.",
+   "year": "2011",
+   "isbn": "",
+   "cite": "Karen Barad. *Nature's Queer Performativity*. Qui Parle 19(2): 121\u2013158, 2011. DOI [10.5250/quiparle.19.2.0121](https://doi.org/10.5250/quiparle.19.2.0121) \u2014 [crossref](https://doi.org/10.5250/quiparle.19.2.0121)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "karen-barad",
+     "title": "15 Karen Barad"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "objectile-fast-wood-a-brouillon-project",
+   "title": "Objectile: Fast-Wood \u2014 A Brouillon Project",
+   "authors": "Bernard Cache & Patrick Beauc\u00e9.",
+   "year": "2007",
+   "isbn": "",
+   "cite": "Bernard Cache & Patrick Beauc\u00e9. *Objectile: Fast-Wood \u2014 A Brouillon Project*. Springer Vienna (Springer record titled 'Objectile'), 2007. DOI [10.1007/978-3-211-69295-0](https://doi.org/10.1007/978-3-211-69295-0) \u2014 [crossref](https://doi.org/10.1007/978-3-211-69295-0)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "bernard-cache",
+     "title": "13 Bernard Cache"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "pale-blue-dot-a-vision-of-the-human-future-in-space",
+   "title": "Pale Blue Dot: A Vision of the Human Future in Space",
+   "authors": "Carl Sagan.",
+   "year": "",
+   "isbn": "9780679438410",
+   "cite": "Carl Sagan. *Pale Blue Dot: A Vision of the Human Future in Space*. Random House, 1994. ISBN 9780679438410 \u2014 [publisher page (PRH)](https://www.penguinrandomhouse.com/books/159735/pale-blue-dot-by-carl-sagan)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "carl-sagan",
+     "title": "10 Carl Sagan"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "parametricism-a-new-global-style-for-architecture-and-urban-",
+   "title": "Parametricism: A New Global Style for Architecture and Urban Design",
+   "authors": "",
+   "year": "2008",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "parametricism-a-new-global-style-for-architecture-and-urban-design",
+     "title": "Parametricism: A New Global Style for Architecture and Urban Design"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "perceptrons-an-introduction-to-computational-geometry",
+   "title": "Perceptrons: An Introduction to Computational Geometry",
+   "authors": "Marvin Minsky & Seymour Papert.",
+   "year": "",
+   "isbn": "",
+   "cite": "Marvin Minsky & Seymour Papert. *Perceptrons: An Introduction to Computational Geometry*. Expanded ed. MIT Press, 1988. DOI [10.7551/mitpress/11301.001.0001](https://doi.org/10.7551/mitpress/11301.001.0001) (MIT Press e-edition) \u2014 [crossref](https://doi.org/10.7551/mitpress/11301.001.0001)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "marvin-minsky",
+     "title": "05 Marvin Minsky"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "performative-architecture-beyond-instrumentality",
+   "title": "Performative Architecture: Beyond Instrumentality",
+   "authors": "",
+   "year": "2007",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "performative-architecture-beyond-instrumentality",
+     "title": "Performative Architecture: Beyond Instrumentality"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "philosophy-and-simulation-the-emergence-of-synthetic-reason",
+   "title": "Philosophy and Simulation: The Emergence of Synthetic Reason",
+   "authors": "Manuel DeLanda.",
+   "year": "2004",
+   "isbn": "9781350096806",
+   "cite": "Manuel DeLanda. *Philosophy and Simulation: The Emergence of Synthetic Reason*. Columbia UP (orig.); Bloomsbury e-edition 2016 \u2014 original pub year needs re-check against page's '1999', 2004. DOI [10.5040/9781350096806](https://doi.org/10.5040/9781350096806) \u2014 [crossref](https://doi.org/10.5040/9781350096806)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "posthumanist-performativity-toward-an-understanding-of-how-m",
+   "title": "Posthumanist Performativity: Toward an Understanding of How Matter Comes to Matter",
+   "authors": "Karen Barad.",
+   "year": "2003",
+   "isbn": "",
+   "cite": "Karen Barad. *Posthumanist Performativity: Toward an Understanding of How Matter Comes to Matter*. Signs: Journal of Women in Culture and Society 28(3): 801\u2013831, 2003. DOI [10.1086/345321](https://doi.org/10.1086/345321) \u2014 [crossref](https://doi.org/10.1086/345321)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "karen-barad",
+     "title": "15 Karen Barad"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "practice-education-representation",
+   "title": "Practice, Education, Representation",
+   "authors": "Allen, Colin, and Paul Irwin.",
+   "year": "2009",
+   "isbn": "",
+   "cite": "Allen, Colin, and Paul Irwin. *Practice, Education, Representation*. Princeton Architectural Press, 2009 [unverified].",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "allen-practice",
+     "title": "03 Allen Practice"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "practices-of-copying-in-early-modern-european-architecture-1",
+   "title": "Practices of Copying in Early Modern European Architecture (1400\u20131700)",
+   "authors": "Merrill, Elizabeth & De Raedt, Nele (eds.).",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Merrill, Elizabeth & De Raedt, Nele (eds.). *Practices of Copying in Early Modern European Architecture (1400\u20131700)*. Turnhout: Brepols, 2026. ISBN 978-2-503-62031-2 \u00b7 255 pp.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "merrill-deraedt-practices-of-copying",
+     "title": "18 Merrill DeRaedt Practices of Copying"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "programming-stiff-inflatable-shells-from-planar-patterned-fa",
+   "title": "Programming stiff inflatable shells from planar patterned fabrics",
+   "authors": "",
+   "year": "2020",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "programming-stiff-inflatable-shells-from-planar-patterned-fabrics",
+     "title": "Programming stiff inflatable shells from planar patterned fabrics"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "proxistant-vision-motion-navigation-scale",
+   "title": "Proxistant Vision: Motion, Navigation, Scale",
+   "authors": "Bull, Synne Tollerud & Miletic, Dragan.",
+   "year": "15152",
+   "isbn": "",
+   "cite": "Bull, Synne Tollerud & Miletic, Dragan. *Proxistant Vision: Motion, Navigation, Scale*. Cambridge, MA: The MIT Press (Leonardo book series), 2025. 346 pp. ISBN 978-0-262-55218-9 (paperback) \u00b7 978-0-262-38281-6 (ebook). DOI: [10.7551/mitpress/15152.001.0001](https://doi.org/10.7551/mitpress/15152.001.0001)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "bull-miletic-proxistant-vision",
+     "title": "03 Bull Miletic Proxistant Vision"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "purposeful-pursuits-leveraging-the-epistemic-practices-of-th",
+   "title": "Purposeful Pursuits: Leveraging the Epistemic Practices of the Arts and Sciences",
+   "authors": "",
+   "year": "2019",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "purposeful-pursuits-leveraging-the-epistemic-practices-of-the-arts-and-sciences",
+     "title": "Purposeful Pursuits: Leveraging the Epistemic Practices of the Arts and Sciences"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "quantum-entanglements-and-hauntological-relations-of-inherit",
+   "title": "Quantum Entanglements and Hauntological Relations of Inheritance",
+   "authors": "Karen Barad.",
+   "year": "2010",
+   "isbn": "",
+   "cite": "Karen Barad. *Quantum Entanglements and Hauntological Relations of Inheritance*. Derrida Today 3(2): 240\u2013268, 2010. DOI [10.3366/drt.2010.0206](https://doi.org/10.3366/drt.2010.0206) \u2014 [crossref](https://doi.org/10.3366/drt.2010.0206)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "karen-barad",
+     "title": "15 Karen Barad"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "rainbows-end",
+   "title": "Rainbows End",
+   "authors": "Vernor Vinge.",
+   "year": "2006",
+   "isbn": "",
+   "cite": "Vernor Vinge. *Rainbows End*. Tor Books, 2006. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975712W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "vernor-vinge",
+     "title": "08 Vernor Vinge"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "references-zotero-bibliography",
+   "title": "References \u2014 Zotero Bibliography",
+   "authors": "",
+   "year": "",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "references-bibliography",
+     "title": "References \u2014 Zotero Bibliography"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "reflection-in-co-action-ai-joins-the-crit",
+   "title": "Reflection in co-action: AI joins the crit",
+   "authors": "Iranmanesh, A.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Iranmanesh, A. *Reflection in co-action: AI joins the crit*. *International Journal of Technology and Design Education*, Springer, 2026. DOI: [10.1007/s10798-026-10079-6](https://doi.org/10.1007/s10798-026-10079-6)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "iranmanesh-reflection-in-co-action",
+     "title": "23 Iranmanesh Reflection in Co Action"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "reframing-bim-toward-epistemic-resilience-in-existing-buildi",
+   "title": "Reframing BIM: Toward Epistemic Resilience in Existing-Building Representation",
+   "authors": "Hanson, C., Liu, X., Christenson, M.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Hanson, C., Liu, X., Christenson, M. *Reframing BIM: Toward Epistemic Resilience in Existing-Building Representation*. *Infrastructures* 11(2): 40, MDPI, 2026. DOI: [10.3390/infrastructures11020040](https://doi.org/10.3390/infrastructures11020040)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "bim-epistemic-resilience",
+     "title": "11 BIM Epistemic Resilience"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "representing-the-field-of-architectural-representation-a-kra",
+   "title": "Representing the field of architectural representation: A Kraussian approach / A reproduction of semiotic square",
+   "authors": "Melek K\u0131l\u0131n\u00e7 & Ahmet Tercan.",
+   "year": "2024",
+   "isbn": "",
+   "cite": "Melek K\u0131l\u0131n\u00e7 & Ahmet Tercan. *Representing the field of architectural representation: A Kraussian approach / A reproduction of semiotic square*. Megaron 19(3): 275\u2013291, 2024. DOI: [10.14744/megaron.2024.69908](https://doi.org/10.14744/megaron.2024.69908)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "kilinctercan-kraussianapproach",
+     "title": "01 KilincTercan KraussianApproach"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "research-by-design-in-architecture",
+   "title": "Research by Design in Architecture",
+   "authors": "",
+   "year": "2007",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "research-by-design-in-architecture",
+     "title": "Research by Design in Architecture"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "research-in-art-and-design",
+   "title": "Research in Art and Design",
+   "authors": "",
+   "year": "1993",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "research-in-art-and-design",
+     "title": "Research in Art and Design"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "research-methods-for-architecture",
+   "title": "Research Methods for Architecture",
+   "authors": "",
+   "year": "2000",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "research-methods-for-architecture",
+     "title": "Research Methods for Architecture"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "reusable-inflatable-formwork-for-complex-shape-concrete-shel",
+   "title": "Reusable Inflatable Formwork for Complex Shape Concrete Shells",
+   "authors": "",
+   "year": "2023",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "reusable-inflatable-formwork-for-complex-shape-concrete-shells",
+     "title": "Reusable Inflatable Formwork for Complex Shape Concrete Shells"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "rhythmanalysis-space-time-and-everyday-life",
+   "title": "Rhythmanalysis: Space, Time and Everyday Life",
+   "authors": "Henri Lefebvre.",
+   "year": "2004",
+   "isbn": "9781350284838",
+   "cite": "Henri Lefebvre. *Rhythmanalysis: Space, Time and Everyday Life*. Trans. Stuart Elden & Gerald Moore. Continuum, 2004. DOI [10.5040/9781350284838](https://doi.org/10.5040/9781350284838) (Bloomsbury e-edition) \u2014 [crossref](https://doi.org/10.5040/9781350284838)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "henri-lefebvre",
+     "title": "12 Henri Lefebvre"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "shape-grammars-and-the-generative-specification-of-painting-",
+   "title": "Shape Grammars and the Generative Specification of Painting and Sculpture",
+   "authors": "",
+   "year": "1972",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "shape-grammars-and-the-generative-specification-of-painting-and-sculpture",
+     "title": "Shape Grammars and the Generative Specification of Painting and Sculpture"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "shape-about-seeing-and-drawing",
+   "title": "Shape: About Seeing and Drawing",
+   "authors": "",
+   "year": "2006",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "shape-about-seeing-and-drawing",
+     "title": "Shape: About Seeing and Drawing"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "simians-cyborgs-and-women-the-reinvention-of-nature",
+   "title": "Simians, Cyborgs and Women: The Reinvention of Nature",
+   "authors": "Donna J. Haraway.",
+   "year": "",
+   "isbn": "",
+   "cite": "Donna J. Haraway. *Simians, Cyborgs and Women: The Reinvention of Nature*. Routledge, 1991. \u2014 [openlibrary work](https://openlibrary.org/works/OL8103872W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "donna-haraway",
+     "title": "04 Donna Haraway"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "situated-knowledges-the-science-question-in-feminism-and-the",
+   "title": "Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective",
+   "authors": "Donna J. Haraway.",
+   "year": "",
+   "isbn": "",
+   "cite": "Donna J. Haraway. *Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective*. Feminist Studies 14(3): 575\u2013599, 1988. DOI [10.2307/3178066](https://doi.org/10.2307/3178066) \u2014 [crossref](https://doi.org/10.2307/3178066)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "donna-haraway",
+     "title": "04 Donna Haraway"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "speculative-everything",
+   "title": "Speculative Everything",
+   "authors": "",
+   "year": "2013",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "speculative-everything",
+     "title": "Speculative Everything"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "spoiled-climate",
+   "title": "Spoiled Climate",
+   "authors": "R&Sie(n) / Fran\u00e7ois Roche, ed. Andreas Ruby & Beno\u00eet Durandin.",
+   "year": "2004",
+   "isbn": "9783764301286",
+   "cite": "R&Sie(n) / Fran\u00e7ois Roche, ed. Andreas Ruby & Beno\u00eet Durandin. *Spoiled Climate*. Birkh\u00e4user, Basel, 2004. ISBN 9783764301286 \u2014 [openlibrary isbn](https://openlibrary.org/isbn/9783764301286)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "francois-roche",
+     "title": "03 Francois Roche"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "staying-with-the-trouble-making-kin-in-the-chthulucene",
+   "title": "Staying with the Trouble: Making Kin in the Chthulucene",
+   "authors": "Donna J. Haraway.",
+   "year": "2016",
+   "isbn": "9780822373780",
+   "cite": "Donna J. Haraway. *Staying with the Trouble: Making Kin in the Chthulucene*. Duke University Press, 2016. DOI [10.1215/9780822373780](https://doi.org/10.1215/9780822373780) \u2014 [crossref](https://doi.org/10.1215/9780822373780)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "donna-haraway",
+     "title": "04 Donna Haraway"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "steps-toward-artificial-intelligence",
+   "title": "Steps Toward Artificial Intelligence",
+   "authors": "Marvin Minsky.",
+   "year": "",
+   "isbn": "",
+   "cite": "Marvin Minsky. *Steps Toward Artificial Intelligence*. Proceedings of the IRE 49(1): 8\u201330, 1961. DOI [10.1109/jrproc.1961.287775](https://doi.org/10.1109/jrproc.1961.287775) \u2014 [crossref](https://doi.org/10.1109/jrproc.1961.287775)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "marvin-minsky",
+     "title": "05 Marvin Minsky"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "surely-you-re-joking-mr-feynman",
+   "title": "Surely You're Joking, Mr. Feynman!",
+   "authors": "Richard P. Feynman (with Ralph Leighton).",
+   "year": "",
+   "isbn": "",
+   "cite": "Richard P. Feynman (with Ralph Leighton). *Surely You're Joking, Mr. Feynman!*. W. W. Norton, 1985. \u2014 [openlibrary work](https://openlibrary.org/works/OL514629W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "richard-feynman",
+     "title": "09 Richard Feynman"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "sustainable-form-active-structures-a-design-research-methodo",
+   "title": "Sustainable Form-active Structures. A Design Research Methodology at Two Scales",
+   "authors": "",
+   "year": "2022",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "sustainable-form-active-structures-a-design-research-methodology-at-two-scales",
+     "title": "Sustainable Form-active Structures. A Design Research Methodology at Two Scales"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-activist-drawing-retracing-situationist-architectures-fr",
+   "title": "The Activist Drawing: Retracing Situationist Architectures from Constant\u2019s New Babylon to Beyond",
+   "authors": "Tschumi, Bernard. \"Operative Drawing.\" In",
+   "year": "2001",
+   "isbn": "",
+   "cite": "Tschumi, Bernard. \"Operative Drawing.\" In *The Activist Drawing: Retracing Situationist Architectures from Constant\u2019s New Babylon to Beyond*, ed. Constant and M. Catherine de Zegher. MIT Press, 2001.",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "tschumi-operative-drawing",
+     "title": "09 Tschumi Operative Drawing"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-anti-aesthetic-essays-on-postmodern-culture",
+   "title": "The Anti-Aesthetic: Essays on Postmodern Culture",
+   "authors": "Frampton, Kenneth. \"Towards a Critical Regionalism: Six Points for an Architecture of Resistance.\" In",
+   "year": "2024",
+   "isbn": "9781350183827",
+   "cite": "Frampton, Kenneth. \"Towards a Critical Regionalism: Six Points for an Architecture of Resistance.\" In *The Anti-Aesthetic: Essays on Postmodern Culture*, ed. Hal Foster, 16\u201336. Seattle: Bay Press, 1983. (Also *Perspecta 20*, 1983.) Reprinted with DOI: [10.5040/9781350183827.ch-18](https://doi.org/10.5040/9781350183827.ch-18) in *Architecture and the Public World*, Bloomsbury, 2024.",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "frampton-critical-regionalism-representation",
+     "title": "21 Frampton Critical Regionalism Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-character-of-physical-law",
+   "title": "The Character of Physical Law",
+   "authors": "Richard P. Feynman.",
+   "year": "",
+   "isbn": "",
+   "cite": "Richard P. Feynman. *The Character of Physical Law*. MIT Press (Messenger Lectures 1964), 1965. DOI [10.7551/mitpress/11068.001.0001](https://doi.org/10.7551/mitpress/11068.001.0001) (MIT e-edition) \u2014 [crossref](https://doi.org/10.7551/mitpress/11068.001.0001)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "richard-feynman",
+     "title": "09 Richard Feynman"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-companion-species-manifesto-dogs-people-and-significant-",
+   "title": "The Companion Species Manifesto: Dogs, People, and Significant Otherness",
+   "authors": "Donna J. Haraway.",
+   "year": "2003",
+   "isbn": "",
+   "cite": "Donna J. Haraway. *The Companion Species Manifesto: Dogs, People, and Significant Otherness*. Prickly Paradigm / U of Chicago Press, 2003. \u2014 [openlibrary work](https://openlibrary.org/works/OL8103869W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "donna-haraway",
+     "title": "04 Donna Haraway"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-cosmic-connection-an-extraterrestrial-perspective",
+   "title": "The Cosmic Connection: An Extraterrestrial Perspective",
+   "authors": "Carl Sagan.",
+   "year": "2000",
+   "isbn": "9780521783033",
+   "cite": "Carl Sagan. *The Cosmic Connection: An Extraterrestrial Perspective*. Doubleday (page said CUP 1973 \u2014 Doubleday orig.; CUP reprint 2000 as 'Carl Sagan's Cosmic Connection', ISBN 9780521783033), 1973. ISBN 9780521783033 (CUP ed.) \u2014 [publisher page (CUP reprint) + CUP copyright PDF](https://www.cambridge.org/bt/universitypress/subjects/physics/astronomy-general/carl-sagans-cosmic-connection-extraterrestrial-perspective)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "carl-sagan",
+     "title": "10 Carl Sagan"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-design-space-research-framework",
+   "title": "The Design Space Research Framework",
+   "authors": "",
+   "year": "2008",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-design-space-research-framework",
+     "title": "The Design Space Research Framework"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-dragons-of-eden-speculations-on-the-evolution-of-human-i",
+   "title": "The Dragons of Eden: Speculations on the Evolution of Human Intelligence",
+   "authors": "Carl Sagan.",
+   "year": "",
+   "isbn": "",
+   "cite": "Carl Sagan. *The Dragons of Eden: Speculations on the Evolution of Human Intelligence*. Random House, 1977. Pulitzer Prize 1977 \u2014 [openlibrary work](https://openlibrary.org/works/OL2950952W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "carl-sagan",
+     "title": "10 Carl Sagan"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-eyes-of-the-skin-architecture-and-the-senses",
+   "title": "The Eyes of the Skin: Architecture and the Senses",
+   "authors": "Pallasmaa, Juhani.",
+   "year": "2024",
+   "isbn": "",
+   "cite": "Pallasmaa, Juhani. *The Eyes of the Skin: Architecture and the Senses*. Wiley-Blackwell (1996; this DOI: 2024 ed.).",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "pallasmaa-eyes-of-the-skin-sensory-representation",
+     "title": "05 Pallasmaa Eyes of the Skin Sensory Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-fold-leibniz-and-the-baroque",
+   "title": "The Fold: Leibniz and the Baroque",
+   "authors": "Gilles Deleuze.",
+   "year": "",
+   "isbn": "",
+   "cite": "Gilles Deleuze. *The Fold: Leibniz and the Baroque*. Trans. Tom Conley. U of Minnesota Press, 1993. \u2014 [publisher page](https://www.upress.umn.edu/book-division/books/the-fold)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "deleuze-guattari",
+     "title": "01 Deleuze Guattari"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-logic-of-sense",
+   "title": "The Logic of Sense",
+   "authors": "Gilles Deleuze.",
+   "year": "",
+   "isbn": "9780231059831",
+   "cite": "Gilles Deleuze. *The Logic of Sense*. Ed. Constantin V. Boundas; trans. Mark Lester with Charles Stivale. Columbia UP, 1990. ISBN 9780231059831 \u2014 [publisher page](https://cup.columbia.edu/book/the-logic-of-sense/9780231059831/)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "deleuze-guattari",
+     "title": "01 Deleuze Guattari"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-manhattan-transcripts-theoretical-projects",
+   "title": "The Manhattan Transcripts: Theoretical Projects",
+   "authors": "Bernard Tschumi.",
+   "year": "",
+   "isbn": "9781854903815",
+   "cite": "Bernard Tschumi. *The Manhattan Transcripts: Theoretical Projects*. Academy Editions, 1981. ISBN 9781854903815 (US ed.) \u2014 [openlibrary work](https://openlibrary.org/works/OL1727578W)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "bernard-tschumi",
+     "title": "14 Bernard Tschumi"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-map-room-a-new-history-of-the-world-in-extraordinary-map",
+   "title": "The Map Room: A New History of the World in Extraordinary Maps",
+   "authors": "Storr, Andrew.",
+   "year": "2015",
+   "isbn": "",
+   "cite": "Storr, Andrew. *The Map Room: A New History of the World in Extraordinary Maps*. 2015. [As catalogued \u2014 identifiers absent.]",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "storr-map-room",
+     "title": "01 Storr Map Room"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-material-evolution-of-flexible-formworks",
+   "title": "the material evolution of flexible formworks",
+   "authors": "",
+   "year": "2011",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-material-evolution-of-flexible-formworks",
+     "title": "the material evolution of flexible formworks"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-meanings-attributed-to-representation-in-architecture",
+   "title": "The Meanings Attributed to Representation in Architecture",
+   "authors": "Pelin I\u015f\u0131k.",
+   "year": "2025",
+   "isbn": "",
+   "cite": "Pelin I\u015f\u0131k. *The Meanings Attributed to Representation in Architecture*. Journal of Technology in Architecture Design and Planning (JTADP) 25, 2025. DOI: [10.26650/jtadp.25.003](https://doi.org/10.26650/jtadp.25.003)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "isik-meanings-attributed-representation-architecture",
+     "title": "14 Isik Meanings Attributed Representation Architecture"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-new-science-of-architecture",
+   "title": "The New Science of Architecture",
+   "authors": "",
+   "year": "2006",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-new-science-of-architecture",
+     "title": "The New Science of Architecture"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-pleasure-of-finding-things-out-the-best-short-works-of-r",
+   "title": "The Pleasure of Finding Things Out: The Best Short Works of Richard P. Feynman",
+   "authors": "Richard P. Feynman, ed. Jeffrey Feynman & Ralph Leighton.",
+   "year": "",
+   "isbn": "9780465013128",
+   "cite": "Richard P. Feynman, ed. Jeffrey Feynman & Ralph Leighton. *The Pleasure of Finding Things Out: The Best Short Works of Richard P. Feynman*. Perseus / W. W. Norton, 1999. ISBN 9780465013128 (Basic Books ed.) \u2014 [openlibrary work](https://openlibrary.org/works/OL271751W)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "richard-feynman",
+     "title": "09 Richard Feynman"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-poincar-dodecahedral-space-and-the-mystery-of-the-missin",
+   "title": "The Poincar\u00e9 Dodecahedral Space and the Mystery of the Missing Fluctuations",
+   "authors": "Jeffrey R. Weeks.",
+   "year": "2012",
+   "isbn": "",
+   "cite": "Jeffrey R. Weeks. *The Poincar\u00e9 Dodecahedral Space and the Mystery of the Missing Fluctuations*. Notices of the AMS 51(6): 610\u2013619 (page said 610\u2013621 \u2014 corrected), 2004. Levi L. Conant Prize 2007 \u2014 [live article PDF copy (AMS official URL not resolvable from this node)](http://davidsenouf.com/wp-content/uploads/2012/02/The-PDS-and-the-Mystery-of-the-Missing-Fluctuations.pdf)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "jeffrey-weeks",
+     "title": "06 Jeffrey Weeks"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-production-of-space",
+   "title": "The Production of Space",
+   "authors": "Henri Lefebvre.",
+   "year": "",
+   "isbn": "9780631181774",
+   "cite": "Henri Lefebvre. *The Production of Space*. Trans. Donald Nicholson-Smith. Blackwell, 1991. ISBN 9780631181774 \u2014 [publisher page (Wiley)](https://www.wiley.com/en-us/The+Production+of+Space-p-9780631181774)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "henri-lefebvre",
+     "title": "12 Henri Lefebvre"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-projective-cast-architecture-and-its-three-geometries",
+   "title": "The Projective Cast: Architecture and Its Three Geometries",
+   "authors": "Robin Evans.",
+   "year": "",
+   "isbn": "9780262050494",
+   "cite": "Robin Evans. *The Projective Cast: Architecture and Its Three Geometries*. MIT Press, 1995. ISBN 9780262050494 \u2014 [publisher page](https://mitpress.mit.edu/9780262050494/the-projective-cast)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "robin-evans",
+     "title": "02 Robin Evans"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-robotic-turn-in-architecture",
+   "title": "The Robotic Turn in Architecture",
+   "authors": "",
+   "year": "2017",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-robotic-turn-in-architecture",
+     "title": "The Robotic Turn in Architecture"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-routledge-handbook-of-cartographic-humanities",
+   "title": "The Routledge Handbook of Cartographic Humanities",
+   "authors": "Rossetto, Tania & Lo Presti, Laura (eds.).",
+   "year": "2024",
+   "isbn": "9781003327578",
+   "cite": "Rossetto, Tania & Lo Presti, Laura (eds.). *The Routledge Handbook of Cartographic Humanities*. London: Routledge, 2024. DOI: [10.4324/9781003327578](https://doi.org/10.4324/9781003327578)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "rossettolopresti-cartographic-humanities-handbook",
+     "title": "The Routledge Handbook of Cartographic Humanities"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-shape-of-space",
+   "title": "The Shape of Space",
+   "authors": "Jeffrey R. Weeks.",
+   "year": "2020",
+   "isbn": "9781315162553",
+   "cite": "Jeffrey R. Weeks. *The Shape of Space*. 3rd ed. CRC Press / Taylor & Francis, 2020. DOI [10.1201/9781315162553](https://doi.org/10.1201/9781315162553) \u00b7 1st ed. OL: /works/OL5479597W \u2014 [crossref](https://doi.org/10.1201/9781315162553)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "jeffrey-weeks",
+     "title": "06 Jeffrey Weeks"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-society-of-mind",
+   "title": "The Society of Mind",
+   "authors": "Marvin Minsky.",
+   "year": "",
+   "isbn": "",
+   "cite": "Marvin Minsky. *The Society of Mind*. Simon & Schuster, 1986. \u2014 [openlibrary work](https://openlibrary.org/works/OL4981641W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "marvin-minsky",
+     "title": "05 Marvin Minsky"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "the-transdisciplinary-moment-um",
+   "title": "The Transdisciplinary Moment(um)",
+   "authors": "",
+   "year": "2013",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-transdisciplinary-momentum",
+     "title": "The Transdisciplinary Moment(um)"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-urban-revolution",
+   "title": "The Urban Revolution",
+   "authors": "Henri Lefebvre.",
+   "year": "2003",
+   "isbn": "9781452943732",
+   "cite": "Henri Lefebvre. *The Urban Revolution*. Trans. Robert Bononno. U of Minnesota Press, 2003. DOI [10.5749/9781452943732](https://doi.org/10.5749/9781452943732) \u00b7 ISBN 9780816641598 \u2014 [crossref](https://doi.org/10.5749/9781452943732)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "henri-lefebvre",
+     "title": "12 Henri Lefebvre"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-virtual-window",
+   "title": "The Virtual Window",
+   "authors": "",
+   "year": "1997",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "the-virtual-window",
+     "title": "The Virtual Window"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "the-visual-politics-of-city-building",
+   "title": "The visual politics of city building",
+   "authors": "Villagomez, E.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Villagomez, E. *The visual politics of city building*. *Nature Cities*, Springer Nature, 2026. DOI: [10.1038/s44284-026-00405-3](https://doi.org/10.1038/s44284-026-00405-3)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "villagomez-visual-politics-city-building",
+     "title": "17 Villagomez Visual Politics City Building"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "theories-and-practices-of-architectural-representation",
+   "title": "Theories and Practices of Architectural Representation",
+   "authors": "Christenson, Shannon, and Thaddeus Borkowski, eds.",
+   "year": "2019",
+   "isbn": "",
+   "cite": "Christenson, Shannon, and Thaddeus Borkowski, eds. *Theories and Practices of Architectural Representation*. Routledge, 2019.",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "christenson-theories-practices",
+     "title": "05 Christenson Theories Practices"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "toward-an-architecture-of-enjoyment",
+   "title": "Toward an Architecture of Enjoyment",
+   "authors": "Henri Lefebvre, ed. \u0141ukasz Stanek.",
+   "year": "2014",
+   "isbn": "9780816677191",
+   "cite": "Henri Lefebvre, ed. \u0141ukasz Stanek. *Toward an Architecture of Enjoyment*. Trans. Robert Bononno. U of Minnesota Press, 2014. DOI [10.5749/minnesota/9780816677191.001.0001](https://doi.org/10.5749/minnesota/9780816677191.001.0001) \u2014 [crossref](https://doi.org/10.5749/minnesota/9780816677191.001.0001)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "henri-lefebvre",
+     "title": "12 Henri Lefebvre"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "towards-force-aware-robot-collectives-for-on-site-constructi",
+   "title": "Towards Force-aware Robot Collectives for On-site Construction",
+   "authors": "",
+   "year": "2017",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "towards-force-aware-robot-collectives-for-on-site-construction",
+     "title": "Towards Force-aware Robot Collectives for On-site Construction"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "transdisciplinarity-a-review-of-its-origins-development-and-",
+   "title": "Transdisciplinarity: A Review of Its Origins, Development, and Current Issues",
+   "authors": "",
+   "year": "2014",
+   "isbn": "",
+   "cite": "",
+   "type": "book",
+   "source": "zotero",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "refs",
+     "key": "transdisciplinarity-a-review-of-its-origins-development-and-current-issues",
+     "title": "Transdisciplinarity: A Review of Its Origins, Development, and Current Issues"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "tribelon-journal-of-drawing-and-representation-of-architectu",
+   "title": "TRIBELON Journal of Drawing and Representation of Architecture, Landscape and Environment",
+   "authors": "Gay, F. & Cazzaro, I. \"Meta-Design, Figure and Style between Drawing and Generative AI.\"",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Gay, F. & Cazzaro, I. \"Meta-Design, Figure and Style between Drawing and Generative AI.\" *TRIBELON Journal of Drawing and Representation of Architecture, Landscape and Environment* 3(5), July 2026, pp. 60\u201369. DOI: [10.36253/tribelon-4007](https://doi.org/10.36253/tribelon-4007)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "gay-cazzaro-meta-design-figure-generative-ai",
+     "title": "37 Gay Cazzaro Meta Design Figure Generative AI"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "true-names-and-the-opening-of-the-cyberspace-frontier",
+   "title": "True Names: And the Opening of the Cyberspace Frontier",
+   "authors": "Vernor Vinge, ed. James Frenkel.",
+   "year": "2001",
+   "isbn": "9780312944445",
+   "cite": "Vernor Vinge, ed. James Frenkel. *True Names: And the Opening of the Cyberspace Frontier*. Tor / Forge (page said Warner Aspect \u2014 ISFDB & Macmillan list Tor), 2001. ISBN 0-312-86207-5 \u2014 [publisher (Macmillan) page + ISFDB](https://us.macmillan.com/books/9780312944445/truenamesandtheopeningofthecyberspacefrontier)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "vernor-vinge",
+     "title": "08 Vernor Vinge"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "visually-sustainable-but-spatially-broken-a-two-level-assess",
+   "title": "Visually Sustainable but Spatially Broken? A Two-Level Assessment of How Generative AI Encodes Sustainable Urban Design Principles",
+   "authors": "Jung, S.",
+   "year": "2026",
+   "isbn": "",
+   "cite": "Jung, S. *Visually Sustainable but Spatially Broken? A Two-Level Assessment of How Generative AI Encodes Sustainable Urban Design Principles*. *Sustainability* 18(6): 2943, MDPI, 2026. DOI: [10.3390/su18062943](https://doi.org/10.3390/su18062943)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "visual-logic-gap-sustainable-design",
+     "title": "15 Visual Logic Gap Sustainable Design"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": false
+  },
+  {
+   "key": "war-in-the-age-of-intelligent-machines",
+   "title": "War in the Age of Intelligent Machines",
+   "authors": "Manuel DeLanda.",
+   "year": "",
+   "isbn": "0942299760",
+   "cite": "Manuel DeLanda. *War in the Age of Intelligent Machines*. Zone Books, 1991. ISBN 0942299760 \u2014 [openlibrary work](https://openlibrary.org/works/OL3336344W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "what-do-you-care-what-other-people-think",
+   "title": "What Do You Care What Other People Think?",
+   "authors": "Richard P. Feynman (with Ralph Leighton).",
+   "year": "",
+   "isbn": "9780141030883",
+   "cite": "Richard P. Feynman (with Ralph Leighton). *What Do You Care What Other People Think?*. W. W. Norton, 1988. ISBN 9780141030883 (Penguin ed.) \u2014 [openlibrary work](https://openlibrary.org/works/OL514628W)",
+   "type": "paper",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "richard-feynman",
+     "title": "09 Richard Feynman"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "when-species-meet",
+   "title": "When Species Meet",
+   "authors": "Donna J. Haraway.",
+   "year": "2008",
+   "isbn": "9780816650460",
+   "cite": "Donna J. Haraway. *When Species Meet*. Posthumanities. U of Minnesota Press, 2008. ISBN 9780816650460 \u2014 [publisher page](https://www.upress.umn.edu/book-division/books/when-species-meet)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "donna-haraway",
+     "title": "04 Donna Haraway"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  },
+  {
+   "key": "writings-on-cities",
+   "title": "Writings on Cities",
+   "authors": "Henri Lefebvre, ed. Eleonore Kofman & Elizabeth Lebas.",
+   "year": "",
+   "isbn": "0631191887",
+   "cite": "Henri Lefebvre, ed. Eleonore Kofman & Elizabeth Lebas. *Writings on Cities*. Blackwell, 1996. ISBN 0631191887 \u2014 [openlibrary work](https://openlibrary.org/works/OL1257999W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "henri-lefebvre",
+     "title": "12 Henri Lefebvre"
+    }
+   ],
+   "verified": "",
+   "with_cover": false
+  }
+ ],
+ "generated": "2026-11-28",
+ "uncataloged": [
+  "translations-from-drawing-to-building-and-other-essays",
+  "science-fiction-ecophysical-apparatus-and-skizoid-machines-a",
+  "02-digital-morphogenesis",
+  "39-etc-heinz-isler-s-infinite-spectrum-of-new-shapes-for-she",
+  "a-deepness-in-the-sky",
+  "a-designed-generation-maker-s-maturity-and-social-responsibi",
+  "a-fire-upon-the-deep",
+  "a-framework-for-k-12-science-education-practices-crosscuttin",
+  "a-new-materialist-cartography-for-converging-architectural-t",
+  "a-new-philosophy-of-society-assemblage-theory-and-social-com",
+  "a-thousand-plateaus-capitalism-and-schizophrenia",
+  "a-thousand-years-of-nonlinear-history",
+  "a-topological-picturebook",
+  "aa-files",
+  "abstracting-the-message",
+  "aecv-bench-benchmarking-multimodal-models-on-architectural-a",
+  "against-professional-philosophy",
+  "an-outline-of-the-evolution-of-pneumatic-structures",
+  "anti-oedipus-capitalism-and-schizophrenia",
+  "architectural-design-profiles-morphogenesis",
+  "architectural-representation-and-the-perspective-hinge",
+  "architectural-science-review",
+  "architecture",
+  "architecture-and-disjunction",
+  "architecture-as-environmental-media-rendering-the-planetary",
+  "architecture-in-the-age-of-divided-representation",
+  "architecture-of-the-bight-of-biafra-spatial-entanglements",
+  "artifact-driven-llm-integration-for-mouseless-design-workflo",
+  "assemblage-theory",
+  "athens-journal-of-architecture",
+  "beyond-digital-computational-making-in-architecture",
+  "bioreboot-the-architecture-of-r-sie-n",
+  "centring-p-r-kau-as-a-decolonising-force-in-land-based-desig",
+  "closer-to-things-drawing-practices-as-spatial-research",
+  "cognitive-activities-in-architectural-design",
+  "complexity-digital-consciousness-and-open-form-a-new-design-",
+  "computational-design-of-spatially-variable-structures",
+  "computational-design-a-handbook-for-advanced-design-and-engi",
+  "computational-fabrication-in-architecture",
+  "concrete-reformed",
+  "concrete-reformed-the-architectural-league-of-new-york",
+  "cornell-university-experimental-cultures-on-the-end-of-the-d",
+  "cosmos",
+  "craft-bot-physical-prototyping-through-large-language-models",
+  "critique-of-everyday-life-volume-1-introduction",
+  "demystifying-design-research-design-is-not-research-research",
+  "demystifying-design-research",
+  "design-in-the-age-of-predictive-architecture-from-digital-mo",
+  "design-issues",
+  "design-research-methods-and-perspectives",
+  "design-s-make-believe",
+  "designerly-ways-of-knowing",
+  "designing-inflatable-structures",
+  "diagrammatic-thinking-in-architecture-criticism-form-and-cul",
+  "diffracting-diffraction-cutting-together-apart",
+  "digital-architecture-in-ten-books-on-the-heterogeneity-of-th",
+  "digital-design-in-architecture",
+  "digital-fabrication-manufacturing-architecture-in-the-inform",
+  "digital-fabrications-architectural-and-material-techniques",
+  "drawing-beyond-ruins-speculative-spatial-practices-in-contes",
+  "drawing-on-journal-of-architectural-research-by-design",
+  "earth-moves-the-furnishing-of-territories",
+  "eleven-exercises-in-the-art-of-architectural-drawing",
+  "environment-and-planning-b-planning-and-design",
+  "event-cities-praxis",
+  "exploring-transdisciplinary-approaches-to-stem-teaching-and-",
+  "fabric-formwork-for-concrete-structures-and-architecture",
+  "folding-in-architecture",
+  "folds-bodies-blobs-collected-essays",
+  "francis-bacon-the-logic-of-sensation",
+  "franco-purini-the-drawing-of-architecture-and-the-architectu",
+  "from-treatise-s-geometry-to-an-ai-driven-procedural-framewor",
+  "genius-loci-towards-a-phenomenology-of-architecture",
+  "greg-lynn-form",
+  "historical-city-and-visual-representation",
+  "history-and-overview-of-fabric-formwork-using-fabrics-for-co",
+  "i-ve-heard-about-a-flat-fat-growing-urban-experiment-extract",
+  "information-processing-71",
+  "intensive-science-and-virtual-philosophy",
+  "international-journal-of-art-design-education",
+  "journal-of-architecture-urbanism-and-planning",
+  "jtici-tici-journal",
+  "leonardo",
+  "linear-double-folded-stripes",
+  "mask-of-medusa",
+  "material-and-artificial-intelligence-in-architecture",
+  "meeting-the-universe-halfway-quantum-physics-and-the-entangl",
+  "more-with-less",
+  "murmurs-of-earth-the-voyager-interstellar-record",
+  "natural-energy-and-vernacular-architecture",
+  "nature-s-queer-performativity",
+  "objectile-fast-wood-a-brouillon-project",
+  "pale-blue-dot-a-vision-of-the-human-future-in-space",
+  "parametricism-a-new-global-style-for-architecture-and-urban-",
+  "perceptrons-an-introduction-to-computational-geometry",
+  "performative-architecture-beyond-instrumentality",
+  "philosophy-and-simulation-the-emergence-of-synthetic-reason",
+  "posthumanist-performativity-toward-an-understanding-of-how-m",
+  "practice-education-representation",
+  "practices-of-copying-in-early-modern-european-architecture-1",
+  "programming-stiff-inflatable-shells-from-planar-patterned-fa",
+  "proxistant-vision-motion-navigation-scale",
+  "purposeful-pursuits-leveraging-the-epistemic-practices-of-th",
+  "quantum-entanglements-and-hauntological-relations-of-inherit",
+  "rainbows-end",
+  "references-zotero-bibliography",
+  "reflection-in-co-action-ai-joins-the-crit",
+  "reframing-bim-toward-epistemic-resilience-in-existing-buildi",
+  "representing-the-field-of-architectural-representation-a-kra",
+  "research-by-design-in-architecture",
+  "research-in-art-and-design",
+  "research-methods-for-architecture",
+  "reusable-inflatable-formwork-for-complex-shape-concrete-shel",
+  "rhythmanalysis-space-time-and-everyday-life",
+  "shape-grammars-and-the-generative-specification-of-painting-",
+  "shape-about-seeing-and-drawing",
+  "simians-cyborgs-and-women-the-reinvention-of-nature",
+  "situated-knowledges-the-science-question-in-feminism-and-the",
+  "speculative-everything",
+  "spoiled-climate",
+  "staying-with-the-trouble-making-kin-in-the-chthulucene",
+  "steps-toward-artificial-intelligence",
+  "surely-you-re-joking-mr-feynman",
+  "sustainable-form-active-structures-a-design-research-methodo",
+  "the-activist-drawing-retracing-situationist-architectures-fr",
+  "the-anti-aesthetic-essays-on-postmodern-culture",
+  "the-character-of-physical-law",
+  "the-companion-species-manifesto-dogs-people-and-significant-",
+  "the-cosmic-connection-an-extraterrestrial-perspective",
+  "the-design-space-research-framework",
+  "the-dragons-of-eden-speculations-on-the-evolution-of-human-i",
+  "the-eyes-of-the-skin-architecture-and-the-senses",
+  "the-fold-leibniz-and-the-baroque",
+  "the-logic-of-sense",
+  "the-manhattan-transcripts-theoretical-projects",
+  "the-map-room-a-new-history-of-the-world-in-extraordinary-map",
+  "the-material-evolution-of-flexible-formworks",
+  "the-meanings-attributed-to-representation-in-architecture",
+  "the-new-science-of-architecture",
+  "the-pleasure-of-finding-things-out-the-best-short-works-of-r",
+  "the-poincar-dodecahedral-space-and-the-mystery-of-the-missin",
+  "the-production-of-space",
+  "the-projective-cast-architecture-and-its-three-geometries",
+  "the-robotic-turn-in-architecture",
+  "the-routledge-handbook-of-cartographic-humanities",
+  "the-shape-of-space",
+  "the-society-of-mind",
+  "the-transdisciplinary-moment-um",
+  "the-urban-revolution",
+  "the-virtual-window",
+  "the-visual-politics-of-city-building",
+  "theories-and-practices-of-architectural-representation",
+  "toward-an-architecture-of-enjoyment",
+  "towards-force-aware-robot-collectives-for-on-site-constructi",
+  "transdisciplinarity-a-review-of-its-origins-development-and-",
+  "tribelon-journal-of-drawing-and-representation-of-architectu",
+  "true-names-and-the-opening-of-the-cyberspace-frontier",
+  "visually-sustainable-but-spatially-broken-a-two-level-assess",
+  "war-in-the-age-of-intelligent-machines",
+  "what-do-you-care-what-other-people-think",
+  "when-species-meet",
+  "writings-on-cities"
+ ]
+}

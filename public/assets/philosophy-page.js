@@ -44,8 +44,13 @@ function render(){
 }
 function docRow(d,i){
  return `<div class="row click" onclick="toggle('doc-${d.key}')"><span>${esc(d.title)}</span><span class="ry">doc</span></div>
-  <div class="panel" id="p-doc-${d.key}"><div class="phdoc">${d.html}</div>${d.bib?`<div class="h">BIBLIOGRAPHY</div><div>${d.bib}</div>`:''}</div>`;
+  <div class="panel" id="p-doc-${d.key}"><div class="phdoc">${d.html}</div>${d.bib?`<div class="h">BIBLIOGRAPHY</div><div class="bibbox">${d.bib}</div>`:''}</div>`;
 }
+// --- books registry cross-linking ---
+const BIDX={};
+function bnorm(t){t=(t||'').replace(/\((1[5-9]\d{3}|20\d{2})\)/g,'');t=t.toLowerCase().replace(/[^\w\s]/g,' ');return t.replace(/\s+/g,' ').trim()}
+function linkifyBib(){document.querySelectorAll('.bibbox em, .bibbox i').forEach(t=>{const em=t;if(em.dataset.lk)return;
+ const k=BIDX[bnorm(em.textContent)];if(k){em.innerHTML=`<a href="/books/#${k}" onclick="event.stopPropagation()">${em.innerHTML}</a>`;em.dataset.lk='1'}})}
 function toggle(id){
  const p=document.getElementById('p-'+id);if(!p)return;
  if(openId&&openId!==id){const o=document.getElementById('p-'+openId);if(o)o.classList.remove('open')}
@@ -66,4 +71,5 @@ fetch('/assets/data/philosophy-v1.json').then(r=>r.json()).then(D=>{
  PH.PEOPLE=D.PEOPLE;PH.DOCS=D.DOCS;
  document.getElementById('ph-filter').addEventListener('input',e=>{filterQ=e.target.value.toLowerCase().trim();render()});
  render();
+ fetch('/assets/data/books-v1.json').then(r=>r.json()).then(D=>{D.BOOKS.forEach(b=>{BIDX[bnorm(b.title)]=encodeURIComponent(b.key)});linkifyBib()}).catch(()=>{});
 }).catch(()=>{document.getElementById('ph-body').innerHTML='<div class="l">&gt;&nbsp; philosophy data unavailable</div>'});

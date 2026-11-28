@@ -1,0 +1,31 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+import pageCss from "../../assets/page.css?url";
+import kbCss from "../../assets/kb-lib.css?url";
+---
+<SiteLayout title="books :: library">
+	<link rel="stylesheet" href={pageCss} />
+	<link rel="stylesheet" href={kbCss} />
+	<main class="lib">
+<div class="wrap">
+<div id="grid-view">
+<div class="zone">
+	<div class="zone-title">BOOKS :: ARCHITECTURE LIBRARY</div>
+	<div class="zone-sub"><span id="lib-count"></span> &nbsp; <a href="/library/">&lt; skyfi library</a></div>
+	<div style="margin:10px 0">
+	 <span class="chip on" id="m-all" onclick="setMode('all')">all</span>
+	 <span class="chip" id="m-present" onclick="setMode('present')">cataloged</span>
+	 <span class="chip" id="m-missing" onclick="setMode('missing')">needs librarian</span>
+	 &nbsp; <input id="b-filter" placeholder="/ filter — title, author, year" style="width:60%;background:#111;color:#ccc;border:1px solid #333;padding:6px 10px;font:inherit">
+	</div>
+	<div id="b-grid" class="bgrid"></div>
+</div>
+</div>
+<div id="entry-view" style="display:none">
+	<a class="backlink" onclick="closeBook()">&lt; all books</a>
+	<div id="b-entry" style="margin-top:16px"></div>
+</div>
+</div>
+	</main>
+	<script is:inline src="/assets/books-page.js"></script>
+</SiteLayout>

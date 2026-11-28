@@ -1,0 +1,5 @@
+/* mode chips (books area) */
+.chip{display:inline-block;border:1px solid #333;padding:2px 10px;margin-right:4px;font-size:.8em;color:#888;cursor:pointer;text-transform:uppercase;letter-spacing:.06em}
+.chip.on{border-color:#c9a227;color:#c9a227}
+.binfo .l a{color:#c9a227}
+.bcard .bt .dim{font-size:.8em}
