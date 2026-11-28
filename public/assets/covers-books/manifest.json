@@ -210,7 +210,12 @@
    "prov": "vault"
   }
  ],
- "architecture-of-the-bight-of-biafra-spatial-entanglements": [],
+ "architecture-of-the-bight-of-biafra-spatial-entanglements": [
+  {
+   "f": "architecture-of-the-bight-of-biafra-spatial-entanglements-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
  "architecture-as-environmental-media-rendering-the-planetary": [],
  "jtici-tici-journal": [],
  "historical-city-and-visual-representation": [],
@@ -251,7 +256,12 @@
   }
  ],
  "practice-education-representation": [],
- "architectural-representation-and-the-perspective-hinge": [],
+ "architectural-representation-and-the-perspective-hinge": [
+  {
+   "f": "architectural-representation-and-the-perspective-hinge-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
  "architects-draw-freehand-fundamentals": [
   {
    "f": "architects-draw-freehand-fundamentals-v1.jpg",
@@ -287,7 +297,12 @@
  "franco-purini-the-drawing-of-architecture-and-the-architectu": [],
  "against-professional-philosophy": [],
  "environment-and-planning-b-planning-and-design": [],
- "a-thousand-plateaus-capitalism-and-schizophrenia": [],
+ "a-thousand-plateaus-capitalism-and-schizophrenia": [
+  {
+   "f": "a-thousand-plateaus-capitalism-and-schizophrenia-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
  "anti-oedipus-capitalism-and-schizophrenia": [],
  "the-fold-leibniz-and-the-baroque": [],
  "the-logic-of-sense": [],
@@ -306,11 +321,26 @@
  "steps-toward-artificial-intelligence": [],
  "the-shape-of-space": [],
  "the-poincar-dodecahedral-space-and-the-mystery-of-the-missin": [],
- "a-topological-picturebook": [],
+ "a-topological-picturebook": [
+  {
+   "f": "a-topological-picturebook-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
  "true-names-and-the-opening-of-the-cyberspace-frontier": [],
- "a-fire-upon-the-deep": [],
+ "a-fire-upon-the-deep": [
+  {
+   "f": "a-fire-upon-the-deep-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
  "rainbows-end": [],
- "a-deepness-in-the-sky": [],
+ "a-deepness-in-the-sky": [
+  {
+   "f": "a-deepness-in-the-sky-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
  "the-character-of-physical-law": [],
  "surely-you-re-joking-mr-feynman": [],
  "what-do-you-care-what-other-people-think": [],
@@ -336,9 +366,24 @@
  "quantum-entanglements-and-hauntological-relations-of-inherit": [],
  "nature-s-queer-performativity": [],
  "diffracting-diffraction-cutting-together-apart": [],
- "a-thousand-years-of-nonlinear-history": [],
- "a-new-philosophy-of-society-assemblage-theory-and-social-com": [],
- "assemblage-theory": [],
+ "a-thousand-years-of-nonlinear-history": [
+  {
+   "f": "a-thousand-years-of-nonlinear-history-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
+ "a-new-philosophy-of-society-assemblage-theory-and-social-com": [
+  {
+   "f": "a-new-philosophy-of-society-assemblage-theory-and-social-com-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
+ "assemblage-theory": [
+  {
+   "f": "assemblage-theory-v1.jpg",
+   "prov": "harvest"
+  }
+ ],
  "intensive-science-and-virtual-philosophy": [],
  "war-in-the-age-of-intelligent-machines": [],
  "philosophy-and-simulation-the-emergence-of-synthetic-reason": [],

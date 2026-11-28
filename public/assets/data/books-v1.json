@@ -160,6 +160,157 @@
    "with_cover": true
   },
   {
+   "key": "a-deepness-in-the-sky",
+   "title": "A Deepness in the Sky",
+   "authors": "Vernor Vinge.",
+   "year": "",
+   "isbn": "1857988256",
+   "cite": "Vernor Vinge. *A Deepness in the Sky*. Tor Books (Zones of Thought), 1999. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975705W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "a-deepness-in-the-sky-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "vernor-vinge",
+     "title": "08 Vernor Vinge"
+    }
+   ],
+   "verified": "2026-11-28 via openlibrary",
+   "with_cover": true
+  },
+  {
+   "key": "a-fire-upon-the-deep",
+   "title": "A Fire Upon the Deep",
+   "authors": "Vernor Vinge.",
+   "year": "",
+   "isbn": "9780606159814",
+   "cite": "Vernor Vinge. *A Fire Upon the Deep*. Tor Books, 1992. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975714W)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "a-fire-upon-the-deep-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "vernor-vinge",
+     "title": "08 Vernor Vinge"
+    }
+   ],
+   "verified": "2026-11-28 via openlibrary",
+   "with_cover": true
+  },
+  {
+   "key": "a-new-philosophy-of-society-assemblage-theory-and-social-com",
+   "title": "A New Philosophy of Society: Assemblage Theory and Social Complexity",
+   "authors": "Manuel DeLanda.",
+   "year": "2006",
+   "isbn": "9781472546043",
+   "cite": "Manuel DeLanda. *A New Philosophy of Society: Assemblage Theory and Social Complexity*. Continuum, 2006. DOI [10.5040/9781472546043](https://doi.org/10.5040/9781472546043) \u2014 [crossref](https://doi.org/10.5040/9781472546043)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "a-new-philosophy-of-society-assemblage-theory-and-social-com-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "2026-11-28 via openlibrary",
+   "with_cover": true
+  },
+  {
+   "key": "a-thousand-plateaus-capitalism-and-schizophrenia",
+   "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+   "authors": "Gilles Deleuze & F\u00e9lix Guattari.",
+   "year": "1989",
+   "isbn": "8573260505",
+   "cite": "Gilles Deleuze & F\u00e9lix Guattari. *A Thousand Plateaus: Capitalism and Schizophrenia*. Trans. Brian Massumi. U of Minnesota Press, 1987. \u2014 [publisher page](https://www.upress.umn.edu/book-division/books/a-thousand-plateaus)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "a-thousand-plateaus-capitalism-and-schizophrenia-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "deleuze-guattari",
+     "title": "01 Deleuze Guattari"
+    }
+   ],
+   "verified": "2026-11-28",
+   "publisher": "JSTOR",
+   "with_cover": true
+  },
+  {
+   "key": "a-thousand-years-of-nonlinear-history",
+   "title": "A Thousand Years of Nonlinear History",
+   "authors": "Manuel DeLanda.",
+   "year": "2021",
+   "isbn": "9780942299922",
+   "cite": "Manuel DeLanda. *A Thousand Years of Nonlinear History*. Zone Books / U of Minnesota Press, 1997. DOI [10.2307/j.ctv1qgnqhr](https://doi.org/10.2307/j.ctv1qgnqhr) (2021 Minnesota e-edition) \u2014 [crossref](https://doi.org/10.2307/j.ctv1qgnqhr)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "a-thousand-years-of-nonlinear-history-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "a-topological-picturebook",
+   "title": "A Topological Picturebook",
+   "authors": "George K. Francis.",
+   "year": "2007",
+   "isbn": "9780387681207",
+   "cite": "George K. Francis. *A Topological Picturebook*. Springer (paperback reprint), 2007. DOI [10.1007/978-0-387-68120-7](https://doi.org/10.1007/978-0-387-68120-7) \u00b7 ISBN 9780387681207 \u2014 [crossref + openlibrary isbn](https://doi.org/10.1007/978-0-387-68120-7)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "a-topological-picturebook-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "george-francis",
+     "title": "07 George Francis"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
    "key": "also-known-as-uncovering-representational-frameworks-in-arch",
    "title": "Also Known As: Uncovering Representational Frameworks in Architecture, Art, and Digital Media",
    "authors": "Michelle JaJa Chang.",
@@ -235,6 +386,31 @@
    "with_cover": true
   },
   {
+   "key": "architectural-representation-and-the-perspective-hinge",
+   "title": "Architectural Representation and the Perspective Hinge",
+   "authors": "P\u00e9rez-G\u00f3mez, Alberto, and Stefano Pelletier.",
+   "year": "",
+   "isbn": "0262661136",
+   "cite": "P\u00e9rez-G\u00f3mez, Alberto, and Stefano Pelletier. *Architectural Representation and the Perspective Hinge*. MIT Press, 1997.",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "architectural-representation-and-the-perspective-hinge-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "perezgomezpelletier-perspective-hinge",
+     "title": "Architectural Representation and the Perspective Hinge"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
    "key": "architecture-and-ai-controlling-the-hallucination",
    "title": "Architecture and AI: Controlling the Hallucination",
    "authors": "El Moussaoui, M.",
@@ -289,6 +465,31 @@
    "with_cover": true
   },
   {
+   "key": "architecture-of-the-bight-of-biafra-spatial-entanglements",
+   "title": "Architecture of the Bight of Biafra: Spatial Entanglements",
+   "authors": "Godlewski, Joseph.",
+   "year": "2024",
+   "isbn": "1003854923",
+   "cite": "Godlewski, Joseph. *Architecture of the Bight of Biafra: Spatial Entanglements*. London: Routledge (Cecil B. Currey Book Award, ACLEAS 2025), 2024. 370 pp. ISBN 978-1-032-70823-2 (print)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "architecture-of-the-bight-of-biafra-spatial-entanglements-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "research",
+     "key": "godlewski-architecture-bight-biafra-spatial-representation",
+     "title": "05 Godlewski architecture Bight Biafra Spatial Representation"
+    }
+   ],
+   "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
    "key": "architecture-form-space-and-order",
    "title": "Architecture: Form, Space, and Order",
    "authors": "Ching, Francis D. K.",
@@ -311,6 +512,31 @@
     }
    ],
    "verified": "2026-11-28",
+   "with_cover": true
+  },
+  {
+   "key": "assemblage-theory",
+   "title": "Assemblage Theory",
+   "authors": "Manuel DeLanda.",
+   "year": "2016",
+   "isbn": "9781474413640",
+   "cite": "Manuel DeLanda. *Assemblage Theory*. Edinburgh University Press (page said Continuum \u2014 corrected), 2016. DOI [10.1515/9781474413640](https://doi.org/10.1515/9781474413640) \u2014 [crossref](https://doi.org/10.1515/9781474413640)",
+   "type": "book",
+   "source": "bib",
+   "covers": [
+    {
+     "f": "assemblage-theory-v1.jpg",
+     "prov": "harvest"
+    }
+   ],
+   "cited_by": [
+    {
+     "sec": "philosophy",
+     "key": "manuel-delanda",
+     "title": "16 Manuel Delanda"
+    }
+   ],
+   "verified": "2026-11-28 via openlibrary",
    "with_cover": true
   },
   {
@@ -772,7 +998,7 @@
    "title": "Translations from Drawing to Building and Other Essays",
    "authors": "Evans, Robin.",
    "year": "2005",
-   "isbn": "",
+   "isbn": "187089068X",
    "cite": "Evans, Robin. *Translations from Drawing to Building and Other Essays*. AA Publications, 2005.",
    "type": "book",
    "source": "bib",
@@ -810,6 +1036,8 @@
     }
    ],
    "verified": "2026-11-28",
+   "doi": "10.1002/ad.1164",
+   "publisher": "Wiley",
    "with_cover": false
   },
   {
@@ -853,26 +1081,6 @@
    "with_cover": false
   },
   {
-   "key": "a-deepness-in-the-sky",
-   "title": "A Deepness in the Sky",
-   "authors": "Vernor Vinge.",
-   "year": "",
-   "isbn": "",
-   "cite": "Vernor Vinge. *A Deepness in the Sky*. Tor Books (Zones of Thought), 1999. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975705W)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "vernor-vinge",
-     "title": "08 Vernor Vinge"
-    }
-   ],
-   "verified": "",
-   "with_cover": false
-  },
-  {
    "key": "a-designed-generation-maker-s-maturity-and-social-responsibi",
    "title": "A designed generation: Maker's maturity and social responsibility",
    "authors": "Luca D'Elia",
@@ -893,31 +1101,11 @@
    "with_cover": false
   },
   {
-   "key": "a-fire-upon-the-deep",
-   "title": "A Fire Upon the Deep",
-   "authors": "Vernor Vinge.",
-   "year": "",
-   "isbn": "",
-   "cite": "Vernor Vinge. *A Fire Upon the Deep*. Tor Books, 1992. \u2014 [openlibrary work](https://openlibrary.org/works/OL1975714W)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "vernor-vinge",
-     "title": "08 Vernor Vinge"
-    }
-   ],
-   "verified": "",
-   "with_cover": false
-  },
-  {
    "key": "a-framework-for-k-12-science-education-practices-crosscuttin",
    "title": "A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas",
    "authors": "Committee on Conceptual Frameworks for New K-12 Science Education Standards, National Research Council",
    "year": "2013",
-   "isbn": "",
+   "isbn": "0309217423",
    "cite": "",
    "type": "book",
    "source": "zotero",
@@ -950,86 +1138,8 @@
     }
    ],
    "verified": "2026-11-28",
-   "with_cover": false
-  },
-  {
-   "key": "a-new-philosophy-of-society-assemblage-theory-and-social-com",
-   "title": "A New Philosophy of Society: Assemblage Theory and Social Complexity",
-   "authors": "Manuel DeLanda.",
-   "year": "2006",
-   "isbn": "9781472546043",
-   "cite": "Manuel DeLanda. *A New Philosophy of Society: Assemblage Theory and Social Complexity*. Continuum, 2006. DOI [10.5040/9781472546043](https://doi.org/10.5040/9781472546043) \u2014 [crossref](https://doi.org/10.5040/9781472546043)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "manuel-delanda",
-     "title": "16 Manuel Delanda"
-    }
-   ],
-   "verified": "",
-   "with_cover": false
-  },
-  {
-   "key": "a-thousand-plateaus-capitalism-and-schizophrenia",
-   "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
-   "authors": "Gilles Deleuze & F\u00e9lix Guattari.",
-   "year": "",
-   "isbn": "",
-   "cite": "Gilles Deleuze & F\u00e9lix Guattari. *A Thousand Plateaus: Capitalism and Schizophrenia*. Trans. Brian Massumi. U of Minnesota Press, 1987. \u2014 [publisher page](https://www.upress.umn.edu/book-division/books/a-thousand-plateaus)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "deleuze-guattari",
-     "title": "01 Deleuze Guattari"
-    }
-   ],
-   "verified": "2026-11-28",
-   "with_cover": false
-  },
-  {
-   "key": "a-thousand-years-of-nonlinear-history",
-   "title": "A Thousand Years of Nonlinear History",
-   "authors": "Manuel DeLanda.",
-   "year": "2021",
-   "isbn": "",
-   "cite": "Manuel DeLanda. *A Thousand Years of Nonlinear History*. Zone Books / U of Minnesota Press, 1997. DOI [10.2307/j.ctv1qgnqhr](https://doi.org/10.2307/j.ctv1qgnqhr) (2021 Minnesota e-edition) \u2014 [crossref](https://doi.org/10.2307/j.ctv1qgnqhr)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "manuel-delanda",
-     "title": "16 Manuel Delanda"
-    }
-   ],
-   "verified": "2026-11-28",
-   "with_cover": false
-  },
-  {
-   "key": "a-topological-picturebook",
-   "title": "A Topological Picturebook",
-   "authors": "George K. Francis.",
-   "year": "2007",
-   "isbn": "9780387681207",
-   "cite": "George K. Francis. *A Topological Picturebook*. Springer (paperback reprint), 2007. DOI [10.1007/978-0-387-68120-7](https://doi.org/10.1007/978-0-387-68120-7) \u00b7 ISBN 9780387681207 \u2014 [crossref + openlibrary isbn](https://doi.org/10.1007/978-0-387-68120-7)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "george-francis",
-     "title": "07 George Francis"
-    }
-   ],
-   "verified": "2026-11-28",
+   "doi": "10.58278/0.2025.78",
+   "publisher": "ITU Press, Press of the Istanbul Technical University",
    "with_cover": false
   },
   {
@@ -1149,7 +1259,9 @@
      "title": "01 Deleuze Guattari"
     }
    ],
-   "verified": "",
+   "verified": "2026-11-28 via crossref",
+   "doi": "10.5040/9781350251984",
+   "publisher": "Bloomsbury Publishing Plc",
    "with_cover": false
   },
   {
@@ -1167,26 +1279,6 @@
      "sec": "refs",
      "key": "architectural-design-profiles-morphogenesis",
      "title": "Architectural Design Profiles: Morphogenesis"
-    }
-   ],
-   "verified": "2026-11-28",
-   "with_cover": false
-  },
-  {
-   "key": "architectural-representation-and-the-perspective-hinge",
-   "title": "Architectural Representation and the Perspective Hinge",
-   "authors": "P\u00e9rez-G\u00f3mez, Alberto, and Stefano Pelletier.",
-   "year": "",
-   "isbn": "",
-   "cite": "P\u00e9rez-G\u00f3mez, Alberto, and Stefano Pelletier. *Architectural Representation and the Perspective Hinge*. MIT Press, 1997.",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "research",
-     "key": "perezgomezpelletier-perspective-hinge",
-     "title": "Architectural Representation and the Perspective Hinge"
     }
    ],
    "verified": "2026-11-28",
@@ -1230,6 +1322,8 @@
     }
    ],
    "verified": "2026-11-28",
+   "doi": "10.3390/architecture5040132",
+   "publisher": "MDPI AG (journal: Architecture, 5(4):132)",
    "with_cover": false
   },
   {
@@ -1270,6 +1364,8 @@
     }
    ],
    "verified": "2026-11-28",
+   "doi": "10.4324/9781003489146",
+   "publisher": "Routledge",
    "with_cover": false
   },
   {
@@ -1277,7 +1373,7 @@
    "title": "Architecture in the Age of Divided Representation",
    "authors": "Vesel\u00fd, Dalibor.",
    "year": "2004",
-   "isbn": "",
+   "isbn": "9781417561865",
    "cite": "Vesel\u00fd, Dalibor. *Architecture in the Age of Divided Representation*. MIT Press, 2004.",
    "type": "book",
    "source": "bib",
@@ -1287,26 +1383,6 @@
      "sec": "research",
      "key": "vesely-divided-representation",
      "title": "'Architecture in the Age of Divided Representation: The Question of Creativity in the Shadow of Production'"
-    }
-   ],
-   "verified": "2026-11-28",
-   "with_cover": false
-  },
-  {
-   "key": "architecture-of-the-bight-of-biafra-spatial-entanglements",
-   "title": "Architecture of the Bight of Biafra: Spatial Entanglements",
-   "authors": "Godlewski, Joseph.",
-   "year": "2024",
-   "isbn": "",
-   "cite": "Godlewski, Joseph. *Architecture of the Bight of Biafra: Spatial Entanglements*. London: Routledge (Cecil B. Currey Book Award, ACLEAS 2025), 2024. 370 pp. ISBN 978-1-032-70823-2 (print)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "research",
-     "key": "godlewski-architecture-bight-biafra-spatial-representation",
-     "title": "05 Godlewski architecture Bight Biafra Spatial Representation"
     }
    ],
    "verified": "2026-11-28",
@@ -1330,26 +1406,8 @@
     }
    ],
    "verified": "2026-11-28",
-   "with_cover": false
-  },
-  {
-   "key": "assemblage-theory",
-   "title": "Assemblage Theory",
-   "authors": "Manuel DeLanda.",
-   "year": "2016",
-   "isbn": "9781474413640",
-   "cite": "Manuel DeLanda. *Assemblage Theory*. Edinburgh University Press (page said Continuum \u2014 corrected), 2016. DOI [10.1515/9781474413640](https://doi.org/10.1515/9781474413640) \u2014 [crossref](https://doi.org/10.1515/9781474413640)",
-   "type": "book",
-   "source": "bib",
-   "covers": [],
-   "cited_by": [
-    {
-     "sec": "philosophy",
-     "key": "manuel-delanda",
-     "title": "16 Manuel Delanda"
-    }
-   ],
-   "verified": "",
+   "doi": "10.1016/j.autcon.2026.106766",
+   "publisher": "Elsevier BV",
    "with_cover": false
   },
   {
@@ -4019,15 +4077,9 @@
   "science-fiction-ecophysical-apparatus-and-skizoid-machines-a",
   "02-digital-morphogenesis",
   "39-etc-heinz-isler-s-infinite-spectrum-of-new-shapes-for-she",
-  "a-deepness-in-the-sky",
   "a-designed-generation-maker-s-maturity-and-social-responsibi",
-  "a-fire-upon-the-deep",
   "a-framework-for-k-12-science-education-practices-crosscuttin",
   "a-new-materialist-cartography-for-converging-architectural-t",
-  "a-new-philosophy-of-society-assemblage-theory-and-social-com",
-  "a-thousand-plateaus-capitalism-and-schizophrenia",
-  "a-thousand-years-of-nonlinear-history",
-  "a-topological-picturebook",
   "aa-files",
   "abstracting-the-message",
   "aecv-bench-benchmarking-multimodal-models-on-architectural-a",
@@ -4035,15 +4087,12 @@
   "an-outline-of-the-evolution-of-pneumatic-structures",
   "anti-oedipus-capitalism-and-schizophrenia",
   "architectural-design-profiles-morphogenesis",
-  "architectural-representation-and-the-perspective-hinge",
   "architectural-science-review",
   "architecture",
   "architecture-and-disjunction",
   "architecture-as-environmental-media-rendering-the-planetary",
   "architecture-in-the-age-of-divided-representation",
-  "architecture-of-the-bight-of-biafra-spatial-entanglements",
   "artifact-driven-llm-integration-for-mouseless-design-workflo",
-  "assemblage-theory",
   "athens-journal-of-architecture",
   "beyond-digital-computational-making-in-architecture",
   "bioreboot-the-architecture-of-r-sie-n",

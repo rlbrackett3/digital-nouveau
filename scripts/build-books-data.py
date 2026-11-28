@@ -246,7 +246,7 @@ def main():
             if not rec:
                 continue
             for field in ("year", "authors", "isbn", "doi", "publisher", "type"):
-                if not rec[field] and e.get(field):
+                if not rec.get(field) and e.get(field):
                     rec[field] = e[field]
                     filled += 1
             if e.get("verified") and not rec["verified"]:
