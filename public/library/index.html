@@ -2,17 +2,8 @@
 <title>library</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/page.css"></head><body><div class="wrap"><header class="site-header">
- <div class="header-content">
-  <div class="header-left">
-   <div class="site-title"><a href="#">&gt; Digital Nouveau ~</a></div>
-   <div class="taglines"><p>&gt; initiating drone connection ~</p><p>&gt; blog ~</p><p>&gt; design | computation | fabrication :: make things ~</p><p>we came here to do something, so let's do something ~</p></div>
-  </div>
-  <div class="header-logo"><img src="/logo-animated.gif" alt=""></div>
-  <div class="header-right"><nav class="utility-nav"><a href="#">feed</a><a href="https://www.miscproj.com">portfolio</a><a href="/skyfi-a-reading-list/">skyfi :: a reading list</a><a class="here" href="/library/">library</a></nav></div>
- </div>
- <nav class="main-nav"><a href="#">&gt; everything ~</a><a href="#">design</a><a href="#">drawings</a><a href="#">readings</a><a href="/skyfi-a-reading-list/">skyfi</a><a href="#">thinkings</a><a href="#">observings</a><a href="#">teachings</a><a href="#">writings</a></nav>
-</header>
+<link rel="stylesheet" href="/assets/site-header.css">
+<link rel="stylesheet" href="/assets/page.css"></head><body><div class="wrap"><header class="site-header"><div class="container"><!-- Hamburger menu button (mobile) --><button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu"><span></span><span></span><span></span></button><div class="header-content"><div class="header-left"><h1 class="site-title"><a href="/">&gt; Digital Nouveau ~</a></h1><div class="taglines"><p class="tagline">&gt; initiating drone connection ~</p><p class="tagline">&gt; blog ~</p><p class="tagline">&gt; design | computation | fabrication :: make things ~</p><p class="tagline">we came here to do something, so let's do something ~</p></div></div><!-- Animated logo - inline with nav --><div class="header-logo"><img src="/logo-animated.gif" alt="" class="logo-animated"></div><div class="header-right"><nav class="utility-nav"><a href="/" class="nav-link">feed</a><a href="https://www.miscproj.com" class="nav-link" target="_blank">portfolio</a><a href="/skyfi-a-reading-list" class="nav-link">skyfi :: a reading list</a><a href="/library/" class="nav-link">skyfi :: library</a></nav></div></div><nav class="main-nav"><a href="/" class="nav-link">&gt; everything ~</a><a href="/category/design" class="nav-link">design</a><a href="/category/drawings" class="nav-link">drawings</a><a href="/category/readings" class="nav-link">readings</a><a href="/category/skyfi" class="nav-link">skyfi</a><a href="/category/thinkings" class="nav-link">thinkings</a><a href="/category/observings" class="nav-link">observings</a><a href="/category/teachings" class="nav-link">teachings</a><a href="/category/writings" class="nav-link">writings</a></nav></div></header>
 <div id="zones">
 <div class="zone">
  <div class="zone-title">SkyFi Library</div>
@@ -33,4 +24,5 @@
 <div id="lightbox"><span class="lbclose" onclick="lbclose()">[x] esc</span>
 <img id="lbimg" src="" alt="edition cover">
 <div class="lbnav"><span onclick="lbstep(-1)">&lsaquo;</span><span onclick="lbstep(1)">&rsaquo;</span></div>
-<div id="lbcnt"></div></div><script>window.PAGE='library';</script><script src="/assets/split-page.js"></script></body></html>
+<div id="lbcnt"></div></div><script>window.PAGE='library';</script><script src="/assets/split-page.js"></script><script type="module">var e=document.getElementById(`footer-year`);e&&(e.textContent=new Date().getFullYear());var t=document.getElementById(`mobileMenu`),n=document.getElementById(`mobileOverlay`);function r(){t.classList.remove(`active`),n.classList.remove(`active`)}document.getElementById(`hamburgerBtn`).addEventListener(`click`,()=>{t.classList.toggle(`active`),n.classList.toggle(`active`)}),document.getElementById(`mobileOverlay`).addEventListener(`click`,r),document.getElementById(`mobileMenuClose`).addEventListener(`click`,r),document.addEventListener(`keydown`,e=>{e.key===`Escape`&&r()});var i=window.location.pathname,a=document.querySelectorAll(`.main-nav a`),o=document.querySelector(`footer a`),s=o?o.textContent.trim().toLowerCase():null;a.forEach(function(e){var t=e.getAttribute(`href`),n=e.textContent.trim().toLowerCase();(t===`/`&&(i===`/`||i===`/blog/`)||t!==`/`&&i.indexOf(t)===0||s&&n===s&&t.indexOf(`/category/`)===0)&&e.classList.add(`active`)});</script>
+</body></html>
