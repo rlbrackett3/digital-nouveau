@@ -1,0 +1,30 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+import pageCss from "../../assets/page.css?url";
+---
+<SiteLayout title="philosophy :: library">
+	<link rel="stylesheet" href={pageCss} />
+	<style>
+		.sect{margin-top:26px}
+		.sbar{color:#c84;margin-left:8px;letter-spacing:1px}
+		.thesis{color:#bbb}
+		.dime{color:#777;font-size:.9em}
+		.phdoc{max-height:480px;overflow:auto;padding-right:10px}
+		.phdoc .ph{color:#c84;margin:.9em 0 .3em;font-size:.95em}
+		h3.ph{font-size:1.05em}
+		.phdoc p,.phdoc li{color:#aaa;line-height:1.5}
+		.phdoc ul.ph{margin:.3em 0 .6em 1.2em}
+		.phdoc blockquote.ph{border-left:2px solid #444;margin:.5em 0;padding-left:12px;color:#888}
+	</style>
+	<main class="lib">
+<div class="wrap">
+<div class="zone">
+	<div class="zone-title">ARCHITECTURE PHILOSOPHY :: THINKER FIELD</div>
+	<div class="zone-sub"><span id="ph-count"></span> &nbsp; <a href="/library/">&lt; books</a> · <a href="/refs/">&lt; refs</a></div>
+	<div style="margin:10px 0"><input id="ph-filter" placeholder="/ filter — thinker, theme" style="width:100%;background:#111;color:#ccc;border:1px solid #333;padding:6px 10px;font:inherit"></div>
+	<div id="ph-body" style="margin-top:10px"></div>
+</div>
+</div>
+	</main>
+	<script is:inline src="/assets/philosophy-page.js"></script>
+</SiteLayout>
