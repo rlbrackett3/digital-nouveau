@@ -16,4 +16,15 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { blog };
+const books = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: 'src/content/books' }),
+  schema: z.object({
+    title: z.string().default('untitled'),
+    description: z.string().default(''),
+    pubDate: z.coerce.date().default(new Date('2020-01-01')),
+    categories: z.array(z.string()).default(['skyfi']),
+    image: z.string().optional(),
+  }),
+});
+
+export const collections = { blog, books };

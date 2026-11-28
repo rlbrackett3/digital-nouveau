@@ -36,6 +36,35 @@ def parse_fm(text):
             fm[mm.group(1)]=v
     return fm,body
 
+
+# --- deep-dive links: real blog review wins, else generated /books/<key>/ page for deep synopsis notes ---
+POSTS=[]  # (normed_title, slug)
+for f in glob.glob(f"{PROJ}/src/content/blog/*.md"):
+    pf,_=parse_fm(open(f,encoding='utf-8').read())
+    if pf.get("title"): POSTS.append((str(pf["title"]).lower(),os.path.basename(f)[:-3]))
+DEEP_MIN=4000
+def norm(t): return re.sub(r'[^a-z0-9 ]+',' ',str(t).lower()).strip()
+def find_post(title,author):
+    nt=norm(title)
+    if len(nt)<5: return None
+    hits=[(len(nt),slug) for pt,slug in POSTS if nt in pt]
+    if hits: return sorted(hits,key=lambda h:-h[0])[0][1]
+    na=norm(author).split()[-1] if author else ""
+    hits=[(len(nt),slug) for pt,slug in POSTS if nt in slug or (na and na in slug and nt.split()[0] in slug)]
+    return sorted(hits,key=lambda h:-h[0])[0][1] if hits else None
+BOOKPAGES=f"{PROJ}/src/content/books"
+
+def mdify(body,comp_titles):
+    body=re.sub(r'\[\[(comparison-[a-z0-9\-]+)\|([^\]]+)\]\]',r'\2',body)
+    def comp(m):
+        sl=m.group(1); t=comp_titles.get(sl,"")
+        return t if t else m.group(0)
+    body=re.sub(r'\[\[(comparison-[a-z0-9\-]+)\]\]',comp,body)
+    body=re.sub(r'\[\[[^\]|]+\|([^\]]+)\]\]',r'\1',body)
+    body=re.sub(r'\[\[([^\]]+)\]\]',r'\1',body)
+    body=re.sub(r'^>\s*\[!\w+\][^\n]*$',">",body,flags=re.M)
+    return body
+
 def bar(rating):
     try: n=int(rating)
     except (TypeError,ValueError): n=0
@@ -73,6 +102,18 @@ for f in sorted(glob.glob(f"{VAULT}/Books/*.md")):
             alt=f"{COVERS_SRC}/{key}.png"
             if os.path.exists(alt): shutil.copy(alt,f"{COVERS_DST}/{key}.png"); cover=key+".png"
             else: missing_covers.append(key)
+    fnote=open(f,encoding='utf-8').read()
+    post=find_post(fm.get("title",""),fm.get("author",""))
+    deep=bool(post) or len(body)>=DEEP_MIN
+    href=f"/blog/{post}/" if post else (f"/books/{key}/" if deep else "")
+    if len(body)>=DEEP_MIN and not post:
+        os.makedirs(BOOKPAGES,exist_ok=True)
+        upd=re.search(r"^updated:\s*['\"]?(\d{4}-\d{2}-\d{2})",fnote,re.M)
+        d=upd.group(1) if upd else "2026-01-01"
+        desc=re.sub(r'^(\s*[!\]]*)?(Synopsis|Summary|Review)\s+','',re.sub(r'\s+',' ',re.sub(r'\[!?\[[^\]]*\]\]|[#*>`|]','',body))).strip()[:150]
+        t=norm(fm.get("title","")).replace(" ","-")
+        fmout='---' + chr(10) + 'title: "' + str(fm.get("title")).strip() + ' :: ' + str(fm.get("author","")).split(" #")[0].strip() + '"' + chr(10) + 'description: "' + desc.replace(chr(34),"") + '"' + chr(10) + "pubDate: '" + d + "'" + chr(10) + 'categories: ["skyfi"]' + chr(10) + 'image: "/assets/covers-multi/{c}"'.format(c=cover) + chr(10) + '---' + chr(10)+chr(10) + mdify(body,comp_titles)
+        open(f"{BOOKPAGES}/{key}.md","w",encoding='utf-8').write(fmout)
     books.append({
         "num":num,"key":key,"title":str(fm.get("title","")).strip(),
         "author":str(fm.get("author","")).split(' #')[0].strip(),"year":str(fm.get("year","")).strip(),
@@ -81,7 +122,7 @@ for f in sorted(glob.glob(f"{VAULT}/Books/*.md")):
         "status":str(fm.get("status","") or "").split(' #')[0].strip(),
         "tags":fm.get("tags") or [],"cover":cover,"file":fn,
         "words":len(re.sub(r'\[!?\[[^\]]*\]\]|[#*|>`\-]',' ',body).split()),
-        "comps":len(comp_list),"comp_list":comp_list,"bar":bar(rt),
+        "comps":len(comp_list),"comp_list":comp_list,"bar":bar(rt),"deep":deep,"href":href,
     })
 
 out=dict(data)  # historical zones verbatim

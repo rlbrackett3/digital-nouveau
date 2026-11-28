@@ -1,0 +1,23 @@
+---
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import BlogPost from '../../layouts/BlogPost.astro';
+
+export async function getStaticPaths() {
+	const items = await getCollection('books');
+	return items.map((post) => ({
+		params: { key: post.id },
+		props: post,
+	}));
+}
+type Props = CollectionEntry<'books'>;
+
+const post = Astro.props;
+const { Content } = await render(post);
+
+const words = (post.body || '').trim().split(/\s+/).filter(Boolean).length;
+const readTime = Math.max(1, Math.ceil(words / 200));
+---
+
+<BlogPost {...post.data} readTime={readTime} slug={post.id}>
+	<Content />
+</BlogPost>
