@@ -2,7 +2,7 @@
 """Build public/assets/data/research-vN.json from vault knowledge/dra-lab/arch-rep-kb (reference reading notes)."""
 import os, re, json, glob, yaml, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from kbcommon import md_html, lines_of, key_of
+from kbcommon import md_html, lines_of, key_of, clean_md, split_bib, plain
 
 SRC = "/root/obsidian-vault/knowledge/dra-lab/arch-rep-kb"
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "public", "assets", "data")
@@ -30,11 +30,11 @@ def as_list(v):
 
 def note(path, tier):
     fm, body = parse(path)
+    body = clean_md(body)
+    body, bib_html = split_bib(body)   # extract BEFORE clipping so bibliographies always survive
     im = fm.get("implicit") or {}
     if not isinstance(im, dict): im = {}
     contribs = lines_of(im.get("contributions"))
-    for c in contribs:  # vault statements sometimes carry stray nested-bullet prefixes
-        c["text"] = re.sub(r"^[-*]\s+", "", c["text"])
     status = str(fm.get("status", "")) or ("verified" if fm.get("verified") else "")
     venue = next((str(fm[k]) for k in ("venue", "journal", "publisher") if fm.get(k)), "")
     return {
@@ -48,9 +48,10 @@ def note(path, tier):
         "status": status,
         "tier": tier,
         "tags": [t for t in as_list(fm.get("tags")) if "/" not in t][:8],
-        "thesis": str(im.get("core_thesis") or "").strip(),
-        "problem": str(im.get("problem_definition") or "").strip(),
+        "thesis": plain(im.get("core_thesis")),
+        "problem": plain(im.get("problem_definition")),
         "contribs": contribs,
+        "bib": bib_html,
         "body_html": md_html(clip(body)),
     }
 

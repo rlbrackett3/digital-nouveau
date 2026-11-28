@@ -9,7 +9,8 @@ function panel(n){
  +(n.problem&&n.problem!==n.thesis?`<div class="h">PROBLEM</div><div class="l">${esc(n.problem)}</div>`:'')
  +(n.contribs.length?`<div class="h">CONTRIBUTIONS</div>`+n.contribs.map(c=>`<div class="l">&gt;&nbsp; <b>${esc(c.type)}</b> — ${esc(c.text)}</div>`).join(''):'')
  +(n.venue||n.year||n.doi?`<div class="h">SOURCE</div><div class="l">&gt;&nbsp; ${esc(n.authors.join('; '))} · ${esc(n.year||'n.d.')} · ${esc(n.venue||'')}${n.doi?` · <a href="https://doi.org/${encodeURIComponent(n.doi)}" target="_blank" rel="noopener">doi</a>`:''} <span class="dim">${esc(TITLES[n.tier]||n.tier)}${n.status?' · '+esc(n.status):''}</span></div>`:'')
- +(n.body_html?`<div class="h">NOTES</div><div class="phdoc">${n.body_html}</div>`:'');
+ +(n.body_html?`<div class="h">NOTES</div><div class="phdoc">${n.body_html}</div>`:'')
+ +(n.bib?`<div class="h">BIBLIOGRAPHY</div><div>${n.bib}</div>`:'');
 }
 function matches(n){
  if(onlyVerified&&n.status!=='verified')return false;

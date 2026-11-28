@@ -44,7 +44,7 @@ function render(){
 }
 function docRow(d,i){
  return `<div class="row click" onclick="toggle('doc-${d.key}')"><span>${esc(d.title)}</span><span class="ry">doc</span></div>
-  <div class="panel" id="p-doc-${d.key}"><div class="phdoc">${d.html}</div></div>`;
+  <div class="panel" id="p-doc-${d.key}"><div class="phdoc">${d.html}</div>${d.bib?`<div class="h">BIBLIOGRAPHY</div><div>${d.bib}</div>`:''}</div>`;
 }
 function toggle(id){
  const p=document.getElementById('p-'+id);if(!p)return;

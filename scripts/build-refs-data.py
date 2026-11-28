@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build public/assets/data/refs-vN.json from vault knowledge/refs/*.md (Zotero-derived references KB)."""
-import os, re, json, glob
+import os, re, json, glob, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from kbcommon import clean_md, split_bib, md_html
 
 SRC = "/root/obsidian-vault/knowledge/refs"
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "public", "assets", "data")
@@ -39,7 +41,8 @@ def build():
         title = fm.get("title") or name[:-3]
         tags = fm.get("tags", []) or []
         status = next((t.split("/", 1)[1] for t in tags if t.startswith("status/")), "")
-        note = body.strip()
+        body = clean_md(body)
+        body, bib_html = split_bib(body)
         refs.append({
             "key": slug(re.sub(r"^\d+\s*", "", name[:-3])),
             "title": title,
@@ -53,7 +56,8 @@ def build():
             "verified_via": fm.get("verified_via", ""),
             "provenance": fm.get("provenance", ""),
             "links": fm.get("external_links", []) if isinstance(fm.get("external_links"), list) else ([fm["external_links"]] if fm.get("external_links") else []),
-            "note": note[:1800],
+            "note_html": md_html(body.strip()[:1800]),
+            "bib": bib_html,
         })
     refs.sort(key=lambda r: (-(int(r["year"]) if re.match(r"^\d{4}", r["year"]) else 0), r["title"].lower()))
     # versioned output: refs-v1.json, bump if file exists and content differs

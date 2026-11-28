@@ -12,7 +12,8 @@ function meta(r){
  (r.verified?`<div class="h">VERIFIED</div><div class="l">&gt;&nbsp; ${esc(r.verified)}${r.verified_via?' <span class="dim">'+esc(r.verified_via)+'</span>':''}</div>`:'')+
  (r.tags.length?`<div class="h">TAGS</div><div class="l">&gt;&nbsp; ${r.tags.map(t=>`<span class="dim">${esc(t)}</span>`).join('  ')}</div>`:'')+
  (r.links.length?`<div class="h">LINKS</div><div class="l">&gt;&nbsp; ${r.links.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//,'').slice(0,64))}</a>`).join('<br>&gt;&nbsp; ')}</div>`:'')+
- (r.note?`<div class="h">NOTES</div><div class="l notep">${esc(r.note)}</div>`:'');
+ (r.note_html?`<div class="h">NOTES</div><div class="l phdoc">${r.note_html}</div>`:'')+
+ (r.bib?`<div class="h">BIBLIOGRAPHY</div><div class="l">${r.bib}</div>`:'');
 }
 function matches(r){
  const hay=(r.title+' '+r.authors.join(' ')+' '+(r.venue||'')).toLowerCase();
