@@ -1,16 +1,8 @@
-*{box-sizing:border-box;margin:0;padding:0}
+main.lib,main.lib *{box-sizing:border-box}main.lib h1,main.lib h2,main.lib h3,main.lib p,main.lib div,main.lib span,main.lib input,main.lib ul,main.lib li{margin:0;padding:0}
 main.lib{background:#000;color:#1CEBF4;font-family:'DM Sans','Courier New',monospace;font-weight:200;line-height:1.5}
 main.lib a{color:#1CEBF4;text-decoration:none;cursor:pointer}main.lib a:hover{color:#ff4040}
 .wrap{max-width:960px;margin:0 auto;padding:20px 20px 60px}
-.site-header{border-bottom:1px solid rgba(28,235,244,.15);padding:16px 0}
-.header-content{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
-.site-title{font-size:22px;font-weight:100}
-.taglines p{font-size:11px;color:rgba(28,235,244,.5)}
-.header-logo img{height:64px}
-.utility-nav{display:flex;gap:18px;font-size:14px}
-.main-nav{display:flex;gap:22px;font-size:14px;margin-top:18px;flex-wrap:wrap}
 .here{color:#ff4040}
-.site-footer{border-top:1px solid rgba(28,235,244,.1);margin-top:60px;padding-top:12px;font-size:11px;color:rgba(28,235,244,.4);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .zone{margin:52px 0 0}
 .zone-title{font-size:20px;font-weight:100;color:#ff4040;letter-spacing:.02em;margin-bottom:4px}
 .zone-sub{font-size:12px;color:rgba(28,235,244,.45);margin-bottom:16px}
