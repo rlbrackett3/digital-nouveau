@@ -235,6 +235,23 @@ def main():
                 if os.path.exists(p) and not any(c["f"] == p for c in rec["covers"]):
                     rec["covers"].append({"f": p, "prov": prov})
 
+    # --- librarian enrichments (API-verified metadata deposits) ---
+    enr_path = os.path.join(OUT_DIR, "books-enrichments.json")
+    if os.path.exists(enr_path):
+        enr = json.load(open(enr_path))
+        by_key = {r["key"]: r for r in reg.values()}
+        filled = 0
+        for bkey, e in enr.items():
+            rec = by_key.get(bkey)
+            if not rec:
+                continue
+            for field in ("year", "authors", "isbn", "doi", "publisher", "type"):
+                if not rec[field] and e.get(field):
+                    rec[field] = e[field]
+                    filled += 1
+            if e.get("verified") and not rec["verified"]:
+                rec["verified"] = e["verified"]
+
     # --- materialize covers + manifest ---
     out_manifest = {}
     books = []

@@ -1,0 +1,30 @@
+beyond-digital-computational-making-in-architecture	Beyond Digital: Computational Making in Architecture	Carpo, Mario.	y=2023	cited=1	src=bib
+bioreboot-the-architecture-of-r-sie-n	BioReboot: The Architecture of R&Sie(n)	Giovanni Corbellini, Alessandr	y=2009	cited=1	src=bib
+craft-bot-physical-prototyping-through-large-language-models	CRAFT BOT: Physical Prototyping Through Large Language Models	Piškorec, L.	y=2026	cited=1	src=bib
+centring-p-r-kau-as-a-decolonising-force-in-land-based-desig	Centring pūrākau as a decolonising force in land-based design in the a	Antonia van Sitter & Hannah Ho	y=2025	cited=1	src=bib
+closer-to-things-drawing-practices-as-spatial-research	Closer to Things: Drawing Practices as Spatial Research	LeCavalier, J., Malterre-Barth	y=2026	cited=1	src=bib
+cognitive-activities-in-architectural-design	Cognitive Activities in Architectural Design	Stéphane Safin (ed.).	y=2025	cited=1	src=bib
+complexity-digital-consciousness-and-open-form-a-new-design-	Complexity, Digital Consciousness and Open Form: A New Design Paradigm	Carlos L. Marcos	y=2010	cited=1	src=zotero
+computational-design-of-spatially-variable-structures	Computational Design of Spatially Variable Structures	Achim Menges (Zotero)	y=2011	cited=1	src=zotero
+computational-design-a-handbook-for-advanced-design-and-engi	Computational Design: A Handbook for Advanced Design and Engineering	Jonna Lang; Kathryn Shea (Zote	y=2017	cited=1	src=zotero
+computational-fabrication-in-architecture	Computational Fabrication in Architecture	Achim Menges (Zotero)	y=2011	cited=1	src=zotero
+concrete-reformed	Concrete, Reformed	Tsz Yan Ng.	y=2022	cited=1	src=bib
+concrete-reformed-the-architectural-league-of-new-york	Concrete, Reformed - The Architectural League of New York	Tsz Yan Ng (interview)	y=?	cited=1	src=zotero
+cornell-university-experimental-cultures-on-the-end-of-the-d	Cornell University Experimental Cultures: On the ‘‘End’’ of the Design	David Salomon	y=2011	cited=1	src=zotero
+cosmos	Cosmos	Carl Sagan.	y=?	cited=1	src=bib
+critique-of-everyday-life-volume-1-introduction	Critique of Everyday Life, Volume 1: Introduction	Henri Lefebvre.	y=?	cited=1	src=bib
+demystifying-design-research	DEMYSTIFYING “DESIGN RESEARCH”:	Trygve Faste; Haakon Faste	y=2012	cited=1	src=zotero
+demystifying-design-research-design-is-not-research-research	Demystifying 'Design Research': Design is not research, research is de	Trygve Faste, Haakon Faste.	y=2012	cited=1	src=bib
+design-issues	Design Issues	Tufte, Edward. "Escaping Flatl	y=?	cited=1	src=bib
+design-in-the-age-of-predictive-architecture-from-digital-mo	Design in the Age of Predictive Architecture: From Digital Models to P	López Cervantes, J.C., Sánchez	y=2026	cited=1	src=bib
+design-research-methods-and-perspectives	Design research: methods and perspectives	Brenda Laurel (ed.)	y=2003	cited=1	src=zotero
+design-s-make-believe	Design's Make Believe		y=2006	cited=1	src=zotero
+designerly-ways-of-knowing	Designerly ways of knowing	Nigel Cross	y=2024	cited=1	src=zotero
+designing-inflatable-structures	Designing inflatable structures	Mélina Skouras; Bernhard Thoma	y=2014	cited=1	src=zotero
+diagrammatic-thinking-in-architecture-criticism-form-and-cul	Diagrammatic Thinking in Architecture, Criticism, Form and Culture	Sequeira, J.B.M. de.	y=2025	cited=1	src=bib
+diffracting-diffraction-cutting-together-apart	Diffracting Diffraction: Cutting Together-Apart	Karen Barad.	y=2014	cited=1	src=bib
+digital-architecture-in-ten-books-on-the-heterogeneity-of-th	Digital Architecture in Ten Books: On the Heterogeneity of the Digital	Hovestadt, Ludger.	y=2023	cited=1	src=bib
+digital-design-in-architecture	Digital Design in Architecture		y=2018	cited=1	src=zotero
+digital-fabrication-manufacturing-architecture-in-the-inform	Digital Fabrication: Manufacturing Architecture in the Information Age		y=2001	cited=1	src=zotero
+digital-fabrications-architectural-and-material-techniques	Digital fabrications: architectural and material techniques		y=2009	cited=1	src=zotero
+drawing-on-journal-of-architectural-research-by-design	Drawing On: Journal of Architectural Research by Design	Wiszniewski, D. & Pierce, C. "	y=2026	cited=1	src=bib

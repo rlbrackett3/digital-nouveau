@@ -1,0 +1,30 @@
+translations-from-drawing-to-building-and-other-essays	Translations from Drawing to Building and Other Essays	Evans, Robin.	y=2005	cited=2	src=bib
+science-fiction-ecophysical-apparatus-and-skizoid-machines-a	(Science) Fiction, Ecophysical Apparatus and Skizoid Machines: Animism	François Roche.	y=2010	cited=1	src=bib
+02-digital-morphogenesis	02 Digital Morphogenesis	Branko Kolarevic (Zotero; not 	y=2003	cited=1	src=zotero
+39-etc-heinz-isler-s-infinite-spectrum-of-new-shapes-for-she	39 etc… : Heinz Isler’s infinite spectrum of new shapes for shells	John Chilton	y=2009	cited=1	src=zotero
+a-deepness-in-the-sky	A Deepness in the Sky	Vernor Vinge.	y=?	cited=1	src=bib
+a-fire-upon-the-deep	A Fire Upon the Deep	Vernor Vinge.	y=?	cited=1	src=bib
+a-framework-for-k-12-science-education-practices-crosscuttin	A Framework for K-12 Science Education: Practices, Crosscutting Concep	Committee on Conceptual Framew	y=2013	cited=1	src=zotero
+a-new-philosophy-of-society-assemblage-theory-and-social-com	A New Philosophy of Society: Assemblage Theory and Social Complexity	Manuel DeLanda.	y=2006	cited=1	src=bib
+a-thousand-plateaus-capitalism-and-schizophrenia	A Thousand Plateaus: Capitalism and Schizophrenia	Gilles Deleuze & Félix Guattar	y=?	cited=1	src=bib
+a-thousand-years-of-nonlinear-history	A Thousand Years of Nonlinear History	Manuel DeLanda.	y=2021	cited=1	src=bib
+a-topological-picturebook	A Topological Picturebook	George K. Francis.	y=2007	cited=1	src=bib
+a-designed-generation-maker-s-maturity-and-social-responsibi	A designed generation: Maker's maturity and social responsibility	Luca D'Elia	y=2021	cited=1	src=zotero
+a-new-materialist-cartography-for-converging-architectural-t	A new materialist cartography for converging architectural theory to p	Ayşegül Çakan & Gökçeçiçek Sav	y=2025	cited=1	src=bib
+aa-files	AA Files	Evans, Robin. "In Front of Lin	y=?	cited=1	src=bib
+aecv-bench-benchmarking-multimodal-models-on-architectural-a	AECV-Bench: Benchmarking Multimodal Models on Architectural and Engine	Kondratenko, A., Birhane, M., 	y=2026	cited=1	src=bib
+an-outline-of-the-evolution-of-pneumatic-structures	AN OUTLINE OF THE EVOLUTION OF PNEUMATIC STRUCTURES	Jung Yun Chi (Zotero) / 'Nan C	y=2018	cited=1	src=zotero
+abstracting-the-message	Abstracting the Message	Marilou McCullough (Zotero; po	y=1995	cited=1	src=zotero
+against-professional-philosophy	Against Professional Philosophy	Paans, J.P. "Opening Up the Sp	y=2024	cited=1	src=bib
+anti-oedipus-capitalism-and-schizophrenia	Anti-Oedipus: Capitalism and Schizophrenia	Gilles Deleuze & Félix Guattar	y=2013	cited=1	src=bib
+architectural-design-profiles-morphogenesis	Architectural Design Profiles: Morphogenesis	Michael Hensel; Achim Menges (	y=2006	cited=1	src=zotero
+architectural-representation-and-the-perspective-hinge	Architectural Representation and the Perspective Hinge	Pérez-Gómez, Alberto, and Stef	y=?	cited=1	src=bib
+architectural-science-review	Architectural Science Review	Gepshtein, Sergei & Malpas, Je	y=2024	cited=1	src=bib
+architecture	Architecture	Huang, S.-Y. "The Connectionis	y=2025	cited=1	src=bib
+architecture-and-disjunction	Architecture and Disjunction	Bernard Tschumi.	y=?	cited=1	src=bib
+architecture-as-environmental-media-rendering-the-planetary	Architecture as Environmental Media: Rendering the Planetary	Jacobs, Daniel (ed.).	y=2025	cited=1	src=bib
+architecture-in-the-age-of-divided-representation	Architecture in the Age of Divided Representation	Veselý, Dalibor.	y=2004	cited=1	src=bib
+architecture-of-the-bight-of-biafra-spatial-entanglements	Architecture of the Bight of Biafra: Spatial Entanglements	Godlewski, Joseph.	y=2024	cited=1	src=bib
+artifact-driven-llm-integration-for-mouseless-design-workflo	Artifact-driven LLM integration for mouseless design workflows	Lee, G., Park, S., Yang, S.-i.	y=2026	cited=1	src=bib
+assemblage-theory	Assemblage Theory	Manuel DeLanda.	y=2016	cited=1	src=bib
+athens-journal-of-architecture	Athens Journal of Architecture	Dayem, A. & Yazdanseta, A. "Fr	y=2026	cited=1	src=bib
