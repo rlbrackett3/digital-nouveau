@@ -1,0 +1,41 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+---
+<SiteLayout title="skyfi :: library">
+	<link rel="stylesheet" href="/assets/page.css" />
+	<main class="lib">
+><div class="wrap">
+<div id="zones">
+<div class="zone">
+ <div id="zhead">
+ <div class="zone-title">SkyFi Library</div>
+ <div class="zone-sub" id="lib-count"></div>
+ <div class="prompt"><span>find&gt;</span><input class="filter" id="lib-filter" placeholder="title or author..."></div>
+ </div>
+ <div id="idx-view" style="display:none">
+  <div class="zone-title" id="idx-title"></div>
+  <div class="zone-sub"><a href="/library/">&lt; all books</a></div>
+  <div id="idx-grid"></div>
+ </div>
+ <div id="library"></div>
+</div>
+</div>
+<div id="man-view">
+<a onclick="back()">&lt; q &nbsp;close entry</a>
+<div id="man" style="margin-top:16px"></div>
+</div>
+<div class="mobile-menu" id="mobileMenu"><button class="mobile-menu-close" id="mobileMenuClose">✕</button><nav class="mobile-nav"><div class="mobile-nav-section"><div class="mobile-nav-label">Categories</div><a href="/" class="mobile-nav-link">&gt; everything ~</a><a href="/category/design" class="mobile-nav-link">design</a><a href="/category/drawings" class="mobile-nav-link">drawings</a><a href="/category/readings" class="mobile-nav-link">readings</a><a href="/category/skyfi" class="mobile-nav-link">skyfi</a><a href="/category/thinkings" class="mobile-nav-link">thinkings</a><a href="/category/observings" class="mobile-nav-link">observings</a><a href="/category/teachings" class="mobile-nav-link">teachings</a><a href="/category/writings" class="mobile-nav-link">writings</a></div><div class="mobile-nav-section"><div class="mobile-nav-label">Links</div><a href="/" class="mobile-nav-link">feed</a><a href="https://www.miscproj.com" class="mobile-nav-link" target="_blank">portfolio</a><a href="/skyfi-a-reading-list" class="mobile-nav-link">skyfi :: a reading list</a><a href="/library/" class="mobile-nav-link">skyfi :: library</a></div></nav></div><div class="mobile-overlay" id="mobileOverlay"></div>
+<footer class="site-footer">
+ <p>&copy; 2026 :: Digital Nouveau :: A Miscellaneous Project :: New York</p>
+ <p>digital[dot]nouveau[@]gmail[dot]com</p>
+</footer></div>
+<div id="toast"></div>
+<div id="lightbox"><span class="lbclose" onclick="lbclose()">[x] esc</span>
+<img id="lbimg" src="" alt="edition cover">
+<div class="lbnav"><span onclick="lbstep(-1)">&lsaquo;</span><span onclick="lbstep(1)">&rsaquo;</span></div>
+<div id="lbcnt"></div></div>
+
+	</main>
+	<script is:inline>window.PAGE='library';</script>
+	<script is:inline src="/assets/split-page.js"></script>
+</SiteLayout>

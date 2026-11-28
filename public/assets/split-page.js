@@ -6,6 +6,10 @@ function L(s){return `<div class="l">&gt;&nbsp; ${s}</div>`}
 function stars(r){const n=parseInt(r);if(!n)return 'unrated';return '★'.repeat(n)+'☆'.repeat(5-n)}
 function cleanYear(y){const ys=[...new Set((y.match(/\d{4}/g)||[]))];let s=ys.join(' / ');if(/translation/i.test(y))s+=' · translation';return s||y}
 function pub(t){return (t.tags||[]).filter(x=>!x.startsWith('domain/'))}
+function slugof(s){return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
+function genlist(b){return (b.tags||[]).filter(x=>x.startsWith('domain/')).map(x=>x.slice(7))}
+function chip(kind,x){const s=slugof(x);return `<span class="clk" onclick="event.stopPropagation();goIdx('${kind}','${s}')">${esc(x)}</span>`}
+function detGenres(b){const g=genlist(b);return `<div class="h">GENRES</div>`+L(g.length?g.map(x=>chip('genre',x)).join('  '):esc(b.genre||'\u2014'))}
 function bget(k){return PAGEDATA.BOOKS.find(x=>x.key==k)}
 function stat(b){var raw=b.status||'read';return raw.split('#')[0].trim()}
 function covers(b){const e=MULTI[b.key]||[];let c=e.map(f=>'/assets/covers-multi/'+b.key+'/'+f);if(!c.length&&b.cover)c=['/assets/covers/'+b.cover];return c}
@@ -26,11 +30,11 @@ function detMeta(b){let m=[L(esc(b.author)+' · '+cleanYear(b.year)),L(esc(b.gen
  if(b.series)m.push(L(esc(b.series)));
  m.push(L(stars(b.rating)+' <span class="dim">/ '+stat(b)+'</span>'));return m.join('')}
 function detSee(b){return b.comp_list.length?`<div class="h">APPEARS IN</div>`+b.comp_list.map(c=>L(`<span class="dim">${esc(c.title.replace(/^Comparison:\s*/i,''))}</span>`)).join(' · '):''}
-function detTags(b){const t=pub(b);return t.length?`<div class="h">TAGS</div>`+L(t.map(x=>`<span class="dim">${esc(x)}</span>`).join('  ')):''}
+function detTags(b){const t=pub(b);return t.length?`<div class="h">TAGS</div>`+L(t.map(x=>chip('tag',x)).join('  ')):''}
 function detAxes(b){return b.axes&&b.axes.length?`<div class="h">AXES</div>`+L(`<span class="dim">${b.axes.map(esc).join(' · ')}</span>`):''}
 function covBlock(b){const c=covers(b);return c.length?`<div class="cov"><img src="${c[0]}" onclick="lb(covers(bget('${b.key}')),0)"><div class="cap">${c.length>1?c.length+' editions · click':'click to enlarge'}</div></div>`:''}
 function panelCondensed(b){return covBlock(b)+`<div class="det">${detMeta(b)}${detTags(b)}<div class="more"><a href="/library/?book=${b.key}">want to know more? &rsaquo;</a></div></div>`}
-function panelFull(b){return covBlock(b)+`<div class="det">${`<div class="h">PUBLISHED</div>`}${L(cleanYear(b.year))}${b.series?`<div class="h">SERIES</div>`+L(esc(b.series)):''}${`<div class="h">GENRES</div>`+L(esc(b.genre||''))}${detAxes(b)}${`<div class="h">STATUS</div>`+L(stat(b)+' · '+stars(b.rating))}${detTags(b)}</div>`}
+function panelFull(b){return covBlock(b)+`<div class="det">${`<div class="h">PUBLISHED</div>`}${L(cleanYear(b.year))}${b.series?`<div class="h">SERIES</div>`+L(esc(b.series)):''}${detGenres(b)}${detAxes(b)}${`<div class="h">STATUS</div>`+L(stat(b)+' · '+stars(b.rating))}${detTags(b)}</div>`}
 /* library (by author) */
 function surname(a){return a.split(' ').slice(-1)[0].toUpperCase()}
 function renderLibrary(q=''){q=q.toLowerCase();
@@ -74,7 +78,7 @@ function show(k){const b=bget(k);if(!b)return;curKey=k;curC=covers(b);
  document.getElementById('man').innerHTML=(curC.length?`<div class="covwrap"><img src="${curC[0]}" onclick="lb(curC,0)"><div class="cappedit">${curC.length>1?curC.length+' published editions — click to loop':'click to enlarge'}</div></div>`:'')+
  `<div class="h">TITLE</div>`+L(`<b>${esc(b.title)}</b>`)+`<div class="h">AUTHOR</div>`+L(esc(b.author))+
  `<div class="h">PUBLISHED</div>`+L(cleanYear(b.year))+(b.series?`<div class="h">SERIES</div>`+L(esc(b.series)):'')+
- `<div class="h">GENRES</div>`+L(esc(b.genre||''))+detAxes(b)+
+ detGenres(b)+detAxes(b)+
  `<div class="h">STATUS</div>`+L(stat(b)+' · '+stars(b.rating))+
  detTags(b)+navhtml(k);
  document.getElementById('zones').style.display='none';
@@ -90,11 +94,33 @@ document.addEventListener('keydown',e=>{const lbOn=document.getElementById('ligh
  if(PAGE=='library'&&document.getElementById('man-view').style.display==='block'){
   if(e.key==='q')back();
   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const i=PAGEDATA.BOOKS.findIndex(x=>x.key==curKey),d=e.key==='ArrowRight'?1:-1;show(PAGEDATA.BOOKS[(i+d+PAGEDATA.BOOKS.length)%PAGEDATA.BOOKS.length].key);window.scrollTo(0,0)}}});
+
+/* tag / genre index view */
+function goIdx(kind,slug){location.href='/library/?idx='+kind+':'+encodeURIComponent(slug)}
+function idxBooks(kind,slug){
+ const m=b=>kind=='tag'?pub(b).some(x=>slugof(x)===slug):genlist(b).some(x=>slugof(x)===slug);
+ return PAGEDATA.BOOKS.filter(m).sort((a,b)=>a.title.localeCompare(b.title));
+}
+function renderIdx(kind,slug){
+ const bs=idxBooks(kind,slug);
+ document.getElementById('zhead').style.display='none';
+ document.getElementById('library').style.display='none';
+ document.getElementById('idx-title').textContent=(kind=='tag'?'TAG :: ':'GENRE :: ')+slug;
+ document.getElementById('idx-grid').innerHTML=bs.map(b=>{
+  const c=covers(b);
+  const img=c.length?`<img loading="lazy" src="${c[0]}">`:`<div class="noimg">${esc((b.title||'?').slice(0,2).toUpperCase())}</div>`;
+  return `<div class="tile" onclick="show('${b.key}')">${img}<div class="tcap"><b>${esc(b.title)}</b><br>${esc(b.author)} · ${cleanYear(b.year)}</div></div>`;
+ }).join('');
+ document.getElementById('idx-view').style.display='block';
+ document.getElementById('lib-count').textContent=bs.length+' books';
+}
 /* boot */
 Promise.all([fetch('/assets/data/skyfi-v8.json').then(r=>r.json()).catch(()=>({})),
              fetch('/assets/covers-multi/manifest.json').then(r=>r.json()).catch(()=>({}))])
 .then(([D,M])=>{Object.assign(PAGEDATA,D);MULTI=M;boot()});
 function boot(){
+ const P=new URLSearchParams(location.search);
+ if(PAGE=='library'&&P.get('idx')){const [k,s]=P.get('idx').split(':');renderIdx(k,decodeURIComponent(s));return;}
  if(PAGE=='skyfi'){
   document.getElementById('intro').innerHTML=L(esc(PAGEDATA.intro));
   document.getElementById('cur-read').innerHTML=`<div class="l">&gt;&nbsp; Currently Reading :: October 2020</div><div class="l">&gt;&nbsp; Psuedo Fiction :: <a href="https://www.goodreads.com/book/show/2767052-staying-with-the-trouble" target="_blank" rel="noopener">Staying with the Trouble: Making Kin in the Chthulucene</a> by Donna Haraway</div><div class="l">&gt;&nbsp; Watching :: <a href="https://www.imdb.com/title/tt0118639/" target="_blank" rel="noopener">Alien 3</a></div>`;
