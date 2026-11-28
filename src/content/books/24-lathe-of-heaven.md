@@ -8,7 +8,6 @@ image: "/assets/covers-multi/24-lathe-of-heaven.jpg"
 
 # The Lathe of Heaven
 
-!240
 
 
 **Author:** Ursula K. Le Guin | **Year:** 1971 | **Series:** Standalone

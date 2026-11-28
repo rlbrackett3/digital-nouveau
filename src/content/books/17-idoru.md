@@ -8,7 +8,6 @@ image: "/assets/covers-multi/17-idoru.jpg"
 
 # Idoru
 
-!240
 
 
 **Author:** William Gibson | **Year:** 1996 | **Series:** Bridge #1 | **Setting:** Near-future Japan and USA

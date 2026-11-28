@@ -8,7 +8,6 @@ image: "/assets/covers-multi/112-brain-plague.jpg"
 
 # Brain Plague
 
-!240
 
 
 **Author:** Joan Slonczewski | **Year:** 2000 (assignment year 1983 is incorrect — first edition Tor, 2000) | **Setting:** Iridis, capital of the planet Valedon, in Slonczewski's far-future Fold civilization — and, lining the ventricles of one artist's brain, a city of over a million microscopic persons

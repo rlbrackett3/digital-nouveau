@@ -8,7 +8,6 @@ image: "/assets/covers-multi/30-maddaddam.jpg"
 
 # MaddAddam (2013) — Margaret Atwood
 
-!240
 
 
 ## Synopsis

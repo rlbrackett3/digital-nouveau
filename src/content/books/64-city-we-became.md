@@ -8,7 +8,6 @@ image: "/assets/covers-multi/64-city-we-became.jpg"
 
 # The City We Became (2020) — N.K. Jemisin
 
-!240
 
 
 ## Synopsis

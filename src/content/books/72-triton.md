@@ -8,7 +8,6 @@ image: "/assets/covers-multi/72-triton.jpg"
 
 # Triton
 
-!240
 
 
 **Author:** Samuel R. Delany | **Year:** 1976 | **Setting:** Triton, a terraformed moon of Neptune; late 21st century; during a war against aliens from Tau Ceti

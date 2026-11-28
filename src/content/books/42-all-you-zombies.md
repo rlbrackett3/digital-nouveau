@@ -8,7 +8,6 @@ image: "/assets/covers-multi/42-all-you-zombies.jpg"
 
 # All You Zombies
 
-!240
 
 
 **Author:** Robert A. Heinlein | **Year:** 1959 | **Series:** Future History (standalone short story)

@@ -8,7 +8,6 @@ image: "/assets/covers-multi/61-chasm-city.jpg"
 
 # Chasm City (2001) — Alastair Reynolds
 
-!240
 
 
 ## Synopsis

@@ -8,7 +8,6 @@ image: "/assets/covers-multi/16-count-zero.jpg"
 
 # Count Zero
 
-!240
 
 
 **Author:** William Gibson | **Year:** 1986 | **Series:** Sprawl #2 | **Setting:** 2013-2014

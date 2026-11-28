@@ -8,7 +8,6 @@ image: "/assets/covers-multi/13-broken-angels.jpg"
 
 # Broken Angels (Expanded) — Richard K. Morgan
 
-!240
 
 
 **Author:** Richard K. Morgan | **Year:** 2003 | **Series:** Takeshi Kovacs Trilogy #2 | **Setting:** The frontier planet Sanction IV, 30 years after the events of *Altered Carbon*

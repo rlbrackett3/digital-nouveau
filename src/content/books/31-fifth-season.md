@@ -8,7 +8,6 @@ image: "/assets/covers-multi/31-fifth-season.jpg"
 
 # The Fifth Season (Expanded)
 
-!240
 
 
 **Author:** N.K. Jemisin | **Year:** 2015 | **Series:** The Broken Earth Trilogy (Book 1)

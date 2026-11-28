@@ -8,7 +8,6 @@ image: "/assets/covers-multi/67-binti.jpg"
 
 # Binti
 
-!240
 
 
 **Author:** Nnedi Okorafor | **Year:** 2015 | **Series:** Binti Novella Series #1

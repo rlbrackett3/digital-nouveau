@@ -8,7 +8,6 @@ image: "/assets/covers-multi/73-nova.jpg"
 
 # Nova
 
-!240
 
 
 **Author:** Samuel R. Delany | **Year:** 1968 | **Setting:** Late 21st century, Earth and scattered interstellar colonies; aboard the Ark, a massive interstellar vessel

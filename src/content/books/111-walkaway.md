@@ -8,7 +8,6 @@ image: "/assets/covers-multi/111-walkaway.jpg"
 
 # Walkaway
 
-!240
 
 
 **Author:** Cory Doctorow | **Year:** 2017 | **Setting:** A near-future Earth of climate-racked cities and surveillance oligarchy — "Default" — ringed by improvised green communities in its interstices, and, eventually, the cloud tops of Venus

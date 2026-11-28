@@ -8,7 +8,6 @@ image: "/assets/covers-multi/114-the-last-days-of-new-paris.jpg"
 
 # The Last Days of New Paris
 
-!240
 
 
 **Author:** China Miéville | **Year:** 2016 (novella) | **Setting:** Paris, 1950 — still occupied, still at war, walled off from the world and populated by its own liberated imagery

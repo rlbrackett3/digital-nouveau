@@ -8,7 +8,6 @@ image: "/assets/covers-multi/52-annihilation.jpg"
 
 # Annihilation
 
-!240
 
 
 **Author:** Jeff VanderMeer | **Year:** 2014 | **Series:** Southern Reach #1 | **Setting:** Area X (coastal exclusion zone, undetermined geography)

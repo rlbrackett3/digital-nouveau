@@ -8,7 +8,6 @@ image: "/assets/covers-multi/88-natures-end.jpg"
 
 # Nature's End
 
-!240
 
 
 **Author:** Whitley Strieber & James Kunetka | **Year:** 1986 | **Setting:** An altered near-future Earth after a comet has shifted the timeline; the story moves from a present-day genetic laboratory to a drowned world where the oceans have claimed the coasts and the last human communities hold out in the high interior

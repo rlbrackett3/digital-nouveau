@@ -8,7 +8,6 @@ image: "/assets/covers-multi/55-staying-with-the-trouble.jpg"
 
 # Staying with the Trouble: Making Kin in the Chthulucene
 
-!240
 
 
 **Author:** Donna J. Haraway | **Year:** 2016 | **Series:** Making Kin in the Chthulucene #1 | **Publisher:** Duke University Press | **Setting:** Planetary-scale (theoretical/geological/biological scope across all biomes)

@@ -8,7 +8,6 @@ image: "/assets/covers-multi/65-termination-shock.jpg"
 
 # Termination Shock
 
-!240
 
 
 **Author:** Neal Stephenson | **Year:** 2021 | **Series:** Standalone

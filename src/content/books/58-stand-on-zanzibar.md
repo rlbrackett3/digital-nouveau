@@ -8,7 +8,6 @@ image: "/assets/covers-multi/58-stand-on-zanzibar.jpg"
 
 # Stand on Zanzibar (1968) — John Brunner
 
-!240
 
 
 ## Synopsis

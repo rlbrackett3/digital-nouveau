@@ -8,7 +8,6 @@ image: "/assets/covers-multi/45-rendezvous-with-rama.jpg"
 
 # Rendezvous with Rama (Expanded)
 
-!240
 
 
 **Author:** Arthur C. Clarke | **Year:** 1973 | **Series:** Rama #1

@@ -8,7 +8,6 @@ image: "/assets/covers-multi/20-seveneves.jpg"
 
 # Seveneves
 
-!240
 
 
 **Author:** Neal Stephenson | **Year:** 2015 | **Series:** Standalone

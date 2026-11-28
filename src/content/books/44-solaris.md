@@ -8,7 +8,6 @@ image: "/assets/covers-multi/44-solaris.jpg"
 
 # Solaris (Expanded)
 
-!240
 
 
 **Author:** Stanisław Lem | **Year:** 1961 | **Series:** Standalone

@@ -8,7 +8,6 @@ image: "/assets/covers-multi/116-lovecraft-country.jpg"
 
 # Lovecraft Country
 
-!240
 
 
 **Author:** Matt Ruff | **Year:** 2016 | **Setting:** Chicago and the Jim Crow road network, 1954–55 — plus Ardham, Massachusetts, a New England of manor houses, lodges, and geometry that behaves

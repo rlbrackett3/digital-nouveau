@@ -8,7 +8,6 @@ image: "/assets/covers-multi/14-woke-furies.jpg"
 
 # Woken Furies (2005) — Richard K. Morgan
 
-!240
 
 
 **Author:** Richard K. Morgan | **Year:** 2005 | **Series:** Takeshi Kovacs #3

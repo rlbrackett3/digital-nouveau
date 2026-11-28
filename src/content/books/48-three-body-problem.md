@@ -8,7 +8,6 @@ image: "/assets/covers-multi/48-three-body-problem.jpg"
 
 # The Three-Body Problem
 
-!240
 
 
 **Author:** Liu Cixin | **Year:** 2008 (CN) / 2014 (EN) | **Series:** Remembrance of Earth's Past #1

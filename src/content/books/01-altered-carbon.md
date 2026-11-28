@@ -8,7 +8,6 @@ image: "/assets/covers-multi/01-altered-carbon.jpg"
 
 # Altered Carbon
 
-!240
 
 
 **Author:** Richard K. Morgan | **Year:** 2002 | **Series:** Takeshi Kovacs #1

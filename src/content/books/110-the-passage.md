@@ -8,7 +8,6 @@ image: "/assets/covers-multi/110-the-passage.jpg"
 
 # The Passage
 
-!240
 
 
 **Author:** Justin Cronin | **Year:** 2010 | **Setting:** America, 2016 to 2109 and beyond: a Bolivian jungle research station; "the Compound" in the Colorado mountains; an Oregon winter camp; then ninety-three years on, a fortified monastic colony in the San Jacinto Mountains of Southern California

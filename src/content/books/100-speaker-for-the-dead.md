@@ -8,7 +8,6 @@ image: "/assets/covers-multi/100-speaker-for-the-dead.jpg"
 
 # Speaker for the Dead
 
-!240
 
 
 **Author:** Orson Scott Card | **Year:** 1986 (Tor, March) | **Setting:** Lusitania — a colonised planet whose human settlement is the Brazilian-Catholic town of Milagre, inside a forest ecosystem that is not for them — and the ansible-laced Hundred Worlds of Starways Congress, roughly 3,000 years after Ender's Game

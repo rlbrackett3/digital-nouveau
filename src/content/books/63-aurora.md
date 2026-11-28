@@ -8,7 +8,6 @@ image: "/assets/covers-multi/63-aurora.jpg"
 
 # Aurora (2015) — Kim Stanley Robinson
 
-!240
 
 
 ## Synopsis

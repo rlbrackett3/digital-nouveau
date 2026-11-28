@@ -8,7 +8,6 @@ image: "/assets/covers-multi/118-the-big-sheep.jpg"
 
 # The Big Sheep
 
-!240
 
 **Author:** Robert Kroese | **Year:** 2016 | **Setting:** Los Angeles, 2039 — eleven years after "the Collapse," the city bifurcated between the incorporated core and the walled-off Disincorporated Zone (DZ)
 

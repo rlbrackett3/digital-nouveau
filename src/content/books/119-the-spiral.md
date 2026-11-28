@@ -8,7 +8,6 @@ image: "/assets/covers-multi/119-the-spiral.jpg"
 
 # Spiral
 
-!240
 
 
 **Author:** Paul McEuen (list reads "Paul McEwan" — see identity note) | **Year:** 2011 | **Setting:** The gorges of Ithaca, New York, and the Cornell campus — with a prologue in the Pacific, March 1946

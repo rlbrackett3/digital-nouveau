@@ -8,7 +8,6 @@ image: "/assets/covers-multi/71-babel-17.jpg"
 
 # Babel-17
 
-!240
 
 
 **Author:** Samuel R. Delany | **Year:** 1966 | **Setting:** Late 21st century, Earth and scattered extrasolar colonies; during an alien invasion

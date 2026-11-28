@@ -8,7 +8,6 @@ image: "/assets/covers-multi/38-ubik.jpg"
 
 # Ubik
 
-!240
 
 
 **Author:** Philip K. Dick | **Year:** 1969 | **Series:** Standalone

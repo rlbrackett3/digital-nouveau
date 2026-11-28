@@ -8,7 +8,6 @@ image: "/assets/covers-multi/109-the-girl-with-all-the-gifts.jpg"
 
 # The Girl with All the Gifts
 
-!240
 
 
 **Author:** M. R. Carey | **Year:** 2014 | **Setting:** England, twenty years after "the Breakdown": the underground research base Hotel Echo in Bedfordshire, the road to the survivor enclave Beacon, and a London outskirts reclaimed by fungal forest

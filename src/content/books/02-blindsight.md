@@ -8,7 +8,6 @@ image: "/assets/covers-multi/02-blindsight.jpg"
 
 # Blindsight
 
-!240
 
 
 **Author:** Peter Watts | **Year:** 2006 | **Series:** Firefall #1

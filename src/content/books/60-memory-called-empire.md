@@ -8,7 +8,6 @@ image: "/assets/covers-multi/60-memory-called-empire.jpg"
 
 # A Memory Called Empire (2015) — Arkady Martine
 
-!240
 
 
 ## Synopsis

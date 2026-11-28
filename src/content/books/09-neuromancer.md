@@ -8,7 +8,6 @@ image: "/assets/covers-multi/09-neuromancer.jpg"
 
 # Neuromancer
 
-!240
 
 
 **Author:** William Gibson | **Year:** 1984 | **Series:** Sprawl #1

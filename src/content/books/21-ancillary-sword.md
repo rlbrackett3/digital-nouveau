@@ -8,7 +8,6 @@ image: "/assets/covers-multi/21-ancillary-sword.jpg"
 
 # Ancillary Sword (Expanded)
 
-!240
 
 
 **Author:** Ann Leckie | **Year:** 2014 | **Series:** Imperial Radch #2

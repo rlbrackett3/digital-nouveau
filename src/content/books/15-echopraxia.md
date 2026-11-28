@@ -8,7 +8,6 @@ image: "/assets/covers-multi/15-echopraxia.jpg"
 
 # Echopraxia (Expanded) — Peter Watts (2014)
 
-!240
 
 
 **Author:** Peter Watts | **Year:** 2014 | **Series:** Firefall #2 (Sidequel)

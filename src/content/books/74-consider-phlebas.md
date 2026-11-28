@@ -8,7 +8,6 @@ image: "/assets/covers-multi/74-consider-phlebas.jpg"
 
 # Consider Phlebas
 
-!240
 
 
 **Author:** Iain M. Banks | **Year:** 1987 | **Setting:** The 26th–27th century, spanning the Culture, the Imperium of Man, the Kryn, and the Gray Council's domains across multiple galactic systems

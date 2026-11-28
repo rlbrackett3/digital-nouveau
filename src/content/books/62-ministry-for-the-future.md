@@ -8,7 +8,6 @@ image: "/assets/covers-multi/62-ministry-for-the-future.jpg"
 
 # The Ministry for the Future (2020) — Kim Stanley Robinson
 
-!240
 
 
 ## Synopsis

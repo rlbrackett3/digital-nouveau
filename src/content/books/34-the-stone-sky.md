@@ -8,7 +8,6 @@ image: "/assets/covers-multi/34-the-stone-sky.jpg"
 
 # The Stone Sky (Expanded)
 
-!240
 
 
 **Author:** N.K. Jemisin | **Year:** 2017 | **Series:** The Broken Earth Trilogy (Book 3)

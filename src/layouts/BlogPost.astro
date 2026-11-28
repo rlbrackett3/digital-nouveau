@@ -6,20 +6,24 @@ import ShareBar from '../components/ShareBar.astro';
 import RecentPosts from '../components/RecentPosts.astro';
 import Comments from '../components/Comments.astro';
 
-const { title, description, pubDate, categories, image, slug, readTime, views, likes, comments } = Astro.props;
+const { title, description, pubDate, categories, image, slug, readTime, views, likes, comments, covers = [], generated = false } = Astro.props;
+const [mainCover, ...restCovers] = (covers && covers.length) ? covers : (image ? [image] : []);
 ---
 
 <SiteLayout title={title}>
 	<head>
-		<BaseHead title={title} description={description} image={image} />
+		<BaseHead title={title} description={description} image={mainCover} />
 	</head>
 
 	<main class="blog-post">
 		<article>
+			{generated && (
+				<div class="prov-banner">! ai-generated :: this skyfi entry was drafted by the dra research agent from rooks' reading material &mdash; not written by rooks. block posts elsewhere on the site are hand-written.</div>
+			)}
 			<header class="section-header">
 				<h1 class="post-title">{title}</h1>
 				<div class="author-line">
-					<span class="author-name">~rooks /|\</span>
+					<span class="author-name">{generated ? 'dra agent /|\\' : '~rooks /|\\'}</span>
 					<span class="separator">·</span>
 					<time class="post-date">
 						{pubDate ? pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : ''}
@@ -28,6 +32,20 @@ const { title, description, pubDate, categories, image, slug, readTime, views, l
 					<span class="read-time">{readTime} min read</span>
 				</div>
 			</header>
+
+			{mainCover && (
+				<div class="post-covers">
+					<figure class="cover-main"><img src={mainCover} alt={`cover: ${title}`} loading="eager"></figure>
+					{restCovers.length > 0 && (
+						<div class="cover-rest">
+							{restCovers.map((c, i) => <img src={c} alt={`edition ${i + 2}`} loading="lazy">)}
+						</div>
+					)}
+					{restCovers.length > 0 && (
+						<div class="cover-cap">{1 + restCovers.length} published editions</div>
+					)}
+				</div>
+			)}
 
 			<div class="post-content">
 				<slot />
@@ -109,6 +127,48 @@ const { title, description, pubDate, categories, image, slug, readTime, views, l
 		color: var(--text-muted);
 		font-size: 12px;
 		font-family: var(--font-body);
+	}
+
+	.prov-banner {
+		border: 1px solid #ff4040;
+		color: #ff4040;
+		background: rgba(255, 64, 64, 0.06);
+		font-family: var(--font-body);
+		font-size: 12px;
+		line-height: 1.5;
+		padding: 8px 12px;
+		margin-bottom: 20px;
+	}
+
+	.post-covers {
+		margin: 18px 0 26px;
+	}
+
+	.post-covers .cover-main img {
+		display: block;
+		max-height: 380px;
+		width: auto;
+		max-width: 100%;
+		border: 1px solid var(--accent);
+	}
+
+	.post-covers .cover-rest {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		margin-top: 10px;
+	}
+
+	.post-covers .cover-rest img {
+		height: 96px;
+		width: auto;
+		border: 1px solid rgba(0, 255, 157, 0.35);
+	}
+
+	.post-covers .cover-cap {
+		color: var(--text-muted);
+		font-size: 12px;
+		margin-top: 8px;
 	}
 
 	.post-content {

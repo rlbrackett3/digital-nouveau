@@ -8,7 +8,6 @@ image: "/assets/covers-multi/78-revelation-space.jpg"
 
 # Revelation Space
 
-!240
 
 
 **Author:** Alastair Reynolds | **Year:** 2000 | **Setting:** The far future of human space colonization; the Sol-25 century, spanning the Sol System, the Epsilon Eridani system (Yellowstone), and the Delta Pavonis system (Resurgam); a universe defined by the "Revelation Space" — the dark, ancient void between stars where human civilization has expanded in scattered, fragile colonies

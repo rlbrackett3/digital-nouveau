@@ -8,7 +8,6 @@ image: "/assets/covers-multi/84-hexarchate-stories.jpg"
 
 # Hexarchate Stories
 
-!240
 
 
 **Author:** Yoon Ha Lee | **Year:** 2019 | **Series:** Machineries of Empire short fiction collection

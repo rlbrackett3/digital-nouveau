@@ -8,7 +8,6 @@ image: "/assets/covers-multi/33-obelisk-gate.jpg"
 
 # The Obelisk Gate (Expanded)
 
-!240
 
 
 **Author:** N.K. Jemisin | **Year:** 2016 | **Series:** The Broken Earth Trilogy (Book 2)

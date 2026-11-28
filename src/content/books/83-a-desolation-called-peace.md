@@ -8,7 +8,6 @@ image: "/assets/covers-multi/83-a-desolation-called-peace.jpg"
 
 # A Desolation Called Peace
 
-!240
 
 
 **Author:** Arkady Martine | **Year:** 2021 | **Series:** Teixcalaan Series #2

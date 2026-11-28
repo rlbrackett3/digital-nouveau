@@ -8,7 +8,6 @@ image: "/assets/covers-multi/115-three-moments-of-an-explosion.jpg"
 
 # Three Moments of an Explosion
 
-!240
 
 
 **Author:** China Miéville | **Year:** 2015 (collection, 28 stories) | **Setting:** Mostly London and the English periphery — a city skyline of floating icebergs, a council estate visited by burning deer, a farmhouse at the edge of a falling cliff, a trench spreading across a blighted world

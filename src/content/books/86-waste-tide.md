@@ -8,7 +8,6 @@ image: "/assets/covers-multi/86-waste-tide.jpg"
 
 # Waste Tide
 
-!240
 
 
 **Author:** Chen Qiufan | **Year:** 2014 (English 2020) | **Setting:** Near-future Silicon Isle (硅屿), an island off the coast of southern China dedicated to e-waste recycling

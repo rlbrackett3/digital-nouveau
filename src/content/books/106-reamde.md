@@ -8,7 +8,6 @@ image: "/assets/covers-multi/106-reamde.jpg"
 
 # Reamde
 
-!240
 
 
 **Author:** Neal Stephenson | **Year:** 2011 | **Setting:** Present-day Earth — Prohibition Crick, Idaho; a cat-skiing lodge in the British Columbia interior; Xiamen, China; a corporate campus outside Spokane — and T'Rain, the MMORPG planet under all of it

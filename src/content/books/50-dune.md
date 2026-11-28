@@ -8,7 +8,6 @@ image: "/assets/covers-multi/50-dune.jpg"
 
 # Dune (Expanded)
 
-!240
 
 
 **Author:** Frank Herbert | **Year:** 1965 | **Series:** Dune Chronicles #1 | **Setting:** The Known Universe, 10,191 AG (After the Butlerian Jihad); focal point is the desert planet Arrakis (Dune)

@@ -8,7 +8,6 @@ image: "/assets/covers-multi/90-lord-of-light.jpg"
 
 # Lord of Light
 
-!240
 
 
 **Author:** Roger Zelazny | **Year:** 1967 (Hugo, 1968) | **Setting:** Urath — a colonized planet where the crew of the spaceship *Star of India* have made themselves the Hindu pantheon and frozen their descendants in a medieval caste order

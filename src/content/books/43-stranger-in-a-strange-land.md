@@ -8,7 +8,6 @@ image: "/assets/covers-multi/43-stranger-in-a-strange-land.jpg"
 
 # Stranger in a Strange Land
 
-!240
 
 
 **Author:** Robert A. Heinlein | **Year:** 1961 | **Series:** Standalone

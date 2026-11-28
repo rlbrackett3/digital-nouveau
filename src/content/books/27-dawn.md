@@ -8,7 +8,6 @@ image: "/assets/covers-multi/27-dawn.jpg"
 
 # Dawn (Expanded)
 
-!240
 
 
 **Author:** Octavia E. Butler | **Year:** 1987 | **Series:** Patternist Trilogy (Book 1)

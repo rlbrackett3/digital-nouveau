@@ -8,7 +8,6 @@ image: "/assets/covers-multi/46-raven-stratagem.jpg"
 
 # Raven Stratagem
 
-!240
 
 
 **Author:** Yoon Ha Lee | **Year:** 2017 | **Series:** Machineries of Empire #2

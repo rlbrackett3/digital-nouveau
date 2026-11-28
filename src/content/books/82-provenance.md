@@ -8,7 +8,6 @@ image: "/assets/covers-multi/82-provenance.jpg"
 
 # Provenance
 
-!240
 
 
 **Author:** Ann Leckie | **Year:** 2017 | **Series:** Imperial Radch spin-off (stand-alone)

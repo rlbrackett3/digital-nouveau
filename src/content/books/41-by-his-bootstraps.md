@@ -8,7 +8,6 @@ image: "/assets/covers-multi/41-by-his-bootstraps.jpg"
 
 # By His Bootstraps
 
-!240
 
 
 **Author:** Robert A. Heinlein | **Year:** 1941 | **Series:** Standalone

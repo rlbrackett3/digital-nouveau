@@ -8,7 +8,6 @@ image: "/assets/covers-multi/117-possibility-of-an-island.jpg"
 
 # The Possibility of an Island
 
-!240
 
 
 **Author:** Michel Houellebecq | **Year:** 2005 (French; English trans. Gavin Bowd, 2006) | **Setting:** Paris, a Spanish estate, and — two millennia later — the fenced neohuman preserves of a depopulated Andalusia, and the ash wastes beyond them

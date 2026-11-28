@@ -8,7 +8,6 @@ image: "/assets/covers-multi/08-diamond-age.jpg"
 
 # The Diamond Age
 
-!240
 
 
 **Author:** Neal Stephenson | **Year:** 1995 | **Series:** Standalone

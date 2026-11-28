@@ -7,7 +7,6 @@ image: "/assets/covers-multi/18-peripheral.jpg"
 ---
 
 # The Peripheral 
-!240
 
 
 **Author:** William Gibson | **Year:** 2014 | **Series:** Jackpot #1

@@ -8,7 +8,6 @@ image: "/assets/covers-multi/108-american-gods.jpg"
 
 # American Gods
 
-!240
 
 
 **Author:** Neil Gaiman | **Year:** 2001 | **Setting:** The United States and its interstates, now: roadside shrines, tourist attractions, small towns, a nuclear-adjacent farm — with the old gods' shrines and the new gods' screens layered underneath

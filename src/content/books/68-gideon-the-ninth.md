@@ -8,7 +8,6 @@ image: "/assets/covers-multi/68-gideon-the-ninth.jpg"
 
 # Gideon the Ninth
 
-!240
 
 
 **Author:** Tamsyn Muir | **Year:** 2019 | **Series:** The Locked Tomb #1

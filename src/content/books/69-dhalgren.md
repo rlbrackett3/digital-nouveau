@@ -8,7 +8,6 @@ image: "/assets/covers-multi/69-dhalgren.jpg"
 
 # Dhalgren
 
-!240
 
 
 **Author:** Samuel R. Delany | **Year:** 1975 | **Original Publisher:** Bantam Books

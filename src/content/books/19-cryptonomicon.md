@@ -8,7 +8,6 @@ image: "/assets/covers-multi/19-cryptonomicon.jpg"
 
 # Cryptonomicon
 
-!240
 
 
 **Author:** Neal Stephenson | **Year:** 1999 | **Series:** Standalone (thematic link to Baroque Cycle)

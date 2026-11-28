@@ -8,7 +8,6 @@ image: "/assets/covers-multi/105-the-year-of-the-flood.jpg"
 
 # The Year of the Flood
 
-!240
 
 
 **Author:** Margaret Atwood | **Year:** 2009 | **Setting:** The pleeblands of a nameless near-future city (Toronto-shaped): rooftop gardens, corporate compounds, sex clubs, spas — then the same ruins twenty-five years after the plague

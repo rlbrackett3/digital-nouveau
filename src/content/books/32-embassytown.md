@@ -8,7 +8,6 @@ image: "/assets/covers-multi/32-embassytown.jpg"
 
 # Embassytown
 
-!240
 
 
 **Author:** China Miéville | **Year:** 2011

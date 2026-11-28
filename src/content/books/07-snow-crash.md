@@ -8,7 +8,6 @@ image: "/assets/covers-multi/07-snow-crash.jpg"
 
 # Snow Crash
 
-!240
 
 
 **Author:** Neal Stephenson | **Year:** 1992

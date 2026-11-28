@@ -8,7 +8,6 @@ image: "/assets/covers-multi/66-the-deep.jpg"
 
 # The Deep
 
-!240
 
 
 **Author:** Rivers Solomon (with Daveed Diggs, William Hutson, Jonathan Snipes) | **Year:** 2019 | **Series:** Standalone

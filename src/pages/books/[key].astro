@@ -1,5 +1,7 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
+import fs from 'node:fs';
+import path from 'node:path';
 import BlogPost from '../../layouts/BlogPost.astro';
 
 export async function getStaticPaths() {
@@ -16,8 +18,19 @@ const { Content } = await render(post);
 
 const words = (post.body || '').trim().split(/\s+/).filter(Boolean).length;
 const readTime = Math.max(1, Math.ceil(words / 200));
+
+// multi-edition covers from public/assets/covers-multi/<id>/ (build-time)
+const dir = path.join(process.cwd(), 'public', 'assets', 'covers-multi', post.id);
+let covers: string[] = [];
+try {
+	covers = fs.readdirSync(dir)
+		.filter((f) => /\.(jpe?g|png|webp)$/i.test(f))
+		.sort()
+		.map((f) => `/assets/covers-multi/${post.id}/${f}`);
+} catch {}
+if (!covers.length && post.data.image) covers = [post.data.image];
 ---
 
-<BlogPost {...post.data} readTime={readTime} slug={post.id}>
+<BlogPost {...post.data} readTime={readTime} slug={post.id} covers={covers} generated={true}>
 	<Content />
 </BlogPost>

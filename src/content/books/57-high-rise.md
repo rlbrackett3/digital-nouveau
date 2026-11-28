@@ -8,7 +8,6 @@ image: "/assets/covers-multi/57-high-rise.jpg"
 
 # High-Rise (1975) — J.G. Ballard
 
-!240
 
 
 ## Synopsis

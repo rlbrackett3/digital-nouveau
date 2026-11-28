@@ -8,7 +8,6 @@ image: "/assets/covers-multi/25-sirius.jpg"
 
 # Sirius — Expanded
 
-!240
 
 
 **Author:** Olaf Stapledon | **Year:** 1944 | **Series:** Standalone

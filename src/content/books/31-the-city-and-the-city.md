@@ -8,7 +8,6 @@ image: "/assets/covers-multi/31-the-city-and-the-city.jpg"
 
 # The City and the City (Expanded)
 
-!240
 
 
 **Author:** China Miéville | **Year:** 2009

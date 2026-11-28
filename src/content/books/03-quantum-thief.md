@@ -8,7 +8,6 @@ image: "/assets/covers-multi/03-quantum-thief.jpg"
 
 # The Quantum Thief
 
-!240
 
 
 **Author:** Hannu Rajaniemi | **Year:** 2010 | **Series:** Jean le Flambeur #1

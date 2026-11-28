@@ -8,7 +8,6 @@ image: "/assets/covers-multi/77-the-left-hand-of-darkness.jpg"
 
 # The Left Hand of Darkness
 
-!240
 
 
 **Author:** Ursula K. Le Guin | **Year:** 1969 | **Setting:** Gethen (also called Winter), a perpetually cold planet in the Hainish Cycle; two primary nations: Karhide (autocratic) and Orgoreyn (collectivist)

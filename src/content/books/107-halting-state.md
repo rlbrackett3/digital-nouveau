@@ -8,7 +8,6 @@ image: "/assets/covers-multi/107-halting-state.jpg"
 
 # Halting State
 
-!240
 
 
 **Author:** Charles Stross | **Year:** 2007 | **Setting:** Edinburgh and Glasgow, 2018 — an independent Scotland inside the EU, priced in euros — and the layered Metaverse running over both, plus the virtual fantasy world of Avalon Four

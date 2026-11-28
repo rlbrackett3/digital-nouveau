@@ -8,7 +8,6 @@ image: "/assets/covers-multi/29-oryx-crake.jpg"
 
 # Oryx and Crake (2003) — Margaret Atwood
 
-!240
 
 
 ## Synopsis

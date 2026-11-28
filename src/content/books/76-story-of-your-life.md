@@ -8,7 +8,6 @@ image: "/assets/covers-multi/76-story-of-your-life.jpg"
 
 # Story of Your Life
 
-!240
 
 
 **Author:** Ted Chiang | **Year:** 1998 | **Setting:** Contemporary Earth, at two Heptapod ship landing sites (one in Montana, one in China); the Heptapods' home planet is unknown

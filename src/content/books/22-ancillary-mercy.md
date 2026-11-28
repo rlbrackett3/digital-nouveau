@@ -8,7 +8,6 @@ image: "/assets/covers-multi/22-ancillary-mercy.jpg"
 
 # Ancillary Mercy (Expanded)
 
-!240
 
 
 **Author:** Ann Leckie | **Year:** 2015 | **Series:** Imperial Radch #3

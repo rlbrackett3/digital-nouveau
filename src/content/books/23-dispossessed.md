@@ -8,7 +8,6 @@ image: "/assets/covers-multi/23-dispossessed.jpg"
 
 # The Dispossessed
 
-!240
 
 
 **Author:** Ursula K. Le Guin | **Year:** 1974 | **Series:** Hainish Cycle

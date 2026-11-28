@@ -8,7 +8,6 @@ image: "/assets/covers-multi/49-fall-of-hyperion.jpg"
 
 # The Fall of Hyperion (Expanded)
 
-!240
 
 
 **Author:** Dan Simmons | **Year:** 1989 | **Series:** Hyperion Cantos #2 | **Setting:** The Hegemony of Man, spanning dozens of star systems; focal point is the planet Hyperion
