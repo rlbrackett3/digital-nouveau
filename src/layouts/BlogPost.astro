@@ -34,15 +34,27 @@ const [mainCover, ...restCovers] = (covers && covers.length) ? covers : (image ?
 			</header>
 
 			{mainCover && (
-				<div class="post-covers">
-					<figure class="cover-main"><img src={mainCover} alt={`cover: ${title}`} loading="eager"></figure>
-					{restCovers.length > 0 && (
-						<div class="cover-rest">
-							{restCovers.map((c, i) => <img src={c} alt={`edition ${i + 2}`} loading="lazy">)}
+				<div class="post-covers" data-carousel={covers.length > 1 ? "true" : "false"}>
+					<figure class="cover-main">
+						<img src={mainCover} alt={`cover: ${title}`} loading="eager" data-main>
+						{covers.length > 1 && (
+							<>
+								<button class="car-nav car-prev" aria-label="previous edition">‹</button>
+								<button class="car-nav car-next" aria-label="next edition">›</button>
+							</>
+						)}
+					</figure>
+					{covers.length > 1 && (
+						<div class="cover-strip">
+							{covers.map((c, i) => (
+								<button class={`car-thumb${i === 0 ? ' active' : ''}`} data-idx={String(i)} aria-label={`edition ${i + 1}`}>
+									<img src={c} alt="" loading="lazy">
+								</button>
+							))}
 						</div>
 					)}
-					{restCovers.length > 0 && (
-						<div class="cover-cap">{1 + restCovers.length} published editions</div>
+					{covers.length > 1 && (
+						<div class="cover-cap"><span data-pos>edition 1 / {covers.length}</span></div>
 					)}
 				</div>
 			)}
@@ -69,6 +81,49 @@ const [mainCover, ...restCovers] = (covers && covers.length) ? covers : (image ?
 		<RecentPosts slug={slug} />
 		<Comments />
 	</main>
+
+	<script>
+	// cover carousel: main image swaps, thumb strip follows, self-heals on 404
+	document.querySelectorAll<HTMLElement>('.post-covers[data-carousel="true"]').forEach((root) => {
+		const main = root.querySelector<HTMLImageElement>('[data-main]')!;
+		const strip = root.querySelector<HTMLElement>('.cover-strip')!;
+		const pos = root.querySelector<HTMLElement>('[data-pos]')!;
+		let thumbs = [...strip.querySelectorAll<HTMLButtonElement>('.car-thumb')];
+		let srcs = thumbs.map((t) => t.querySelector('img')!.getAttribute('src')!);
+		let idx = 0;
+		const SRC_WORDS: Record<string, string> = { o: 'openlibrary', a: 'archive', g: 'google-books' };
+		const wordOf = (src: string) => SRC_WORDS[(src.match(/-(o|a|g)-/) || [])[1]] ?? '';
+		const render = () => {
+			main.src = srcs[idx];
+			thumbs.forEach((t, i) => t.classList.toggle('active', i === idx));
+			thumbs[idx].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+			const w = wordOf(srcs[idx]);
+			pos.textContent = `edition ${idx + 1} / ${srcs.length}` + (w ? ` · ${w}` : '');
+		};
+		const drop = (i: number) => {
+			srcs.splice(i, 1);
+			thumbs[i].remove();
+			thumbs = [...strip.querySelectorAll<HTMLButtonElement>('.car-thumb')];
+			if (!srcs.length) {
+				root.dataset.carousel = 'false';
+				strip.remove();
+				pos.closest('.cover-cap')?.remove();
+				root.querySelectorAll('.car-nav').forEach((b) => b.remove());
+				return;
+			}
+			idx = Math.min(idx, srcs.length - 1);
+			render();
+		};
+		main.addEventListener('error', () => drop(idx));
+		thumbs.forEach((t, i) => {
+			t.addEventListener('click', () => { idx = i; render(); });
+			t.querySelector('img')!.addEventListener('error', () => drop(thumbs.indexOf(t)));
+		});
+		root.querySelector('.car-prev')?.addEventListener('click', () => { idx = (idx - 1 + srcs.length) % srcs.length; render(); });
+		root.querySelector('.car-next')?.addEventListener('click', () => { idx = (idx + 1) % srcs.length; render(); });
+		render();
+	});
+	</script>
 </SiteLayout>
 
 <style is:global>
@@ -152,17 +207,58 @@ const [mainCover, ...restCovers] = (covers && covers.length) ? covers : (image ?
 		border: 1px solid var(--accent);
 	}
 
-	.post-covers .cover-rest {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 8px;
-		margin-top: 10px;
+	.post-covers .cover-main {
+		position: relative;
+		margin: 0;
 	}
 
-	.post-covers .cover-rest img {
-		height: 96px;
+	.post-covers .car-nav {
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		background: rgba(0, 0, 0, 0.55);
+		color: var(--accent);
+		border: 1px solid var(--accent);
+		font-size: 22px;
+		line-height: 1;
+		padding: 6px 11px;
+		cursor: pointer;
+		z-index: 2;
+	}
+
+	.post-covers .car-prev { left: 8px; }
+	.post-covers .car-next { right: 8px; }
+
+	.post-covers .cover-strip {
+		display: flex;
+		gap: 8px;
+		overflow-x: auto;
+		scroll-snap-type: x proximity;
+		margin-top: 10px;
+		padding-bottom: 6px;
+	}
+
+	.post-covers .car-thumb {
+		flex: 0 0 auto;
+		background: none;
+		border: none;
+		padding: 0;
+		cursor: pointer;
+		opacity: 0.4;
+		scroll-snap-align: center;
+	}
+
+	.post-covers .car-thumb img {
+		height: 88px;
 		width: auto;
+		display: block;
 		border: 1px solid rgba(0, 255, 157, 0.35);
+	}
+
+	.post-covers .car-thumb.active { opacity: 1; }
+	.post-covers .car-thumb.active img {
+		border-color: var(--accent);
+		box-shadow: 0 0 0 1px var(--accent);
 	}
 
 	.post-covers .cover-cap {
