@@ -1,4 +1,4 @@
-main.lib,main.lib *{box-sizing:border-box}main.lib :where(h1,h2,h3,p,div,span,input,ul,li){margin:0;padding:0}
+main.lib,main.lib *{box-sizing:border-box}main:where(.lib) :where(h1,h2,h3,p,div,span,input,ul,li){margin:0;padding:0}
 main.lib{background:#000;color:#1CEBF4;font-family:'DM Sans','Courier New',monospace;font-weight:200;line-height:1.5}
 main.lib a{color:#1CEBF4;text-decoration:none;cursor:pointer}main.lib a:hover{color:#ff4040}
 .wrap{max-width:960px;margin:0 auto;padding:20px 20px 60px}

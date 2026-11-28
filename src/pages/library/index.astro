@@ -1,8 +1,9 @@
 ---
 import SiteLayout from '../../components/SiteLayout.astro';
+import pageCss from "../../assets/page.css?url";
 ---
 <SiteLayout title="skyfi :: library">
-	<link rel="stylesheet" href="/assets/page.css" />
+	<link rel="stylesheet" href={pageCss} />
 	<main class="lib">
 ><div class="wrap">
 <div id="zones">
