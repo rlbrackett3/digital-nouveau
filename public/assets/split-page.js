@@ -29,6 +29,18 @@ function lbstep(d){lbix=(lbix+d+lbset.length)%lbset.length;lbrender()}
 function lbjump(i){lbix=i;lbrender()}
 function lbdrop(el){const u=el.getAttribute('src');lbset=lbset.filter(x=>x!==u);if(!lbset.length)return lbclose();lbix=Math.min(lbix,lbset.length-1);lbrender()}
 function lbclose(){document.getElementById('lightbox').style.display='none';document.getElementById('lstrip').innerHTML=''}
+/* inline edition rotation: one shared 2s ticker, hover-pause via delegation, reduced-motion respected */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ setInterval(()=>{document.querySelectorAll('img.rot').forEach(el=>{
+  if(el.dataset.p)return;
+  try{
+   let u=JSON.parse(el.getAttribute('data-urls')||'[]');
+   if(u.length>1){let i=+(el.dataset.i||0)+1;el.dataset.i=i%u.length;el.src=u[i%u.length];}
+  }catch(e){}
+ });},2000);
+ const hov=e=>{const r=e.target.closest&&e.target.closest('img.rot');if(r)r.dataset.p=e.type==='mouseover'?'1':'0'};
+ document.addEventListener('mouseover',hov);document.addEventListener('mouseout',hov);
+}
 /* accordion */
 let openId=null;
 function toggle(id){
@@ -43,7 +55,7 @@ function detMeta(b){let m=[L(esc(b.author)+' · '+cleanYear(b.year)),L(esc(b.gen
 function detSee(b){return b.comp_list.length?`<div class="h">APPEARS IN</div>`+b.comp_list.map(c=>L(`<span class="dim">${esc(c.title.replace(/^Comparison:\s*/i,''))}</span>`)).join(' · '):''}
 function detTags(b){const t=pub(b);return t.length?`<div class="h">TAGS</div>`+L(t.map(x=>chip('tag',x)).join('  ')):''}
 function detAxes(b){return b.axes&&b.axes.length?`<div class="h">AXES</div>`+L(`<span class="dim">${b.axes.map(esc).join(' · ')}</span>`):''}
-function covBlock(b){const c=covers(b);return c.length?`<div class="cov"><img src="${c[0]}" onclick="lb(covers(bget('${b.key}')),0)"><div class="cap">${c.length>1?c.length+' editions · click':'click to enlarge'}</div></div>`:''}
+function covBlock(b){const c=covers(b);return c.length?`<div class="cov"><img ${c.length>1?`class="rot" data-urls='${JSON.stringify(c)}'`:''} src="${c[0]}" onclick="lb(covers(bget('${b.key}')),0)"><div class="cap">${c.length>1?c.length+' editions · rotating':'click to enlarge'}</div></div>`:''}
 function panelCondensed(b){return covBlock(b)+`<div class="det">${detMeta(b)}${detTags(b)}<div class="more"><a href="/library/?book=${b.key}">want to know more? &rsaquo;</a></div></div>`}
 function panelFull(b){return covBlock(b)+`<div class="det">${`<div class="h">PUBLISHED</div>`}${L(cleanYear(b.year))}${b.series?`<div class="h">SERIES</div>`+L(esc(b.series)):''}${detGenres(b)}${detAxes(b)}${`<div class="h">STATUS</div>`+L(stat(b)+' · '+stars(b.rating))}${detTags(b)}</div>`}
 /* library (by author) */
@@ -119,7 +131,7 @@ function renderIdx(kind,slug){
  document.getElementById('idx-title').textContent=(kind=='tag'?'TAG :: ':'GENRE :: ')+slug;
  document.getElementById('idx-grid').innerHTML=bs.map(b=>{
   const c=covers(b);
-  const img=c.length?`<img loading="lazy" src="${c[0]}">`:`<div class="noimg">${esc((b.title||'?').slice(0,2).toUpperCase())}</div>`;
+  const img=c.length?`<img loading="lazy" ${c.length>1?`class="rot" data-urls='${JSON.stringify(c)}'`:''} src="${c[0]}">`:`<div class="noimg">${esc((b.title||'?').slice(0,2).toUpperCase())}</div>`;
   return `<div class="tile" onclick="show('${b.key}')">${img}<div class="tcap"><b>${esc(b.title)}</b><br>${esc(b.author)} · ${cleanYear(b.year)}</div></div>`;
  }).join('');
  document.getElementById('idx-view').style.display='block';
