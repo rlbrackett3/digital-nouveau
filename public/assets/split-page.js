@@ -103,7 +103,7 @@ function idxBooks(kind,slug){
 }
 function renderIdx(kind,slug){
  const bs=idxBooks(kind,slug);
- document.getElementById('zhead').style.display='none';
+ (()=>{const z=document.getElementById('zhead');if(z)z.style.display='none'})()
  document.getElementById('library').style.display='none';
  document.getElementById('idx-title').textContent=(kind=='tag'?'TAG :: ':'GENRE :: ')+slug;
  document.getElementById('idx-grid').innerHTML=bs.map(b=>{
@@ -112,7 +112,7 @@ function renderIdx(kind,slug){
   return `<div class="tile" onclick="show('${b.key}')">${img}<div class="tcap"><b>${esc(b.title)}</b><br>${esc(b.author)} · ${cleanYear(b.year)}</div></div>`;
  }).join('');
  document.getElementById('idx-view').style.display='block';
- document.getElementById('lib-count').textContent=bs.length+' books';
+ (()=>{const c=document.getElementById('lib-count');if(c)c.textContent=bs.length+' books'})();
 }
 /* boot */
 Promise.all([fetch('/assets/data/skyfi-v8.json').then(r=>r.json()).catch(()=>({})),
@@ -130,8 +130,8 @@ function boot(){
   document.getElementById('club-count').textContent=PAGEDATA.LEFT.length+' books read with the club';
  }else{
   renderLibrary();
-  document.getElementById('lib-count').textContent=PAGEDATA.BOOKS.length+' books';
-  document.getElementById('lib-filter').addEventListener('input',e=>renderLibrary(e.target.value));
+  (()=>{const c=document.getElementById('lib-count');if(c)c.textContent=PAGEDATA.BOOKS.length+' books'})();
+  (()=>{const lf=document.getElementById('lib-filter');if(lf)lf.addEventListener('input',e=>renderLibrary(e.target.value))})();
   const want=new URLSearchParams(location.search).get('book');
   if(want)setTimeout(()=>show(want),50);
  }}
