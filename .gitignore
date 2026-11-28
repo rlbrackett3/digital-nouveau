@@ -8,3 +8,5 @@ backups/
 assets/
 !public/assets/
 !public/assets/**
+harvest-*.out
+harvest-*.done.json
