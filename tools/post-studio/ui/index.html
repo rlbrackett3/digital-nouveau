@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>post studio — digitalnouveau</title>
+<style>
+:root{--bg:#0d0f14;--pan:#151823;--pan2:#1b1f2e;--ink:#d8dbe6;--dim:#7c8296;--acc:#5eead4;--amber:#fbbf24;--red:#f87171;--line:#262b3d}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,sans-serif;height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:14px;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--pan)}
+header h1{font-size:14px;font-weight:600;letter-spacing:.5px}
+header .status{color:var(--dim);font-size:12px;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+main{flex:1;display:grid;grid-template-columns:250px minmax(340px,1fr) minmax(380px,1.2fr);min-height:0}
+#list{border-right:1px solid var(--line);overflow-y:auto;background:var(--pan)}
+#list .newbtn{display:block;width:calc(100% - 16px);margin:8px;padding:7px;background:var(--pan2);color:var(--acc);border:1px dashed var(--line);border-radius:6px;cursor:pointer;font-size:13px}
+.item{padding:8px 12px;border-bottom:1px solid var(--line);cursor:pointer}
+.item:hover{background:var(--pan2)}
+.item.sel{background:var(--pan2);border-left:3px solid var(--acc)}
+.item .t{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .m{font-size:11px;color:var(--dim)}
+.badge{display:inline-block;font-size:10px;padding:0 5px;border-radius:3px;margin-right:5px}
+.b-draft{background:#4d3b0f;color:var(--amber)}
+.b-pub{background:#123c33;color:var(--acc)}
+.b-dirty{background:#42231d;color:var(--red)}
+#edit{display:flex;flex-direction:column;border-right:1px solid var(--line);min-height:0;padding:10px;gap:8px;overflow-y:auto}
+#edit .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+label.f{font-size:11px;color:var(--dim);display:block}
+input[type=text],textarea,input[type=date]{background:var(--pan2);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:6px 8px;font-size:13px;width:100%}
+textarea#body{flex:1;min-height:260px;font:13px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;resize:vertical}
+.checks{display:flex;gap:6px 12px;flex-wrap:wrap}
+.checks label{font-size:12px;color:var(--dim);cursor:pointer}
+.checks input{accent-color:var(--acc)}
+button{background:var(--pan2);border:1px solid var(--line);color:var(--ink);border-radius:5px;padding:6px 12px;font-size:13px;cursor:pointer}
+button.acc{color:var(--acc);border-color:#1e4d43}
+button.warn{color:var(--amber)}
+#preview{min-height:0;display:flex;flex-direction:column}
+#preview .pbar{padding:6px 10px;border-bottom:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;gap:10px;background:var(--pan)}
+iframe{flex:1;width:100%;border:0;background:#fff}
+.empty{display:grid;place-items:center;height:100%;color:var(--dim)}
+@media(max-width:1100px){main{grid-template-columns:200px 1fr}#preview{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>post studio</h1>
+  <span id="cur" style="color:var(--dim);font-size:12px">no post open</span>
+  <span class="status" id="status"></span>
+</header>
+<main>
+  <nav id="list"><button class="newbtn" onclick="newPost()">+ new draft post</button><div id="items"></div></nav>
+  <section id="edit">
+    <div class="empty" id="edEmpty">pick a post or create one</div>
+    <div id="fields" style="display:none;flex-direction:column;gap:8px;flex:1;min-height:0">
+      <div><label class="f">title</label><input type="text" id="f_title"></div>
+      <div><label class="f">description</label><input type="text" id="f_desc"></div>
+      <div class="row">
+        <div style="flex:1"><label class="f">pubDate</label><input type="date" id="f_date"></div>
+        <div style="flex:1"><label class="f">hero image</label><input type="text" id="f_image"></div>
+      </div>
+      <div><label class="f">categories</label><div class="checks" id="f_cats"></div></div>
+      <div class="row">
+        <button id="btn_save" class="acc">save (Ctrl+S)</button>
+        <button id="btn_pub" class="warn">publish</button>
+        <label style="font-size:12px;color:var(--dim)"><input type="checkbox" id="f_draft"> draft</label>
+        <span id="dirtyNote" style="font-size:11px;color:var(--red)"></span>
+      </div>
+      <textarea id="body" placeholder="markdown source — frontmatter + body; paste images here"></textarea>
+    </div>
+  </section>
+  <section id="preview">
+    <div class="pbar"><span id="pStat">preview idle</span><button onclick="openPreview(true)" style="padding:2px 8px;font-size:12px">reload iframe</button></div>
+    <iframe id="fr" src="about:blank"></iframe>
+  </section>
+</main>
+<script>
+"use strict";
+let CUR=null, BASE_MT=0, CATS=[], saveT=null, buildPoll=null, cbN=0;
+
+async function api(path, opts={}){
+  if(opts.json){opts.headers={"Content-Type":"application/json"};opts.body=JSON.stringify(opts.json);delete opts.json;}
+  const r=await fetch("api/"+path, opts);
+  if(!r.ok){let d={};try{d=await r.json();}catch(e){}throw new Error(d.detail||r.status);}
+  return r.json();
+}
+function say(s){document.getElementById("status").textContent=s;}
+
+// ---- frontmatter codec (line-preserving: only rewrites known key lines) ----
+function splitDoc(text){
+  if(!text.startsWith("---\n"))return null;
+  const end=text.indexOf("\n---",4);
+  if(end<0)return null;
+  const fmEnd=text.slice(0,end).split("\n"); // lines incl. '---' at 0
+  const bodyText=text.slice(end+5); // after "\n---" line's newline
+  return {fmLines:fmEnd, body:bodyText.replace(/^\n/,"")};
+}
+function setFmLine(lines,key,value){
+  const re=new RegExp("^"+key+":");
+  for(let i=1;i<lines.length;i++){if(re.test(lines[i])){lines[i]=key+": "+value;return;}}
+  lines.splice(lines.length,0,key+": "+value);
+}
+function getFmLine(lines,key){
+  const re=new RegExp("^"+key+":[ ]*(.*)$");
+  for(let i=1;i<lines.length;i++){const m=lines[i].match(re);if(m)return m[1];}
+  return "";
+}
+function q(s){return '"'+String(s).replace(/"/g,"'")+'"';}
+function dateVal(raw){const m=String(raw).match(/\d{4}-\d{2}-\d{2}/);return m?m[0]:"";}
+function catsVal(raw){const m=raw.match(/\[([^\]]*)\]/);return m?m[1].split(",").map(s=>s.trim().replace(/^["']|["']$/g,"")).filter(Boolean):[];}
+
+// ---- load / render list ----
+async function refreshList(){
+  const d=await api("posts");
+  const el=document.getElementById("items"); el.innerHTML="";
+  for(const p of d.posts){
+    const div=document.createElement("div");
+    div.className="item"+(CUR===p.slug?" sel":"");
+    div.innerHTML='<div class="t"><span class="badge '+(p.draft?"b-draft">draft":"b-pub">live")+'</span>'+
+      (p.dirty?'<span class="badge b-dirty">uncommitted</span>':"")+esc(p.title)+"</div>"+
+      '<div class="m">'+p.pubDate+" · "+p.slug+"</div>";
+    div.onclick=()=>open(p.slug);
+    el.appendChild(div);
+  }
+  const b=d.build||{};
+  if(b.building)say("build running…");
+  else if(b.finished)say("last build "+b.seconds+"s rc="+b.rc);
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+
+// ---- editor state ----
+const bodyEl=document.getElementById("body");
+function fieldsFromDoc(text){
+  const d=splitDoc(text); if(!d)return;
+  f_title.value=getFmLine(d.fmLines,"title").replace(/^"|"$/g,"");
+  f_desc.value=getFmLine(d.fmLines,"description").replace(/^"|"$/g,"");
+  f_date.value=dateVal(getFmLine(d.fmLines,"pubDate"));
+  f_image.value=getFmLine(d.fmLines,"image").replace(/^"|"$/g,"");
+  const cs=catsVal(getFmLine(d.fmLines,"categories"));
+  document.querySelectorAll("#f_cats input").forEach(c=>c.checked=cs.includes(c.value));
+  f_draft.checked=getFmLine(d.fmLines,"draft").trim().toLowerCase()==="true";
+}
+function fieldsToDoc(){
+  // rewrite frontmatter lines IN the full-text textarea, preserve body byte-for-byte
+  const text=bodyEl.value; const d=splitDoc(text); if(!d)return;
+  setFmLine(d.fmLines,"title",q(f_title.value));
+  if(getFmLine(d.fmLines,"description")!==""||f_desc.value)setFmLine(d.fmLines,"description",q(f_desc.value));
+  if(f_date.value)setFmLine(d.fmLines,"pubDate","'"+f_date.value+"'");
+  const cs=[...document.querySelectorAll("#f_cats input:checked")].map(c=>c.value);
+  setFmLine(d.fmLines,"categories","["+cs.map(c=>'"'+c+'"').join(", ")+"]");
+  if(getFmLine(d.fmLines,"image")!==""||f_image.value)setFmLine(d.fmLines,"image",q(f_image.value));
+  if(f_draft.checked){setFmLine(d.fmLines,"draft","true");}else{if(getFmLine(d.fmLines,"draft")!=="")setFmLine(d.fmLines,"draft","false");}
+  const p=text.indexOf("\n---",4);
+  bodyEl.value=d.fmLines.join("\n")+"\n---"+text.slice(p+4);
+}
+async function open(slug){
+  const p=await api("posts/"+slug);
+  CUR=slug; BASE_MT=p.mtime;
+  document.getElementById("edEmpty").style.display="none";
+  document.getElementById("fields").style.display="flex";
+  bodyEl.value=p.content;
+  fieldsFromDoc(p.content);
+  document.getElementById("cur").textContent=slug;
+  refreshList();
+  openPreview(false);
+}
+function openPreview(force){
+  if(!CUR)return;
+  if(force)cbN++;
+  document.getElementById("fr").src="/blog/"+CUR+"/?cb="+(Date.now())+(force?"&r="+cbN:"");
+}
+
+// ---- save + build chain ----
+async function save(chain=true, quiet=false){
+  if(!CUR)return false;
+  fieldsToDoc();
+  try{
+    const r=await api("posts/"+CUR,{method:"PUT",json:{content:bodyEl.value,base_mtime:BASE_MT}});
+    BASE_MT=r.mtime;
+    document.getElementById("dirtyNote").textContent="";
+    if(!quiet)say("saved "+new Date().toLocaleTimeString());
+    if(chain)startBuild();
+    refreshList();
+    return true;
+  }catch(e){say("SAVE FAILED: "+e.message);return false;}
+}
+function startBuild(){
+  api("build",{method:"POST"}).then(pollBuild).catch(()=>{});
+}
+function pollBuild(){
+  clearTimeout(buildPoll);
+  buildPoll=setTimeout(async()=>{
+    try{
+      const b=await api("build");
+      if(b.building){say("build running… "+Math.round((Date.now()/1000-b.started))+"s");pollBuild();return;}
+      if(b.rc===0){say("build ok ("+b.seconds+"s)");openPreview(true);}
+      else{say("BUILD FAILED rc="+b.rc);document.getElementById("pStat").textContent="build failed:\n"+(b.tail||b.error||"");}
+    }catch(e){pollBuild();}
+  },2500);
+}
+
+// ---- inputs ----
+function scheduleSave(){clearTimeout(saveT);saveT=setTimeout(()=>save(true,true),1800);}
+["f_title","f_desc","f_date","f_image"].forEach(id=>{
+  document.getElementById(id).addEventListener("input",()=>{fieldsToDoc();scheduleSave();});
+});
+document.querySelectorAll("#f_cats input").forEach(c=>c.addEventListener("change",()=>{fieldsToDoc();scheduleSave();}));
+f_draft.addEventListener("change",()=>{fieldsToDoc();scheduleSave();});
+bodyEl.addEventListener("input",scheduleSave);
+bodyEl.addEventListener("blur",()=>fieldsFromDoc(bodyEl.value));
+document.getElementById("btn_save").onclick=()=>save(true,false);
+document.getElementById("btn_pub").onclick=async()=>{
+  if(!CUR)return;
+  await save(false,true);
+  await api("publish",{method:"POST",json:{slug:CUR,pub_date:f_date.value||new Date().toISOString().slice(0,10)}});
+  const p=await api("posts/"+CUR);bodyEl.value=p.content;BASE_MT=p.mtime;fieldsFromDoc(p.content);
+  say("published");refreshList();startBuild();
+};
+document.addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key==="s"){e.preventDefault();save(false,false);}});
+
+// ---- image paste / drop -> upload -> insert at cursor ----
+async function uploadFiles(files){
+  for(const file of files){
+    if(!/\.(jpe?g|png|gif|webp)$/i.test(file.name))continue;
+    const b64=await new Promise(res=>{const r=new FileReader();r.onload=()=>res(r.result.split(",")[1]);r.readAsDataURL(file);});
+    say("uploading "+file.name+"…");
+    const r=await api("upload",{method:"POST",json:{name:file.name,data_b64:b64}});
+    const ins="!["+file.name.replace(/\.[^.]+$/,"")+"]("+r.path+")";
+    const pos=bodyEl.selectionStart??bodyEl.value.length;
+    bodyEl.value=bodyEl.value.slice(0,pos)+"\n\n"+ins+"\n\n"+bodyEl.value.slice(pos);
+    say("inserted "+r.path);
+  }
+  scheduleSave();
+}
+bodyEl.addEventListener("paste",e=>{const fs=[...e.clipboardData.files];if(fs.length){e.preventDefault();uploadFiles(fs);}});
+bodyEl.addEventListener("drop",e=>{const fs=[...e.dataTransfer.files];if(fs.length){e.preventDefault();uploadFiles(fs);}});
+bodyEl.addEventListener("dragover",e=>e.preventDefault());
+
+async function newPost(){
+  const title=prompt("post title");if(!title)return;
+  const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,60);
+  if(!confirm("slug: "+slug))return;
+  try{await api("posts",{method:"POST",json:{slug,title}});await refreshList();open(slug);}catch(e){alert(e.message);}
+}
+
+// ---- boot ----
+(async()=>{
+  CATS=(await api("config")).categories;
+  const wrap=document.getElementById("f_cats");
+  for(const c of CATS){const l=document.createElement("label");l.innerHTML='<input type="checkbox" value="'+c+'"> '+c;wrap.appendChild(l);}
+  await refreshList();
+  setInterval(refreshList,30000);
+})();
+</script>
+</body>
+</html>
