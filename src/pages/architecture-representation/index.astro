@@ -1,0 +1,21 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+import pageCss from "../../assets/page.css?url";
+import kbCss from "../../assets/kb-lib.css?url";
+---
+<SiteLayout title="architecture representation :: library">
+	<link rel="stylesheet" href={pageCss} />
+	<link rel="stylesheet" href={kbCss} />
+	<main class="lib">
+<div class="wrap">
+<div class="zone">
+	<div class="zone-title">ARCHITECTURE REPRESENTATION :: DRA ARCH-REP KB</div>
+	<div class="zone-sub"><span id="lib-count"></span> &nbsp; <a href="/refs/">&lt; references</a></div>
+	<div style="margin:10px 0"><input id="ar-filter" placeholder="/ filter — title, author" style="width:100%;background:#111;color:#ccc;border:1px solid #333;padding:6px 10px;font:inherit"></div>
+	<div id="sections" style="margin-bottom:12px"></div>
+	<div id="library" style="margin-top:10px"></div>
+</div>
+</div>
+	</main>
+	<script is:inline src="/assets/archrep-page.js"></script>
+</SiteLayout>

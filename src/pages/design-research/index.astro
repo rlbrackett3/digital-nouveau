@@ -1,0 +1,23 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+import pageCss from "../../assets/page.css?url";
+import kbCss from "../../assets/kb-lib.css?url";
+---
+<SiteLayout title="design research :: library">
+	<link rel="stylesheet" href={pageCss} />
+	<link rel="stylesheet" href={kbCss} />
+	<main class="lib">
+<div class="wrap">
+<div class="zone">
+	<div class="zone-title">DESIGN RESEARCH :: METHOD · TECHNIQUE · PEDAGOGY</div>
+	<div class="zone-sub"><span id="lib-count"></span> &nbsp; <a href="/books/">&lt; books</a></div>
+	<div class="dim" id="dr-note" style="font-size:.8em;margin:4px 0 8px"></div>
+	<div style="margin:10px 0"><input id="dr-filter" placeholder="/ filter — title, author, venue" style="width:100%;background:#111;color:#ccc;border:1px solid #333;padding:6px 10px;font:inherit"></div>
+	<div id="srcs" style="margin-bottom:8px"></div>
+	<div id="types" style="margin-bottom:12px"></div>
+	<div id="library" style="margin-top:10px"></div>
+</div>
+</div>
+	</main>
+	<script is:inline src="/assets/design-research-page.js"></script>
+</SiteLayout>

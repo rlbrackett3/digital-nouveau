@@ -1,0 +1,2708 @@
+{
+ "generated": "2026-11-28",
+ "count": 386,
+ "entries": [
+  {
+   "author": "Daniel Jacobs (ed.)",
+   "title": "Architecture as Environmental Media: Rendering the Planetary",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=jacobs-environmental-media-rendering-planetary"
+  },
+  {
+   "author": "Branko Kolarevic (ed.)",
+   "title": "Architecture in the Digital Age: Design and Manufacturing",
+   "year": "2003",
+   "section": "refs",
+   "href": "/refs/?open=architecture-in-the-digital-age-design-and-manufacturing"
+  },
+  {
+   "author": "Stéphane Safin (ed.)",
+   "title": "Cognitive Activities in Architectural Design",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=safin-cognitive-activities-architectural-design"
+  },
+  {
+   "author": "Brenda Laurel (ed.)",
+   "title": "Design research: methods and perspectives",
+   "year": "2003",
+   "section": "refs",
+   "href": "/design-research/?open=design-research-methods-and-perspectives"
+  },
+  {
+   "author": "Gihan Karunaratne (ed.)",
+   "title": "Mapping: Narratives, Practices and Spatial Inquiry",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=karunaratne-mapping-narratives-practices"
+  },
+  {
+   "author": "Sotirios Kotsopoulos (ed.)",
+   "title": "Shape Computation: Fifty Years, 1972–2022",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=kotsopoulos-shape-computation-fifty-years"
+  },
+  {
+   "author": "Federica Goffi (ed.)",
+   "title": "The Routledge Companion to Architectural Drawings and Models: From Translating to Archiving, Collecting and Displaying",
+   "year": "2022",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=goffi-routledge-companion-drawings-models"
+  },
+  {
+   "author": "Tania Rossetto (ed.); Laura Lo Presti (ed.)",
+   "title": "The Routledge Handbook of Cartographic Humanities",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=rossettolopresti-cartographic-humanities-handbook"
+  },
+  {
+   "author": "Tsz Yan Ng (interview)",
+   "title": "Concrete, Reformed - The Architectural League of New York",
+   "year": "",
+   "section": "refs",
+   "href": "/refs/?open=concrete-reformed-the-architectural-league-of-new-york"
+  },
+  {
+   "author": "Michael Hensel; Achim Menges (Zotero)",
+   "title": "Architectural Design Profiles: Morphogenesis",
+   "year": "2006",
+   "section": "refs",
+   "href": "/refs/?open=architectural-design-profiles-morphogenesis"
+  },
+  {
+   "author": "Achim Menges (Zotero)",
+   "title": "Computational Design of Spatially Variable Structures",
+   "year": "2011",
+   "section": "refs",
+   "href": "/refs/?open=computational-design-of-spatially-variable-structures"
+  },
+  {
+   "author": "Jonna Lang; Kathryn Shea (Zotero)",
+   "title": "Computational Design: A Handbook for Advanced Design and Engineering",
+   "year": "2017",
+   "section": "refs",
+   "href": "/refs/?open=computational-design-a-handbook-for-advanced-design-and-engineering"
+  },
+  {
+   "author": "Achim Menges (Zotero)",
+   "title": "Computational Fabrication in Architecture",
+   "year": "2011",
+   "section": "refs",
+   "href": "/refs/?open=computational-fabrication-in-architecture"
+  },
+  {
+   "author": "Adam Dayem, Arta Yazdanseta",
+   "title": "From the Eye to the Skin: Architectural Representation Beyond Vision",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=dayem-yazdanseta-eye-to-skin-representation-beyond-vision"
+  },
+  {
+   "author": "Achim Menges; Sean Ahlquist",
+   "title": "Computational design thinking",
+   "year": "2011",
+   "section": "refs",
+   "href": "/refs/?open=computational-design-thinking"
+  },
+  {
+   "author": "Leon Battista Alberti",
+   "title": "De re aedificatoria",
+   "year": "1452",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=alberti-de-re-aedificatoria"
+  },
+  {
+   "author": "Ali AlYousefi",
+   "title": "The Stories of Hassan Fathy: Fictional Expressions of Architectural Ideas",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=alyousefi-hassan-fathy-fictional-expression"
+  },
+  {
+   "author": "Alberto Calderoni; Marianna Ascolese; Luigiemanuele Amabile",
+   "title": "Crafting Knowledge: The Manifold Possibilities of Fragments-Models for Architectural Design Pedagogy",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=calderoniascoleseamabile-fragments-models-crafting-knowledge"
+  },
+  {
+   "author": "Rem Koolhaas / OMA / AMO",
+   "title": "S,M,L,XL",
+   "year": "1995",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=koolhaas-collgraphs-layered-representation"
+  },
+  {
+   "author": "Poul Anderson",
+   "title": "The Corridors of Time",
+   "year": "1965",
+   "section": "scifi",
+   "href": "/books/130-the-corridors-of-time/"
+  },
+  {
+   "author": "Andrew Kudless, Adam Marcus",
+   "title": "Drawing Codes: Experimental Protocols of Architectural Representation",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=drawing-codes-computational-representation"
+  },
+  {
+   "author": "Antonia van Sitter, Hannah Hopewell",
+   "title": "Centring pūrākau as a decolonising force in land-based design in the age of he huringa āhuarangi",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=vansitter-hopewell-purakau-decolonising-land-based-design"
+  },
+  {
+   "author": "Rawan Alamasi; Omar S. Asfour",
+   "title": "Applications of Generative AI in Architectural Design Education: A Systematic Review and Future Insights",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=alamasiasfour-genai-design-education-review"
+  },
+  {
+   "author": "Isaac Asimov",
+   "title": "Foundation Trilogy",
+   "year": "1951",
+   "section": "scifi",
+   "href": "/books/97-foundation-trilogy/"
+  },
+  {
+   "author": "Defry Agatha Ardianta; Yandi Andri Yatmo; Paramita Atmodiwirjo",
+   "title": "Drawing practice: revealing collectivity within architectural complexity",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=ardiantayatmo-collectivity-drawing-inquiry"
+  },
+  {
+   "author": "Margaret Atwood",
+   "title": "MaddAddam",
+   "year": "2013",
+   "section": "scifi",
+   "href": "/books/30-maddaddam/"
+  },
+  {
+   "author": "Margaret Atwood",
+   "title": "Oryx and Crake",
+   "year": "2003",
+   "section": "scifi",
+   "href": "/books/29-oryx-crake/"
+  },
+  {
+   "author": "Margaret Atwood",
+   "title": "The Year of the Flood",
+   "year": "2009",
+   "section": "scifi",
+   "href": "/books/105-the-year-of-the-flood/"
+  },
+  {
+   "author": "Ayşegül Çakan, Gökçeçiçek Savaşır",
+   "title": "A New Materialist Cartography for Converging Architectural Theory to Practice",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=cakan-savasir-new-materialist-cartography"
+  },
+  {
+   "author": "Peter Baldwin",
+   "title": "Allies and Alibies",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=baldwin-allies-and-alibies-palimpsest-drawing"
+  },
+  {
+   "author": "J.G. Ballard",
+   "title": "High-Rise",
+   "year": "1975",
+   "section": "scifi",
+   "href": "/books/57-high-rise/"
+  },
+  {
+   "author": "Iain M. Banks",
+   "title": "Consider Phlebas",
+   "year": "1987",
+   "section": "scifi",
+   "href": "/books/74-consider-phlebas/"
+  },
+  {
+   "author": "Allen Benson",
+   "title": "Documentality of Built Surfaces",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=benson-documentality-built-surfaces"
+  },
+  {
+   "author": "Ömer Faruk Ağırsoy; Francesca Monteleone; Manuela Triggianese; Fabrizia Berlingieri",
+   "title": "Thick Mapping Mobility: A Design-Driven Research for the Architecture of Interchanges",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=agirsoymonteleone-thick-mapping-mobility"
+  },
+  {
+   "author": "Alfred Bester",
+   "title": "The Computer Connection",
+   "year": "1960",
+   "section": "scifi",
+   "href": "/blog/the-computer-connection-alfred-bester/"
+  },
+  {
+   "author": "Daniele Calisi; Stefano Botta",
+   "title": "Drawing as a Form of Thought: The Evolution of Techniques, Methods, and Instruments in Architectural and Artistic Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=calisibotta-drawing-as-form-of-thought"
+  },
+  {
+   "author": "John Brunner",
+   "title": "Stand on Zanzibar",
+   "year": "1968",
+   "section": "scifi",
+   "href": "/books/58-stand-on-zanzibar/"
+  },
+  {
+   "author": "Octavia E. Butler",
+   "title": "Bloodchild",
+   "year": "1984",
+   "section": "scifi",
+   "href": "/books/88-bloodchild/"
+  },
+  {
+   "author": "Octavia E. Butler",
+   "title": "Dawn",
+   "year": "1987",
+   "section": "scifi",
+   "href": "/books/27-dawn/"
+  },
+  {
+   "author": "Octavia E. Butler",
+   "title": "Parable of the Sower & Parable of the Talents",
+   "year": "1993, 1998",
+   "section": "scifi",
+   "href": "/blog/skyfi-october-2020-parable-of-the-sower-octavia-butler/"
+  },
+  {
+   "author": "Octavia E. Butler",
+   "title": "Parable of the Talents",
+   "year": "1998",
+   "section": "scifi",
+   "href": "/blog/skyfi-october-2020-parable-of-the-sower-octavia-butler/"
+  },
+  {
+   "author": "Matias del Campo",
+   "title": "Architecture and the Ontology of Inference",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=delcampo-ontology-of-inference"
+  },
+  {
+   "author": "Elisabetta Canepa",
+   "title": "Towards a Language of Atmosphere: Drawing-Based Approaches to Investigating Affective Architectural Experience",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=canepa-language-atmosphere-drawing"
+  },
+  {
+   "author": "Orson Scott Card",
+   "title": "Children of the Mind",
+   "year": "1996",
+   "section": "scifi",
+   "href": "/books/102-children-of-the-mind/"
+  },
+  {
+   "author": "Orson Scott Card",
+   "title": "Ender's Game",
+   "year": "1985",
+   "section": "scifi",
+   "href": "/books/99-enders-game/"
+  },
+  {
+   "author": "Orson Scott Card",
+   "title": "Speaker for the Dead",
+   "year": "1986",
+   "section": "scifi",
+   "href": "/books/100-speaker-for-the-dead/"
+  },
+  {
+   "author": "Orson Scott Card",
+   "title": "Xenocide",
+   "year": "1991",
+   "section": "scifi",
+   "href": "/books/101-xenocide/"
+  },
+  {
+   "author": "M. R. Carey",
+   "title": "The Girl with All the Gifts",
+   "year": "2014",
+   "section": "scifi",
+   "href": "/books/109-the-girl-with-all-the-gifts/"
+  },
+  {
+   "author": "Mario Carpo",
+   "title": "Beyond Digital: Design and Automation at the End of Modernity",
+   "year": "2023",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=carpo-beyonddigital-computational-making"
+  },
+  {
+   "author": "Fabrizio Gay; Irene Cazzaro",
+   "title": "Meta-Design, Figure and Style between Drawing and Generative AI",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=gaycazzaro-meta-design-drawing-generative-ai"
+  },
+  {
+   "author": "Ceren Cekmez",
+   "title": "Drawing beyond ruins: Speculative spatial practices in contested spaces",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=cekmez-drawing-beyond-ruins"
+  },
+  {
+   "author": "Marianna Charitonidou",
+   "title": "Architectural Drawings as Investigating Devices: Architecture's Changing Scope in the 20th Century",
+   "year": "2023",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=charitonidou-investigating-devices-drawings"
+  },
+  {
+   "author": "Ted Chiang",
+   "title": "Story of Your Life",
+   "year": "1998",
+   "section": "scifi",
+   "href": "/books/76-story-of-your-life/"
+  },
+  {
+   "author": "John Chilton",
+   "title": "39 etc… : Heinz Isler’s infinite spectrum of new shapes for shells",
+   "year": "2009",
+   "section": "refs",
+   "href": "/refs/?open=etc-heinz-islers-infinite-spectrum-of-new-shapes-for-shells"
+  },
+  {
+   "author": "Francis D.K. Ching",
+   "title": "Architecture: Form, Space, and Order",
+   "year": "2023",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=ching-form-space-order"
+  },
+  {
+   "author": "Francis D.K. Ching",
+   "title": "Design Drawing",
+   "year": "1997",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=ching-design-drawing"
+  },
+  {
+   "author": "Chuloh Jung; ChenYu Chiu",
+   "title": "The persistence of Beaux-Arts epistemologies: Analysis, projection, and synthesis in contemporary architectural pedagogy",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=jungchiu-beauxarts-epistemologies"
+  },
+  {
+   "author": "Ciera Hanson; Xiaotong Liu; Mike Christenson",
+   "title": "Reframing BIM: Toward Epistemic Resilience in Existing-Building Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=bim-epistemic-resilience"
+  },
+  {
+   "author": "Shannon Christenson",
+   "title": "Theories and Practices of Architectural Representation",
+   "year": "2019",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=christenson-theories-practices"
+  },
+  {
+   "author": "Ciera Hanson, Xiaotong Liu, Mike Christenson",
+   "title": "Reframing BIM: Toward Epistemic Resilience in Existing-Building Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=03-bim-epistemic-resilience"
+  },
+  {
+   "author": "Liu Cixin",
+   "title": "The Three-Body Problem",
+   "year": "2008 (Chinese, 三体), 2014 (English, Galaxy Press)",
+   "section": "scifi",
+   "href": "/books/48-three-body-problem/"
+  },
+  {
+   "author": "Arthur C. Clarke",
+   "title": "Rendezvous with Rama",
+   "year": "1973",
+   "section": "scifi",
+   "href": "/books/45-rendezvous-with-rama/"
+  },
+  {
+   "author": "Hal Clement",
+   "title": "Mission of Gravity",
+   "year": "1953",
+   "section": "scifi",
+   "href": "/books/80-mission-of-gravity/"
+  },
+  {
+   "author": "Jonas Coersmeier",
+   "title": "Material and Artificial Intelligence in Architecture",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=coersmeier-material-ai-architecture"
+  },
+  {
+   "author": "Nick Cole",
+   "title": "The Old Man and the Wasteland",
+   "year": "2011",
+   "section": "scifi",
+   "href": "/books/96-the-old-man-and-the-wasteland/"
+  },
+  {
+   "author": "Colin Allen, Paul Irwin",
+   "title": "Practice, Education, Representation",
+   "year": "2009",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=allen-practice"
+  },
+  {
+   "author": "Fabio Colonnese",
+   "title": "Full-scale models digitalisation in Christian Kerez's design process",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=colonnese-kerez-fullscale-models-digitalisation"
+  },
+  {
+   "author": "Committee on Conceptual Frameworks for New K-12 Science Education Standards, National Research Council",
+   "title": "A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas",
+   "year": "2013",
+   "section": "refs",
+   "href": "/design-research/?open=a-framework-for-k-12-science-education-practices-crosscutting-concepts-and-core"
+  },
+  {
+   "author": "Anca Matyiku; Chad Connery",
+   "title": "Adjective Constructions",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=matyikuconnery-adjective-constructions-remote-drawing"
+  },
+  {
+   "author": "James S.A. Corey",
+   "title": "Leviathan Wakes",
+   "year": "2011",
+   "section": "scifi",
+   "href": "/books/98-leviathan-wakes/"
+  },
+  {
+   "author": "Cottini, A.; Laiali, F.",
+   "title": "From Designing Form to Designing Behaviour: Interactive Space, Scripting and Digital Figure in XR Environments",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=cottinilaiali-code-as-procedural-drawing"
+  },
+  {
+   "author": "Richard Coyne",
+   "title": "Rethinking AI and Design in Light of the Hermeneutical Legacy of Adrian Snodgrass",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=coyne-hermeneutical-legacy-ai-design"
+  },
+  {
+   "author": "Aisling Cremin",
+   "title": "Drawing air workshop: drawing attention to air in architectural education",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=cremin-drawing-air-invisible-air-pedagogy"
+  },
+  {
+   "author": "Justin Cronin",
+   "title": "The Passage",
+   "year": "2010",
+   "section": "scifi",
+   "href": "/books/110-the-passage/"
+  },
+  {
+   "author": "Nigel Cross",
+   "title": "Designerly ways of knowing",
+   "year": "2024",
+   "section": "refs",
+   "href": "/design-research/?open=designerly-ways-of-knowing"
+  },
+  {
+   "author": "Cunningham, Lauren Kate; Seo, Kyung Wook",
+   "title": "Building barcodes: measuring the multi-sensory dimension of architecture",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=cunninghamseo-building-barcodes-sensory-measurement"
+  },
+  {
+   "author": "Luca D'Elia",
+   "title": "A designed generation: Maker's maturity and social responsibility",
+   "year": "",
+   "section": "refs",
+   "href": "/refs/?open=a-designed-generation-makers-maturity-and-social-responsibility"
+  },
+  {
+   "author": "Carlotta Darò",
+   "title": "Immersive design studio, a field study on Gramazio and Kohler research",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=daro-immersive-studio-genealogy"
+  },
+  {
+   "author": "Francesca Maria Ugliotti; Muhammad Daud",
+   "title": "From Drawing to Action: Experiential Representation for Technical Training",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=ugliottidaud-drawing-to-action-experiential-representation"
+  },
+  {
+   "author": "David Burrows, John Cussans, Dean Kenning, Mary Yacoob",
+   "title": "Drawing Analogies: Diagrams in Art, Theory and Practice",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=burrowscussanskenning-drawing-analogies-diagrammatic-reasoning"
+  },
+  {
+   "author": "Don Thomas Deere",
+   "title": "The Invention of Order: On the Coloniality of Space",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=deere-invention-of-order-coloniality-space"
+  },
+  {
+   "author": "Samuel R. Delany",
+   "title": "Babel-17",
+   "year": "1966",
+   "section": "scifi",
+   "href": "/books/71-babel-17/"
+  },
+  {
+   "author": "Samuel R. Delany",
+   "title": "Dhalgren",
+   "year": "1975",
+   "section": "scifi",
+   "href": "/books/69-dhalgren/"
+  },
+  {
+   "author": "Samuel R. Delany",
+   "title": "Nova",
+   "year": "1968",
+   "section": "scifi",
+   "href": "/books/73-nova/"
+  },
+  {
+   "author": "Samuel R. Delany",
+   "title": "Triton",
+   "year": "1976",
+   "section": "scifi",
+   "href": "/books/72-triton/"
+  },
+  {
+   "author": "Devilat, Bernadette; Lanuza, Felipe",
+   "title": "3D Laser Scanning Representation in Architecture: The Place of The Record",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=devillanuza-laser-scanning-place-of-the-record"
+  },
+  {
+   "author": "Philip K. Dick",
+   "title": "Ubik",
+   "year": "1969",
+   "section": "scifi",
+   "href": "/books/38-ubik/"
+  },
+  {
+   "author": "Dilaveroğlu, B.",
+   "title": "Buildings as macro-cognitive artefacts: Material engagement theory and the architecture of thinking-through-things, the case of Moriyama House",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=dilaveroglu-buildings-as-macro-cognitive-artefacts"
+  },
+  {
+   "author": "Rebecca Disney",
+   "title": "Affective Drawing: Enquiring into place and a place",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=disney-affective-drawing-correspondence"
+  },
+  {
+   "author": "Cory Doctorow",
+   "title": "Walkaway",
+   "year": "2017",
+   "section": "scifi",
+   "href": "/books/111-walkaway/"
+  },
+  {
+   "author": "Dorian Wiszniewski, C. Pierce",
+   "title": "Re-appropriating Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=wiszniewski-pierce-re-appropriating-representation"
+  },
+  {
+   "author": "Hila David; Jonathan Dortheimer",
+   "title": "The changing role of diagrams in architectural publications: From creative to communicative",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=daviddortheimer-diagrams-creative-to-communicative"
+  },
+  {
+   "author": "Avishek Das; Begüm Saral; Lidia Atanasova; Tizian Rein; Kathrin Dörfler",
+   "title": "Translating intention: AI-assisted model generation for collaborative human-robot construction",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=das-translating-intention-human-robot-construction"
+  },
+  {
+   "author": "Greg Egan",
+   "title": "Schild's Ladder",
+   "year": "2002",
+   "section": "scifi",
+   "href": "/books/104-schilds-ladder/"
+  },
+  {
+   "author": "Elizabeth Merrill, Nele De Raedt (eds.)",
+   "title": "Practices of Copying in Early Modern European Architecture (1400–1700)",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=merrill-deraedt-practices-of-copying"
+  },
+  {
+   "author": "Harlan Ellison",
+   "title": "The Beast That Shouted Love at the Heart of the World",
+   "year": "1969",
+   "section": "scifi",
+   "href": "/books/129-the-beast-that-shouted-love/"
+  },
+  {
+   "author": "Steve Erickson",
+   "title": "Shadowbahn",
+   "year": "2017",
+   "section": "scifi",
+   "href": "/blog/skyfi-september-2019-shadowbahn-by-steve-erickson/"
+  },
+  {
+   "author": "Robin Evans",
+   "title": "Architectural Projection",
+   "year": "1989",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=evans-architectural-projection"
+  },
+  {
+   "author": "Robin Evans",
+   "title": "In Front of Lines",
+   "year": "1984",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=evans-in-front-of-lines"
+  },
+  {
+   "author": "Robin Evans",
+   "title": "Translations from Drawing to Building: Reflections on the Miesian Drawing",
+   "year": "1997",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=evans-translations"
+  },
+  {
+   "author": "Branko Kolarevic (Zotero; not confirmed externally)",
+   "title": "02 Digital Morphogenesis",
+   "year": "2003",
+   "section": "refs",
+   "href": "/refs/?open=digital-morphogenesis"
+  },
+  {
+   "author": "Fabrizio Gay, Irene Cazzaro",
+   "title": "Meta-Design, Figure and Style between Drawing and Generative AI",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=gay-cazzaro-meta-design-figure-generative-ai"
+  },
+  {
+   "author": "Trygve Faste; Haakon Faste",
+   "title": "DEMYSTIFYING “DESIGN RESEARCH”:",
+   "year": "2012",
+   "section": "refs",
+   "href": "/design-research/?open=demystifying-design-research"
+  },
+  {
+   "author": "Maria Fedorchenko",
+   "title": "Cities of Specters, Transfers and Atopia: The Research-Design Studio Experiment",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=fedorchenko-cities-of-specters-meta-drawings"
+  },
+  {
+   "author": "Judit Ferencz",
+   "title": "Drawing Robin Hood Gardens: Reportage illustration as an architectural research method",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=ferencz-reportage-drawing-robinhoodgardens"
+  },
+  {
+   "author": "Michel Foucault",
+   "title": "The Order of Things",
+   "year": "1966",
+   "section": "scifi",
+   "href": "/books/70-the-order-of-things/"
+  },
+  {
+   "author": "Kenneth Frampton",
+   "title": "Towards a Critical Regionalism: Six Points for an Architecture of Resistance",
+   "year": "1983",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=frampton-critical-regionalism-representation"
+  },
+  {
+   "author": "Marco Frascari",
+   "title": "Eleven Exercises in the Art of Architectural Drawing: Slow Food for the Architect's Imagination",
+   "year": "2011",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=frascari-eleven-exercises-drawing-theory"
+  },
+  {
+   "author": "Hélène Frichot",
+   "title": "Five Lessons in a Ficto-Critical Approach to Design Research Practice",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=frichot-ficto-critical-design-research"
+  },
+  {
+   "author": "Neil Gaiman",
+   "title": "American Gods",
+   "year": "2001",
+   "section": "scifi",
+   "href": "/books/108-american-gods/"
+  },
+  {
+   "author": "Mélina Skouras; Bernhard Thomaszewski; Peter Kaufmann; Akash Garg",
+   "title": "Designing inflatable structures",
+   "year": "2014",
+   "section": "refs",
+   "href": "/refs/?open=designing-inflatable-structures"
+  },
+  {
+   "author": "George Stiny, James Gips",
+   "title": "Rules and Meaning in Design Grammars — Shape Grammar Foundations",
+   "year": "1972",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=stiny-gips-shape-grammar"
+  },
+  {
+   "author": "Tiziana Proietti; Sergei Gepshtein",
+   "title": "Vision Training for Designers",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=proiettigepshtein-vision-training-designers"
+  },
+  {
+   "author": "Ghang Lee, Sejin Park, Soo-in Yang",
+   "title": "Artifact-driven LLM integration for mouseless design workflow in architecture",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=lee-mouseless-design-workflow"
+  },
+  {
+   "author": "William Gibson",
+   "title": "Agency",
+   "year": "2020",
+   "section": "scifi",
+   "href": "/blog/skyfi-april-2020-agency-by-william-gibson/"
+  },
+  {
+   "author": "William Gibson",
+   "title": "Count Zero",
+   "year": "1986",
+   "section": "scifi",
+   "href": "/books/16-count-zero/"
+  },
+  {
+   "author": "William Gibson",
+   "title": "Idoru",
+   "year": "1996",
+   "section": "scifi",
+   "href": "/books/17-idoru/"
+  },
+  {
+   "author": "William Gibson",
+   "title": "Neuromancer",
+   "year": "1984",
+   "section": "scifi",
+   "href": "/books/09-neuromancer/"
+  },
+  {
+   "author": "William Gibson",
+   "title": "The Peripheral",
+   "year": "2014",
+   "section": "scifi",
+   "href": "/books/18-peripheral/"
+  },
+  {
+   "author": "Ramona Loffredo; Elena Girelli",
+   "title": "Historical City and Visual Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=historical-city-visual-representation"
+  },
+  {
+   "author": "Glinskaya, M.",
+   "title": "Virtual Urbanism: An AI-driven framework for quantifying urban identity. A Tokyo-based pilot study using diffusion-generated synthetic environments",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=glinskaya-virtual-urbanism-quantified-identity"
+  },
+  {
+   "author": "Joseph Godlewski",
+   "title": "The Architecture of the Bight of Biafra: Spatial Entanglements",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=godlewski-architecture-bight-biafra-spatial-representation"
+  },
+  {
+   "author": "Patricia Guaita",
+   "title": "Notes on the architectural sketchbook: Body, memory and life",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=guaita-sketchbook-body-memory-life"
+  },
+  {
+   "author": "Ksenia Nikolaeva; Mirko Guaralda",
+   "title": "Natural Language Designing: Language as a Design Medium in Architectural Education",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=nikolaevaguaralda-natural-language-designing"
+  },
+  {
+   "author": "Ursula K. Le Guin",
+   "title": "The Dispossessed",
+   "year": "1974",
+   "section": "scifi",
+   "href": "/books/23-dispossessed/"
+  },
+  {
+   "author": "Ursula K. Le Guin",
+   "title": "The Lathe of Heaven",
+   "year": "1971",
+   "section": "scifi",
+   "href": "/books/24-lathe-of-heaven/"
+  },
+  {
+   "author": "Ursula K. Le Guin",
+   "title": "The Left Hand of Darkness",
+   "year": "1969",
+   "section": "scifi",
+   "href": "/books/77-the-left-hand-of-darkness/"
+  },
+  {
+   "author": "Ursula K. Le Guin",
+   "title": "The Word for World Is Forest",
+   "year": "1972 (novella), 1976 (expanded novel)",
+   "section": "scifi",
+   "href": "/books/79-the-word-for-world-is-forest/"
+  },
+  {
+   "author": "Sue Ferguson Gussow",
+   "title": "Architects Draw",
+   "year": "2008",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=gussow-architects-draw"
+  },
+  {
+   "author": "Buşra Gürdağ",
+   "title": "A Bibliographic Analysis of Studies on Architectural Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=gurdag-bibliometric-field-map"
+  },
+  {
+   "author": "Peter F. Hamilton",
+   "title": "Deceivers",
+   "year": "1988",
+   "section": "scifi",
+   "href": "/blog/reflections-on-deceivers-by-alfred-bester/"
+  },
+  {
+   "author": "Donna J. Haraway",
+   "title": "Staying with the Trouble",
+   "year": "2016",
+   "section": "scifi",
+   "href": "/books/55-staying-with-the-trouble/"
+  },
+  {
+   "author": "Alexandros Haridis",
+   "title": "Kant's Free Play and Aesthetic Judgment in Architecture: A New Interpretation as Visual Calculating",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=haridis-kant-free-play-visual-calculating"
+  },
+  {
+   "author": "Robert A. Heinlein",
+   "title": "All You Zombies",
+   "year": "1959",
+   "section": "scifi",
+   "href": "/books/42-all-you-zombies/"
+  },
+  {
+   "author": "Robert A. Heinlein",
+   "title": "By His Bootstraps",
+   "year": "1941",
+   "section": "scifi",
+   "href": "/books/41-by-his-bootstraps/"
+  },
+  {
+   "author": "Robert A. Heinlein",
+   "title": "Stranger in a Strange Land",
+   "year": "1961",
+   "section": "scifi",
+   "href": "/books/43-stranger-in-a-strange-land/"
+  },
+  {
+   "author": "John Hejduk",
+   "title": "The Diamond Catalog",
+   "year": "1985",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=hejduk-diamond-catalog"
+  },
+  {
+   "author": "Jason Heller",
+   "title": "Strange Stars",
+   "year": "2018",
+   "section": "scifi",
+   "href": "/blog/skyfi-july-2019-strange-stars/"
+  },
+  {
+   "author": "Frank Herbert",
+   "title": "Dune",
+   "year": "1965",
+   "section": "scifi",
+   "href": "/books/50-dune/"
+  },
+  {
+   "author": "Frank Herbert",
+   "title": "Dune Messiah",
+   "year": "1969",
+   "section": "scifi",
+   "href": "/books/51-dune-messiah/"
+  },
+  {
+   "author": "Cat Hope",
+   "title": "Drawing Sound in Space: Digital Spatial Notation as Constitutive Audiovisuality",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=hope-drawing-sound-spatial-notation"
+  },
+  {
+   "author": "Michel Houellebecq",
+   "title": "The Possibility of an Island",
+   "year": "2005",
+   "section": "scifi",
+   "href": "/books/117-possibility-of-an-island/"
+  },
+  {
+   "author": "Ludwig Hovestadt",
+   "title": "On Digital Architecture in Ten Books",
+   "year": "2022",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=hovestadt-digital-architecture-treatise"
+  },
+  {
+   "author": "Sheng-Yang Huang",
+   "title": "From Parametric Determinism to Emergent Fusion: Data-Curated Style Control in Connectionist Architecture",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=huang-connectionist-architecture"
+  },
+  {
+   "author": "Mikhael Johanes; Jeffrey Huang",
+   "title": "Latent distribution: Measuring floor plan typicality with isovist representation learning",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=johaneshuang-isovist-latent-typicality"
+  },
+  {
+   "author": "Sheng-Yang Huang",
+   "title": "The Connectionist Turn: How Contemporary Generative AI Reshapes Architectural Rationality",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=huang-connectionist-turn-architectural-rationality"
+  },
+  {
+   "author": "Yesol Park; Jakub Krukar; Martin Brösamle; John Gero; Christoph Hölscher",
+   "title": "Interpreting Architectural Drawings: The Role of Gaze and Gestures in Cognitive Offloading",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=parkcognitive-offloading-gaze-gestures-reading"
+  },
+  {
+   "author": "Aminreza Iranmanesh",
+   "title": "Reflection in co-action: AI joins the crit",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=iranmanesh-reflection-in-co-action-crit"
+  },
+  {
+   "author": "Aminreza Iranmanesh",
+   "title": "Reflection in co-action: AI joins the critical conversation in design education",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=iranmanesh-reflection-in-co-action"
+  },
+  {
+   "author": "Pelin Işık",
+   "title": "The Meanings Attributed to Representation in Architecture",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=isik-meanings-attributed-representation-architecture"
+  },
+  {
+   "author": "N.K. Jemisin",
+   "title": "The City We Became",
+   "year": "2020",
+   "section": "scifi",
+   "href": "/books/64-city-we-became/"
+  },
+  {
+   "author": "N.K. Jemisin",
+   "title": "The Fifth Season",
+   "year": "2015",
+   "section": "scifi",
+   "href": "/books/31-fifth-season/"
+  },
+  {
+   "author": "N.K. Jemisin",
+   "title": "The Obelisk Gate",
+   "year": "2016",
+   "section": "scifi",
+   "href": "/books/33-obelisk-gate/"
+  },
+  {
+   "author": "N.K. Jemisin",
+   "title": "The Stone Sky",
+   "year": "2017",
+   "section": "scifi",
+   "href": "/books/34-the-stone-sky/"
+  },
+  {
+   "author": "Corinna Jenal",
+   "title": "The Other Side of the Eco-Island: Exploring the Heuristic Potential of Inverse Cartography",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=jenal-inverse-cartography-heuristic"
+  },
+  {
+   "author": "Jesse LeCavalier, Charlotte Malterre-Barthes, Deane Simpson",
+   "title": "Closer to Things: Drawing Practices as Spatial Research",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=closer-to-things-drawing-spatial-research"
+  },
+  {
+   "author": "Jill Journeaux, Simon Woolham (eds.)",
+   "title": "Drawing as Placemaking: Environment, History and Identity",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=woolham-journeaux-drawing-as-placemaking"
+  },
+  {
+   "author": "Ephraim Joris",
+   "title": "Territorial inscription: Drawing as incision in speculative architecture",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=joris-territorial-inscription-drawing-as-incision"
+  },
+  {
+   "author": "José Carlos López Cervantes, Cintya Eva Sánchez Morales",
+   "title": "Design in the Age of Predictive Architecture: From Digital Models to Parametric Code to Latent Space",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=predictive-architecture-plausibility-gap"
+  },
+  {
+   "author": "Sanghoon Jung",
+   "title": "Visually Sustainable but Spatially Broken? A Two-Level Assessment of How Generative AI Encodes Sustainable Urban Design Principles",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=visual-greenwashing-representational-distortion"
+  },
+  {
+   "author": "Manjusha K.A.",
+   "title": "Cartographies of Control and Care: Colonial Archives, Postcolonial Land Alienation, and the Reclamation of Indigenous Spatial Epistemologies in Attappady",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=attappady-cartographies-control-care-indigenous-spatial-epistemologies"
+  },
+  {
+   "author": "Kafili, Dorsa; Brennan, Annmarie",
+   "title": "Enactive Sight: The Intersection of Architectural Space and Cinematic Camerawork in Videogame Visualisations",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=kafilibrennan-enactive-sight-videogame-camerawork"
+  },
+  {
+   "author": "Burçe Karadağ; Nurbin Paker Kahvecioğlu",
+   "title": "Exploring the Space of Representation in Architectural Practice: Media in the Work of Diller Scofidio + Renfro",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=karadagpaker-space-of-representation-media"
+  },
+  {
+   "author": "Inge Goudsmit; Maria Kaika",
+   "title": "The Drawing is Not the Building: A Cartographer's Gaze on Architectural Drawings",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=goudsmitkaika-cartographers-gaze"
+  },
+  {
+   "author": "Kassab, M.; Jung, C.",
+   "title": "Architectural Memory between Phenomenology and Critical Theory: A Comparative Framework",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=kassabjung-architectural-memory-double-exposure"
+  },
+  {
+   "author": "Hamid Amouzad Khalili",
+   "title": "The Cinema of Béla Tarr: The Architectonics of Time, Movement and Hapticity",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=amouzadkhalili-slow-cinema-architectonics-hapticity"
+  },
+  {
+   "author": "Büşra Gürdağ; Duygu Koca",
+   "title": "Rethinking the Relationship Between Architectural Representation and Spatial Experience Through the 12th International Architecture Exhibition",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=gurdagkoca-experiential-qualities-venice-biennale"
+  },
+  {
+   "author": "Daniel Koehler",
+   "title": "Compositional Intelligence: Architectural Typology Through Generative AI",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=koehler-compositional-intelligence"
+  },
+  {
+   "author": "Immanuel Koh",
+   "title": "Neural Tectonics",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=koh-neural-tectonics"
+  },
+  {
+   "author": "Hooman Koliji",
+   "title": "Architectural Representation in Persian Miniatures",
+   "year": "2021",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=koliji-persian-miniatures-architectural-representation"
+  },
+  {
+   "author": "Rosalind Krauss",
+   "title": "Sculpture in the Expanded Field",
+   "year": "1979",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=krauss-expanded-field"
+  },
+  {
+   "author": "Robert Kroese",
+   "title": "The Big Sheep",
+   "year": "2016",
+   "section": "scifi",
+   "href": "/books/118-the-big-sheep/"
+  },
+  {
+   "author": "Lucien Kroll",
+   "title": "The Image in Architectural Representation (1951–2008)",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=kroll-image-morphological-representation"
+  },
+  {
+   "author": "Whitley Strieber & James Kunetka",
+   "title": "Nature's End",
+   "year": "1986",
+   "section": "scifi",
+   "href": "/books/88-natures-end/"
+  },
+  {
+   "author": "Kwanmuang, Napat; Khosakitchalert, Chavanont; Amornvet, Kanyagon; Kupwiwat, Chi-tathon",
+   "title": "Reframing architectural classification as representation: Perceptual, structural, and hybrid encodings under small-data conditions",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=kwanmuang-classification-as-representation-encoding-triad"
+  },
+  {
+   "author": "Valentin Senk; Mohammad Ghazanfari; Shervin Rasoulzadeh; Khrystyna Vasylevska; Balint Istvan Kovacs; Soroosh Mortezapoor; Emanuel Vonach; Iva Kovacic; Josef Füssl; Hannes Kaufmann; Markus Königsberger",
+   "title": "HeXA: Haptic-enhanced eXtended reality framework for material-informed Architectural design",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=senk-hexa-haptic-xr-structural-design"
+  },
+  {
+   "author": "Fabrizio Banfi; Marta Pela; Cosimo Landi",
+   "title": "Cyber Representation in Experimental Architectural Restoration: Integrating HBIM, As-Designed BIM, and VR in a Multilevel and Multitemporal Immersive Ecosystem",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=banfipelalandi-cyber-representation-immersive-restoration"
+  },
+  {
+   "author": "Andreas Lechner",
+   "title": "Counterintuitive typologies: Bernhard Ogrisek's drawing of peripheral intelligence in Greater Graz",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=lechner-counterintuitive-typologies-peripheral-intelligence"
+  },
+  {
+   "author": "Cameron McEwan; Andreas Lechner",
+   "title": "Drawing Out the Imaginal Periphery: Towards a Theory",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=mcewanlechner-imaginal-periphery-drawing-theory"
+  },
+  {
+   "author": "Ann Leckie",
+   "title": "Ancillary Justice",
+   "year": "2013",
+   "section": "scifi",
+   "href": "/blog/skyfi-april-2019-waning-dune-into-ancillary-justice/"
+  },
+  {
+   "author": "Ann Leckie",
+   "title": "Ancillary Mercy",
+   "year": "2015",
+   "section": "scifi",
+   "href": "/books/22-ancillary-mercy/"
+  },
+  {
+   "author": "Ann Leckie",
+   "title": "Ancillary Sword",
+   "year": "2014",
+   "section": "scifi",
+   "href": "/books/21-ancillary-sword/"
+  },
+  {
+   "author": "Ann Leckie",
+   "title": "Provenance",
+   "year": "2017",
+   "section": "scifi",
+   "href": "/books/82-provenance/"
+  },
+  {
+   "author": "Jin Mi Lee",
+   "title": "Embodied Learning in Architecture: A Design Studio Model Utilizing Extended Reality",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=lee-embodied-learning-xr-studio"
+  },
+  {
+   "author": "Yoon Ha Lee",
+   "title": "Hexarchate Stories",
+   "year": "2019",
+   "section": "scifi",
+   "href": "/books/84-hexarchate-stories/"
+  },
+  {
+   "author": "Yoon Ha Lee",
+   "title": "Ninefox Gambit",
+   "year": "2016",
+   "section": "scifi",
+   "href": "/blog/skyfi-december-2019-ninefox-gambit/"
+  },
+  {
+   "author": "Yoon Ha Lee",
+   "title": "Raven Stratagem",
+   "year": "2017",
+   "section": "scifi",
+   "href": "/books/46-raven-stratagem/"
+  },
+  {
+   "author": "Yoon Ha Lee",
+   "title": "Revenant Gun",
+   "year": "2018",
+   "section": "scifi",
+   "href": "/books/47-revenant-gun/"
+  },
+  {
+   "author": "Stanisław Lem",
+   "title": "Solaris",
+   "year": "1961",
+   "section": "scifi",
+   "href": "/books/44-solaris/"
+  },
+  {
+   "author": "Xinchen Li; Alessio Martino; Filiberto Chiabrando; Xiang Li",
+   "title": "Photogrammetry and 3D Gaussian Splatting for Cultural Heritage. Pros, Cons and Main Differences",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=limartinochiabrando-photogrammetry-vs-3dgs"
+  },
+  {
+   "author": "Ulrika Wänström Lindh",
+   "title": "Participatory Drawing Methodology for Light in Architecture: Drawing Experienced Space",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=wanstromlindh-drawing-experienced-space-participatory"
+  },
+  {
+   "author": "Yang Yu; Ding Wen Bao; Yuqian Liu",
+   "title": "Comparative analysis of image control workflows in generative AI for architectural design: a FLUX.1-based study",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=yubaoliu-flux-image-control-consistency"
+  },
+  {
+   "author": "Kieran Sagar Parikh; Jose Luis Garcia del Castillo y Lopez",
+   "title": "ARCH-B: Architectural Representation, Comprehension and Hierarchy Benchmark",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=arch-b-cross-representational-comprehension-benchmark"
+  },
+  {
+   "author": "H. P. Lovecraft",
+   "title": "At the Mountains of Madness",
+   "year": "1936",
+   "section": "scifi",
+   "href": "/books/93-mountains-of-madness/"
+  },
+  {
+   "author": "H. P. Lovecraft",
+   "title": "The Call of Cthulhu",
+   "year": "1928",
+   "section": "scifi",
+   "href": "/books/94-call-of-cthulhu/"
+  },
+  {
+   "author": "H. P. Lovecraft",
+   "title": "The Dream-Quest of Unknown Kadath",
+   "year": "1943",
+   "section": "scifi",
+   "href": "/books/95-dream-quest-unknown-kadath/"
+  },
+  {
+   "author": "Luigini, A.",
+   "title": "Beyond the Game. Towards a Methodological Model for Applied Games in Heritage Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=luigini-beyond-the-game-applied-games-heritage-representation"
+  },
+  {
+   "author": "Jorge Pablo Aguilar Zavaleta; Maria Laura Lopez Luna",
+   "title": "From the Drawing Board to the Prompt: A Systemic Review of Architectural Representation Paradigms between Analogy, Digital Rendering, and Artificial Intelligence Generation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=drawingboardtoprompt-paradigm-review"
+  },
+  {
+   "author": "Luo, Jing; Shi, Jingwen; Wei, Jiaqi",
+   "title": "Cognitive mapping and map-making: An alternative digital model for the interpretation and presentation of historic urban district",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=luoshiwei-cognitive-twin-contested-authenticity"
+  },
+  {
+   "author": "Saba Fattahi Tabasi; Fred Fialho Leandro Alves Teixeira; Dan Luo",
+   "title": "Human–AI collaboration in architectural design: Interaction, design process and controllability",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=fattahitabasi-controllability-human-ai-review"
+  },
+  {
+   "author": "Greg Lynn",
+   "title": "Animate form",
+   "year": "1999",
+   "section": "refs",
+   "href": "/refs/?open=animate-form"
+  },
+  {
+   "author": "López Garrido, Gonzalo José",
+   "title": "Argumentative Analytical Drawing. A pedagogical tool for architectural repair",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=lopezgarrido-argumentative-analytical-drawing"
+  },
+  {
+   "author": "Aleksei Kondratenko; Mussie Birhane; Houssame E. Hsain; Guido Maciocci",
+   "title": "AECV-Bench: Benchmarking Multimodal Models on Architectural and Engineering Drawings Understanding",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=aecv-bench-drawing-literacy-benchmark"
+  },
+  {
+   "author": "Sergei Gepshtein; Jeff Malpas",
+   "title": "Horizons and thresholds: boundary and representation in architecture and science",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=gepshteinmalpas-boundary-horizon-threshold"
+  },
+  {
+   "author": "Lev Manovich",
+   "title": "From Representation to Prediction: Theorising the AI Image",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=manovich-from-representation-to-prediction-ai-image"
+  },
+  {
+   "author": "Carlos L. Marcos",
+   "title": "Complexity, Digital Consciousness and Open Form: A New Design Paradigm",
+   "year": "2010",
+   "section": "refs",
+   "href": "/refs/?open=complexity-digital-consciousness-and-open-form-a-new-design-paradigm"
+  },
+  {
+   "author": "Marian Macken, Carl Douglas",
+   "title": "Bodies and Space in Architectural Drawing: Line, Movement and Scale",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=bodies-space-embodied-drawing"
+  },
+  {
+   "author": "Arkady Martine",
+   "title": "A Desolation Called Peace",
+   "year": "2021",
+   "section": "scifi",
+   "href": "/books/83-a-desolation-called-peace/"
+  },
+  {
+   "author": "Arkady Martine",
+   "title": "A Memory Called Empire",
+   "year": "2015",
+   "section": "scifi",
+   "href": "/books/60-memory-called-empire/"
+  },
+  {
+   "author": "Martins, Ivo; Tavares, André",
+   "title": "The elusive intertidal: Wave forms and coastal dynamics through architectural representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=martinstavares-elusive-intertidal-coastal-dynamics"
+  },
+  {
+   "author": "Marilou McCullough (Zotero; possibly Malcolm McCullough)",
+   "title": "Abstracting the Message",
+   "year": "1995",
+   "section": "refs",
+   "href": "/refs/?open=abstracting-the-message"
+  },
+  {
+   "author": "Paul McEuen",
+   "title": "Spiral",
+   "year": "2011",
+   "section": "scifi",
+   "href": "/books/119-the-spiral/"
+  },
+  {
+   "author": "Melek Kılınç, Ahmet Tercan",
+   "title": "Representing the field of architectural representation: A Kraussian approach / A reproduction of semiotic square",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=kilinctercan-kraussianapproach"
+  },
+  {
+   "author": "Hristina Meseldžija",
+   "title": "Beyond Representation: Drawing Literacy in Architectural Education, the Case of University of Belgrade, Faculty of Architecture",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=meseldzija-drawing-literacy-bricolage"
+  },
+  {
+   "author": "Hristina Meseldžija",
+   "title": "Beyond Representation: Drawing Literacy in Architectural Practice",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=meseldzija-beyond-representation-drawing-literacy"
+  },
+  {
+   "author": "Tommaso Morawski; Tanja Michalsky",
+   "title": "The Mediality of Mapping: Transmedial Approaches to Space and Cartographic Imagination",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=mediality-mapping-transmedial"
+  },
+  {
+   "author": "William J. Mitchell",
+   "title": "The Logic of Architecture: Design, Computation, and Cognition",
+   "year": "1990",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=mitchell-computational-representation"
+  },
+  {
+   "author": "China Miéville",
+   "title": "Embassytown",
+   "year": "2011",
+   "section": "scifi",
+   "href": "/books/32-embassytown/"
+  },
+  {
+   "author": "China Miéville",
+   "title": "The City and the City",
+   "year": "2009",
+   "section": "scifi",
+   "href": "/books/31-the-city-and-the-city/"
+  },
+  {
+   "author": "China Miéville",
+   "title": "The Last Days of New Paris",
+   "year": "2016",
+   "section": "scifi",
+   "href": "/books/114-the-last-days-of-new-paris/"
+  },
+  {
+   "author": "China Miéville",
+   "title": "Three Moments of an Explosion",
+   "year": "2015",
+   "section": "scifi",
+   "href": "/books/115-three-moments-of-an-explosion/"
+  },
+  {
+   "author": "Mohammad Hossein Moezzi",
+   "title": "Questions of Seeing, Imagining, and Touching",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=moezzi-questions-of-seeing-imagining-touching"
+  },
+  {
+   "author": "José Carlos López Cervantes; Cintya Eva Sánchez Morales",
+   "title": "Design in the Age of Predictive Architecture: From Digital Models to Parametric Code to Latent Space",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=cervantesmorales-predictive-architecture-plausibility-gap"
+  },
+  {
+   "author": "Richard K. Morgan",
+   "title": "Altered Carbon",
+   "year": "2002",
+   "section": "scifi",
+   "href": "/books/01-altered-carbon/"
+  },
+  {
+   "author": "Richard K. Morgan",
+   "title": "Broken Angels",
+   "year": "2003",
+   "section": "scifi",
+   "href": "/books/13-broken-angels/"
+  },
+  {
+   "author": "Richard K. Morgan",
+   "title": "Market Forces",
+   "year": "2004",
+   "section": "scifi",
+   "href": "/books/121-market-forces/"
+  },
+  {
+   "author": "Richard K. Morgan",
+   "title": "Thirteen",
+   "year": "2007",
+   "section": "scifi",
+   "href": "/books/122-thirteen/"
+  },
+  {
+   "author": "Richard K. Morgan",
+   "title": "Woken Furies",
+   "year": "2005",
+   "section": "scifi",
+   "href": "/books/14-woke-furies/"
+  },
+  {
+   "author": "Mustapha El Moussaoui",
+   "title": "Architecture and AI: Controlling the Hallucination",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=elmoussaoui-architecture-ai-controlling-hallucination"
+  },
+  {
+   "author": "Tamsyn Muir",
+   "title": "Gideon the Ninth",
+   "year": "2019",
+   "section": "scifi",
+   "href": "/books/68-gideon-the-ninth/"
+  },
+  {
+   "author": "Shaun Murray",
+   "title": "Ineffaceable illumination: Changing the way we see architecture",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=murray-ineffaceable-illumination-drawing-duration"
+  },
+  {
+   "author": "Luis Moreira Pinto; Joana Nascimento",
+   "title": "Perception and Creativity Symbiosis: The Evolution of Architectural Representation from Hand-Drawing to VR",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=moreirapintonascimento-hand-drawing-to-vr-perception"
+  },
+  {
+   "author": "Emil Nørager Kruse; Thomas Theis Nielsen; Maja de Neergaard",
+   "title": "From epistemic promises to real world practices: the ongoing becoming of 3D models and urban digital twins in municipal planning",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=kruse-urban-digital-twins-promise-practice"
+  },
+  {
+   "author": "Neil Leach, Wanyu He, Daniel Bolojan, Theodoros Galanos",
+   "title": "The AI Design Revolution: From Representation to Agentic Architecture",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=leach-ai-design-revolution"
+  },
+  {
+   "author": "Nnedi Okorafor",
+   "title": "Binti",
+   "year": "2015",
+   "section": "scifi",
+   "href": "/books/67-binti/"
+  },
+  {
+   "author": "Marie-Madeleine Ozdoba",
+   "title": "Ecologies, Performances, Powers: Questioning the Image of Architecture through Visual Studies",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=ozdoba-image-ecology-performance-power"
+  },
+  {
+   "author": "J.P. Paans",
+   "title": "Opening Up the Space of Drawing: Lines and the Locus of Creation in Architectural Design",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=paans-drawing-lines-locus-of-creation"
+  },
+  {
+   "author": "Juhani Pallasmaa",
+   "title": "The Eyes of the Skin: Architecture and the Senses",
+   "year": "1996",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=pallasmaa-eyes-of-the-skin-sensory-representation"
+  },
+  {
+   "author": "Sandro Parrinello",
+   "title": "Under the Mountain's Shadow. On the Drift of Meaning in Contemporary Visual Hypertrophy",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=parrinello-visual-hypertrophy-trace-designation"
+  },
+  {
+   "author": "Loris Rossi; Valerio Perna; Laura Pedata",
+   "title": "Creative constants in architectural education: augmenting the use of keywords through innovative practices",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=rossipernapedata-creative-constants-keyword-pedagogy"
+  },
+  {
+   "author": "Giulia Pellegri",
+   "title": "Drawing and the Architecture of the New Humanism: Proportion, Representation, and Hybrid Technologies",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=pellegri-drawing-new-humanism-proportion"
+  },
+  {
+   "author": "Alberto Pérez-Gómez; Louise Pelletier",
+   "title": "Architectural Representation and the Perspective Hinge",
+   "year": "1997",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=perezgomezpelletier-perspective-hinge"
+  },
+  {
+   "author": "Dorian Wiszniewski; Christopher Pierce",
+   "title": "Re-appropriating Representation",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=wiszniewskipierce-reappropriating-representation"
+  },
+  {
+   "author": "Marge Piercy",
+   "title": "Woman on the Edge of Time",
+   "year": "1976",
+   "section": "scifi",
+   "href": "/books/89-woman-on-the-edge-of-time/"
+  },
+  {
+   "author": "Luka Piškorec",
+   "title": "CRAFT BOT: Physical Prototyping Through Large Language Models",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=pi-korec-craft-bot-llm-prototyping"
+  },
+  {
+   "author": "Richard Powers",
+   "title": "The Overstory",
+   "year": "2018",
+   "section": "scifi",
+   "href": "/books/75-the-overstory/"
+  },
+  {
+   "author": "Franco Purini",
+   "title": "The Architecture of Drawing (A+BE special issue: Franco Purini)",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=purini-architecture-of-drawing"
+  },
+  {
+   "author": "Borja Jaume Pérez",
+   "title": "XR Drawing: Immersive Experiences, Performativity, and Extended Corporeality",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=perez-xr-drawing-extended-corporeality"
+  },
+  {
+   "author": "Chen Qiufan",
+   "title": "Waste Tide",
+   "year": "2014 (English translation 2020, translated by Ken Liu)",
+   "section": "scifi",
+   "href": "/books/86-waste-tide/"
+  },
+  {
+   "author": "Hannu Rajaniemi",
+   "title": "The Quantum Thief",
+   "year": "2010",
+   "section": "scifi",
+   "href": "/books/03-quantum-thief/"
+  },
+  {
+   "author": "Ramona Quattrini, Paolo Pieruccini, Mirco D’Alessio, Paolo Clini",
+   "title": "From Treatise’s Geometry to an AI-Driven Procedural Framework for Architectural Design",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=quattrini-treatise-geometry-ai-shape-grammars"
+  },
+  {
+   "author": "Manuel Ramos-Martin",
+   "title": "BIM-based graphic instruction: Implications for its integration into architectural drawing education",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=ramosmartin-bim-graphic-instruction"
+  },
+  {
+   "author": "William Rankin",
+   "title": "Radical Cartography: How Changing Our Maps Can Change Our World",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=rankin-radical-cartography"
+  },
+  {
+   "author": "Jung Yun Chi (Zotero) / 'Nan Chi' per CrossRef record",
+   "title": "AN OUTLINE OF THE EVOLUTION OF PNEUMATIC STRUCTURES",
+   "year": "2018",
+   "section": "refs",
+   "href": "/refs/?open=an-outline-of-the-evolution-of-pneumatic-structures"
+  },
+  {
+   "author": "Alastair Reynolds",
+   "title": "Chasm City",
+   "year": "2001",
+   "section": "scifi",
+   "href": "/books/61-chasm-city/"
+  },
+  {
+   "author": "Alastair Reynolds",
+   "title": "Revelation Space",
+   "year": "2000",
+   "section": "scifi",
+   "href": "/books/78-revelation-space/"
+  },
+  {
+   "author": "Rivers Solomon (with Daveed Diggs, William Hutson, Jonathan Snipes)",
+   "title": "The Deep",
+   "year": "2019",
+   "section": "scifi",
+   "href": "/books/66-the-deep/"
+  },
+  {
+   "author": "Kim Stanley Robinson",
+   "title": "2312",
+   "year": "2012",
+   "section": "scifi",
+   "href": "/books/59-2312/"
+  },
+  {
+   "author": "Kim Stanley Robinson",
+   "title": "Aurora",
+   "year": "2015",
+   "section": "scifi",
+   "href": "/books/63-aurora/"
+  },
+  {
+   "author": "Kim Stanley Robinson",
+   "title": "The Ministry for the Future",
+   "year": "2020",
+   "section": "scifi",
+   "href": "/books/62-ministry-for-the-future/"
+  },
+  {
+   "author": "Sanja Rodeš",
+   "title": "Architecture and the Image at the Turn of the 21st Century: After Visibility",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=rodes-architecture-image-after-visibility"
+  },
+  {
+   "author": "Roose, Eric",
+   "title": "The Architectural Representation of Islam: Muslim-Commissioned Mosque Design in the Netherlands",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=roose-architectural-representation-of-islam"
+  },
+  {
+   "author": "Ewa Roztocka",
+   "title": "Would You Like to Supersede Your Building?: On Digital Archiving and Architectural Obsolescence",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=roztocka-digital-archiving-obsolescence"
+  },
+  {
+   "author": "Matt Ruff",
+   "title": "Lovecraft Country",
+   "year": "2016",
+   "section": "scifi",
+   "href": "/books/116-lovecraft-country/"
+  },
+  {
+   "author": "David Salomon",
+   "title": "Cornell University Experimental Cultures: On the ‘‘End’’ of the Design Thesis and the Rise of the Research Studio",
+   "year": "2011",
+   "section": "refs",
+   "href": "/design-research/?open=cornell-university-experimental-cultures-on-the-end-of-the-design-thesis-and-the"
+  },
+  {
+   "author": "Rafael Sousa Santos",
+   "title": "Traces of gestures: The resources of freehand drawing in architectural design teaching",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=sousasantos-traces-of-gestures"
+  },
+  {
+   "author": "Chris Sawyer",
+   "title": "Recursive Protocols: Specification Practice and Architectural Legibility",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=sawyer-recursive-protocols-specification-legibility"
+  },
+  {
+   "author": "Marc Schoonderbeek",
+   "title": "Mapping and Its Projective Multi-Dimensionality",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=schoonderbeek-mapping-projective-dimensionality"
+  },
+  {
+   "author": "Jakub Krukar; Carl Schultz",
+   "title": "Ecological Validity of Architectural Cognition: A Framework (EVAC)",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=krukarschultz-evac-ecological-validity-framework"
+  },
+  {
+   "author": "Patrik Schumacher",
+   "title": "Parametricism as Representational Paradigm (2011–2017)",
+   "year": "2011",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=schumacher-parametricism-representation"
+  },
+  {
+   "author": "Alberto Sdegno",
+   "title": "Architectural Design Between Reality and Idealism: Palladio and Canaletto",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=sdegno-palladio-canaletto-reality-idealism"
+  },
+  {
+   "author": "Myengsoo Seo",
+   "title": "The Appearance of New Architectural Representation in Korean Modern Architecture in the Late 19th and Early 20th Centuries",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=seo-korean-modern-representation"
+  },
+  {
+   "author": "João B. Menezes de Sequeira",
+   "title": "Diagrammatic Thinking in Architecture, Criticism, Form and Culture",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=diagrammatic-thinking-eisenman-deleuze"
+  },
+  {
+   "author": "Sergei Gepshtein, Jeff Malpas",
+   "title": "Horizons and Thresholds: Boundary and Representation in Architecture and Science",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=gepshtein-malpas-horizons-thresholds"
+  },
+  {
+   "author": "Eun Joo Park; Eunki Kang; Yoon-jeong Shin",
+   "title": "From concepts to forms: Representation techniques for enhancing creativity in Architectural Design Education",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=parkkangshin-concepts-to-forms-creativity-scaffold"
+  },
+  {
+   "author": "Dan Simmons",
+   "title": "Endymion",
+   "year": "1996",
+   "section": "scifi",
+   "href": "/books/123-endymion/"
+  },
+  {
+   "author": "Dan Simmons",
+   "title": "Hyperion",
+   "year": "1989",
+   "section": "scifi",
+   "href": "/books/70-hyperion/"
+  },
+  {
+   "author": "Dan Simmons",
+   "title": "The Fall of Hyperion",
+   "year": "1989",
+   "section": "scifi",
+   "href": "/books/49-fall-of-hyperion/"
+  },
+  {
+   "author": "Dan Simmons",
+   "title": "The Rise of Endymion",
+   "year": "1997",
+   "section": "scifi",
+   "href": "/books/124-rise-of-endymion/"
+  },
+  {
+   "author": "Joan Slonczewski",
+   "title": "Brain Plague",
+   "year": "2000",
+   "section": "scifi",
+   "href": "/books/112-brain-plague/"
+  },
+  {
+   "author": "Roberta Spallone",
+   "title": "Design drawing and representation science in 16th to 17th C. architectural treatises",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=spallone-treatises-design-drawing-representation-science"
+  },
+  {
+   "author": "Olaf Stapledon",
+   "title": "Last and First Men",
+   "year": "1930",
+   "section": "scifi",
+   "href": "/blog/skyfi-november-2019-last-and-first-men-star-maker-stories-of-love/"
+  },
+  {
+   "author": "Olaf Stapledon",
+   "title": "Sirius",
+   "year": "1944",
+   "section": "scifi",
+   "href": "/books/25-sirius/"
+  },
+  {
+   "author": "Olaf Stapledon",
+   "title": "Star Maker",
+   "year": "1937",
+   "section": "scifi",
+   "href": "/blog/skyfi-november-2019-last-and-first-men-star-maker-stories-of-love/"
+  },
+  {
+   "author": "Neal Stephenson",
+   "title": "Cryptonomicon",
+   "year": "1999",
+   "section": "scifi",
+   "href": "/books/19-cryptonomicon/"
+  },
+  {
+   "author": "Neal Stephenson",
+   "title": "Reamde",
+   "year": "2011",
+   "section": "scifi",
+   "href": "/books/106-reamde/"
+  },
+  {
+   "author": "Neal Stephenson",
+   "title": "Seveneves",
+   "year": "2015",
+   "section": "scifi",
+   "href": "/books/20-seveneves/"
+  },
+  {
+   "author": "Neal Stephenson",
+   "title": "Snow Crash",
+   "year": "1992",
+   "section": "scifi",
+   "href": "/books/07-snow-crash/"
+  },
+  {
+   "author": "Neal Stephenson",
+   "title": "Termination Shock",
+   "year": "2021",
+   "section": "scifi",
+   "href": "/books/65-termination-shock/"
+  },
+  {
+   "author": "Neal Stephenson",
+   "title": "The Diamond Age",
+   "year": "1995",
+   "section": "scifi",
+   "href": "/books/08-diamond-age/"
+  },
+  {
+   "author": "George Stiny",
+   "title": "Introduction to shape and shape grammars",
+   "year": "1980",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=stiny-introduction-shape-grammars"
+  },
+  {
+   "author": "Andrew Storr",
+   "title": "The Map Room: A New History of the World in Extraordinary Maps",
+   "year": "2015",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=storr-map-room"
+  },
+  {
+   "author": "Charles Stross",
+   "title": "Halting State",
+   "year": "2007",
+   "section": "scifi",
+   "href": "/books/107-halting-state/"
+  },
+  {
+   "author": "Synne Tollerud Bull, Dragan Miletic",
+   "title": "Proxistant Vision: Motion, Navigation, Scale",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=bull-miletic-proxistant-vision"
+  },
+  {
+   "author": "Başak Sönmez",
+   "title": "Rethinking the Limits of Representation Concept in Architecture",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=sonmez-limits-of-representation-concept"
+  },
+  {
+   "author": "Melek Kılınç; Ahmet Tercan",
+   "title": "Representing the Field of Architectural Representation: A Kraussian Approach / A Reproduction of Semiotic Square",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=kilinc-tercan-kraussian-approach"
+  },
+  {
+   "author": "Bernard Tschumi",
+   "title": "Operative Drawing",
+   "year": "2001",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=tschumi-operative-drawing"
+  },
+  {
+   "author": "Edward Tufte",
+   "title": "Escaping Flatland",
+   "year": "1990",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=tufte-escaping-flatland"
+  },
+  {
+   "author": "Simon Twose",
+   "title": "Co-creation in Sketching Space",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=twose-co-creation-sketching-expanded-drawing"
+  },
+  {
+   "author": "Alper Gülle; Belkıs Uluoğlu",
+   "title": "Designing with Medium: Exploring the Agency of Representational Media in Architectural Design",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=gulleuluoglu-designing-with-medium"
+  },
+  {
+   "author": "Leonardo Baglioni; Michele Calvano; Graziano Mario Valenti",
+   "title": "Visible Logic: Algorithmic Drawing and the Construction of Form",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=baglionicalvanovalenti-visible-logic-algorithmic-drawing"
+  },
+  {
+   "author": "Jack Vance",
+   "title": "The Dying Earth",
+   "year": "1950",
+   "section": "scifi",
+   "href": "/books/87-the-dying-earth/"
+  },
+  {
+   "author": "Jeff VanderMeer",
+   "title": "Acceptance",
+   "year": "2014",
+   "section": "scifi",
+   "href": "/books/54-acceptance/"
+  },
+  {
+   "author": "Jeff VanderMeer",
+   "title": "Annihilation",
+   "year": "2014",
+   "section": "scifi",
+   "href": "/books/52-annihilation/"
+  },
+  {
+   "author": "Jeff VanderMeer",
+   "title": "Authority",
+   "year": "2014",
+   "section": "scifi",
+   "href": "/books/53-authority/"
+  },
+  {
+   "author": "Theodora Vardouli",
+   "title": "'Graph Vision: Digital Architecture''s Skeletons'",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=vardouli-graph-vision-digital-skeletons"
+  },
+  {
+   "author": "Theodora Vardouli",
+   "title": "Graph Vision: Digital Architecture's Skeletons",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=vardouli-graph-vision"
+  },
+  {
+   "author": "Michelle JaJa Chang (afterword Jesús Vassallo)",
+   "title": "Also Known As: Uncovering Representational Frameworks in Architecture, Art, and Digital Media",
+   "year": "2024",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=chang-also-known-as-representational-frameworks"
+  },
+  {
+   "author": "Sheryl Tucker de Vazquez",
+   "title": "Black Hair as Architecture: Embodied Spatial Intelligence",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=tuckerdevazquez-black-hair-embodied-spatial-intelligence"
+  },
+  {
+   "author": "Dalibor Vesely",
+   "title": "Architecture in the Age of Divided Representation: The Question of Creativity in the Shadow of Production",
+   "year": "2004",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=vesely-divided-representation"
+  },
+  {
+   "author": "Erick Villagomez",
+   "title": "The visual politics of city building",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=villagomez-visual-politics-city-building"
+  },
+  {
+   "author": "Fernando Manuel Pedrero Alonso; Juan Luis Roquette Rodríguez-Villamil; Carlos Naya Villaverde",
+   "title": "Representación como mediación en arquitectura. Liturgias del proyecto, aggiornamento de la disciplina y comprensión espacial",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=pedrero-representation-as-mediation"
+  },
+  {
+   "author": "Vernor Vinge",
+   "title": "Rainbows End",
+   "year": "2006",
+   "section": "scifi",
+   "href": "/books/103-rainbows-end/"
+  },
+  {
+   "author": "Quentin Vogel",
+   "title": "From architectural projection to a cartography of relations: The meta-representation for transcribing the shifting nature of 20th-century buildings",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=vogel-meta-representation-cartography"
+  },
+  {
+   "author": "Gijs Wallis de Vries",
+   "title": "Città Pensile: Piranesi’s Elusive Concept of the Pensile City",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=wallisdevries-cittapensile-speculative-urban-scape"
+  },
+  {
+   "author": "Liselotte Vroman",
+   "title": "Drawing body, movement and space in architecture and dance",
+   "year": "2023",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=vroman-body-movement-space-drawing"
+  },
+  {
+   "author": "Peter Watts",
+   "title": "Blindsight",
+   "year": "2006",
+   "section": "scifi",
+   "href": "/books/02-blindsight/"
+  },
+  {
+   "author": "Peter Watts",
+   "title": "Echopraxia",
+   "year": "2014",
+   "section": "scifi",
+   "href": "/books/15-echopraxia/"
+  },
+  {
+   "author": "David Week",
+   "title": "Buildings Are Not Objects: Architecture as Networks of Flows",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=week-buildings-networks-of-flows"
+  },
+  {
+   "author": "Stephen Alexander Wischer",
+   "title": "Reclaiming Architectural Imagination through Material Artefacts and Storytelling",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=wischer-artefacts-storytelling-imagination"
+  },
+  {
+   "author": "Gene Wolfe",
+   "title": "The Book of the New Sun",
+   "year": "1980-1983",
+   "section": "scifi",
+   "href": "/books/85-book-of-the-new-sun/"
+  },
+  {
+   "author": "Leo Xian",
+   "title": "Re-appropriating Image/Xiang",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=xian-reappropriating-image-xiang"
+  },
+  {
+   "author": "Dinglei Wang; Yu Zhang; Qing Liu; Jici Xing",
+   "title": "From Measured Geometry to Editable BIM: A Representation-Centered Review of Existing-Building Scan-to-BIM Reconstruction",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=wang-scantobim-representation-review"
+  },
+  {
+   "author": "Adam Dayem; Arta Yazdanseta",
+   "title": "From the Eye to the Skin: Architectural Representation Beyond Vision",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=dayemyazdanseta-eye-to-skin-beyond-vision"
+  },
+  {
+   "author": "Xuanrun Yi",
+   "title": "Visualization as Dialogic Medium: Generative AI, Positional Repositioning, and the Apparatus of Architectural Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=yi-dialogic-visualization-apparatus"
+  },
+  {
+   "author": "Socrates Yiannoudes",
+   "title": "Shaping Architecture with Generative Artificial Intelligence: Deep Learning Models in Architectural Design Workflow",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=yiannoudes-genai-workflow-maturity"
+  },
+  {
+   "author": "Barış Mert Karasu; Adil Yirmibeş",
+   "title": "Real-time interaction of physical models and generative AI in the architectural design process (hybrid design studio experiments – HDS)",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=karasuyirmibes-realtime-hybrid-studio-loop"
+  },
+  {
+   "author": "Masataka Yoshikawa",
+   "title": "Drawing Through Erasure and Hybridization: Multiplatform Digital Workflows for Multidimensional Architectural Representation",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=yoshikawa-erasure-hybridization-multiplatform"
+  },
+  {
+   "author": "Michael Young",
+   "title": "Reality Modeled After Images: Architecture and Aesthetics after the Digital Image",
+   "year": "2021",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=young-reality-modeled-after-images"
+  },
+  {
+   "author": "Xiao-Yu Lin; Xing-Jie Zhu; Gang Yu",
+   "title": "Representing Architectural Design Knowledge from Architectural Discourse: A Human-AI Collaborative Approach to High-Density School Design",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=linzhuyu-design-discourse-knowledge-representation"
+  },
+  {
+   "author": "Roger Zelazny",
+   "title": "Lord of Light",
+   "year": "1967",
+   "section": "scifi",
+   "href": "/books/90-lord-of-light/"
+  },
+  {
+   "author": "Yue Lin; Bo Zhao",
+   "title": "Posthuman Cartography? Rethinking Artificial Intelligence, Cartographic Practices, and Reflexivity",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=posthuman-cartography-ai-reflexivity"
+  },
+  {
+   "author": "Giovanni Caffio; Maurizio Unali; Fabio Zollo",
+   "title": "An Educational Experience Between AI and Architectural Drawing",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=caffiounalizollo-semantic-model-ai-drawing-studio"
+  },
+  {
+   "author": "",
+   "title": "01-Bridge-Sources-Synthesis",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=bridge-sources-synthesis"
+  },
+  {
+   "author": "",
+   "title": "02-Parametric-BIM-Representation",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=parametric-bim-representation"
+  },
+  {
+   "author": "",
+   "title": "03-AI-Architectural-Representation",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=ai-architectural-representation"
+  },
+  {
+   "author": "",
+   "title": "04-Critical-Theory-Representation-Power",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=critical-theory-representation-power"
+  },
+  {
+   "author": "",
+   "title": "Alberti — De Pictura & Panofsky — Perspective as Symbolic Form",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=alberti-panofsky-projective-representation"
+  },
+  {
+   "author": "",
+   "title": "Architect-Representation",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=architect-representation"
+  },
+  {
+   "author": "",
+   "title": "Architectural-Representation-KB",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=architectural-representation-kb"
+  },
+  {
+   "author": "",
+   "title": "Chinese Architectural Representation — Yingzao Fashi, Liang Sicheng",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=chinese-architectural-representation"
+  },
+  {
+   "author": "",
+   "title": "Design's Make Believe",
+   "year": "2006",
+   "section": "refs",
+   "href": "/refs/?open=designs-make-believe"
+  },
+  {
+   "author": "",
+   "title": "Digital Design in Architecture",
+   "year": "2018",
+   "section": "refs",
+   "href": "/refs/?open=digital-design-in-architecture"
+  },
+  {
+   "author": "",
+   "title": "Digital Fabrication: Manufacturing Architecture in the Information Age",
+   "year": "2001",
+   "section": "refs",
+   "href": "/refs/?open=digital-fabrication-manufacturing-architecture-in-the-information-age"
+  },
+  {
+   "author": "",
+   "title": "Digital fabrications: architectural and material techniques",
+   "year": "2009",
+   "section": "refs",
+   "href": "/design-research/?open=digital-fabrications-architectural-and-material-techniques"
+  },
+  {
+   "author": "",
+   "title": "Eco Architecture",
+   "year": "2003",
+   "section": "refs",
+   "href": "/refs/?open=eco-architecture"
+  },
+  {
+   "author": "",
+   "title": "Eisenman Diagrammatic Thinking & Frampton Critical Regionalism",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=diagrammatic-critical-representation"
+  },
+  {
+   "author": "",
+   "title": "Exploring Transdisciplinary Approaches to STEM Teaching and Learning",
+   "year": "2022",
+   "section": "refs",
+   "href": "/design-research/?open=exploring-transdisciplinary-approaches-to-stem-teaching-and-learning"
+  },
+  {
+   "author": "",
+   "title": "FABRIC FORMWORK FOR CONCRETE STRUCTURES AND ARCHITECTURE",
+   "year": "2011",
+   "section": "refs",
+   "href": "/refs/?open=fabric-formwork-for-concrete-structures-and-architecture"
+  },
+  {
+   "author": "",
+   "title": "Francis Bacon: the logic of sensation",
+   "year": "2003",
+   "section": "refs",
+   "href": "/refs/?open=francis-bacon-the-logic-of-sensation"
+  },
+  {
+   "author": "",
+   "title": "Genius Loci: Towards a Phenomenology of Architecture",
+   "year": "1994",
+   "section": "refs",
+   "href": "/refs/?open=genius-loci-towards-a-phenomenology-of-architecture"
+  },
+  {
+   "author": "",
+   "title": "History and overview of fabric formwork: using fabrics for concrete casting",
+   "year": "",
+   "section": "refs",
+   "href": "/refs/?open=history-and-overview-of-fabric-formwork-using-fabrics-for-concrete-casting"
+  },
+  {
+   "author": "",
+   "title": "Islamic Geometry as Architectural Representation — Girih, Algorithmic Heritage",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=islamic-geometry-architectural-representation"
+  },
+  {
+   "author": "",
+   "title": "Linear Double Folded Stripes",
+   "year": "2015",
+   "section": "refs",
+   "href": "/refs/?open=linear-double-folded-stripes"
+  },
+  {
+   "author": "",
+   "title": "More with Less",
+   "year": "2016",
+   "section": "refs",
+   "href": "/refs/?open=more-with-less"
+  },
+  {
+   "author": "",
+   "title": "Natural Energy and Vernacular Architecture",
+   "year": "1973",
+   "section": "refs",
+   "href": "/refs/?open=natural-energy-and-vernacular-architecture"
+  },
+  {
+   "author": "",
+   "title": "Parametricism: A New Global Style for Architecture and Urban Design",
+   "year": "2008",
+   "section": "refs",
+   "href": "/refs/?open=parametricism-a-new-global-style-for-architecture-and-urban-design"
+  },
+  {
+   "author": "",
+   "title": "Performative Architecture: Beyond Instrumentality",
+   "year": "2007",
+   "section": "refs",
+   "href": "/refs/?open=performative-architecture-beyond-instrumentality"
+  },
+  {
+   "author": "",
+   "title": "Post-2019 Evolution of Architectural Representation Theory",
+   "year": "2019",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=post-2019-evolution"
+  },
+  {
+   "author": "",
+   "title": "Programming stiff inflatable shells from planar patterned fabrics",
+   "year": "2020",
+   "section": "refs",
+   "href": "/refs/?open=programming-stiff-inflatable-shells-from-planar-patterned-fabrics"
+  },
+  {
+   "author": "",
+   "title": "Purposeful Pursuits: Leveraging the Epistemic Practices of the Arts and Sciences",
+   "year": "2019",
+   "section": "refs",
+   "href": "/design-research/?open=purposeful-pursuits-leveraging-the-epistemic-practices-of-the-arts-and-sciences"
+  },
+  {
+   "author": "",
+   "title": "References — Zotero Bibliography",
+   "year": "",
+   "section": "refs",
+   "href": "/refs/?open=references-bibliography"
+  },
+  {
+   "author": "",
+   "title": "Research by Design in Architecture",
+   "year": "2007",
+   "section": "refs",
+   "href": "/design-research/?open=research-by-design-in-architecture"
+  },
+  {
+   "author": "",
+   "title": "Research in Art and Design",
+   "year": "1993",
+   "section": "refs",
+   "href": "/design-research/?open=research-in-art-and-design"
+  },
+  {
+   "author": "",
+   "title": "Research Methods for Architecture",
+   "year": "2000",
+   "section": "refs",
+   "href": "/design-research/?open=research-methods-for-architecture"
+  },
+  {
+   "author": "",
+   "title": "Reusable Inflatable Formwork for Complex Shape Concrete Shells",
+   "year": "2023",
+   "section": "refs",
+   "href": "/refs/?open=reusable-inflatable-formwork-for-complex-shape-concrete-shells"
+  },
+  {
+   "author": "",
+   "title": "Robotic Fabrication in Architecture, Art and Design",
+   "year": "2013",
+   "section": "refs",
+   "href": "/refs/?open=robotic-fabrication-in-architecture-art-and-design"
+  },
+  {
+   "author": "",
+   "title": "Shape Grammars and the Generative Specification of Painting and Sculpture",
+   "year": "1972",
+   "section": "refs",
+   "href": "/refs/?open=shape-grammars-and-the-generative-specification-of-painting-and-sculpture"
+  },
+  {
+   "author": "",
+   "title": "Shape: About Seeing and Drawing",
+   "year": "2006",
+   "section": "refs",
+   "href": "/design-research/?open=shape-about-seeing-and-drawing"
+  },
+  {
+   "author": "",
+   "title": "Speculative Everything",
+   "year": "2013",
+   "section": "refs",
+   "href": "/refs/?open=speculative-everything"
+  },
+  {
+   "author": "",
+   "title": "Stiny & Gips Shape Grammar + Mitchell Computational Architectural Representation",
+   "year": "",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=shape-grammar-computational-representation"
+  },
+  {
+   "author": "",
+   "title": "Sustainable Form-active Structures. A Design Research Methodology at Two Scales",
+   "year": "2022",
+   "section": "refs",
+   "href": "/design-research/?open=sustainable-form-active-structures-a-design-research-methodology-at-two-scales"
+  },
+  {
+   "author": "",
+   "title": "The Design Space Research Framework",
+   "year": "2008",
+   "section": "refs",
+   "href": "/design-research/?open=the-design-space-research-framework"
+  },
+  {
+   "author": "",
+   "title": "The Language of New Media",
+   "year": "2001",
+   "section": "refs",
+   "href": "/refs/?open=the-language-of-new-media"
+  },
+  {
+   "author": "",
+   "title": "The Logic of Architecture: Design, Computation, and Cognition",
+   "year": "1990",
+   "section": "refs",
+   "href": "/refs/?open=the-logic-of-architecture-design-computation-and-cognition"
+  },
+  {
+   "author": "",
+   "title": "the material evolution of flexible formworks",
+   "year": "2011",
+   "section": "refs",
+   "href": "/refs/?open=the-material-evolution-of-flexible-formworks"
+  },
+  {
+   "author": "",
+   "title": "The New Science of Architecture",
+   "year": "2006",
+   "section": "refs",
+   "href": "/refs/?open=the-new-science-of-architecture"
+  },
+  {
+   "author": "",
+   "title": "The Reflective Practitioner",
+   "year": "1983",
+   "section": "refs",
+   "href": "/refs/?open=the-reflective-practitioner"
+  },
+  {
+   "author": "",
+   "title": "The Robotic Turn in Architecture",
+   "year": "2017",
+   "section": "refs",
+   "href": "/refs/?open=the-robotic-turn-in-architecture"
+  },
+  {
+   "author": "",
+   "title": "The Shape of Design",
+   "year": "2012",
+   "section": "refs",
+   "href": "/refs/?open=the-shape-of-design"
+  },
+  {
+   "author": "",
+   "title": "The Transdisciplinary Moment(um)",
+   "year": "2013",
+   "section": "refs",
+   "href": "/refs/?open=the-transdisciplinary-momentum"
+  },
+  {
+   "author": "",
+   "title": "The Virtual Window",
+   "year": "1997",
+   "section": "refs",
+   "href": "/refs/?open=the-virtual-window"
+  },
+  {
+   "author": "",
+   "title": "Towards Force-aware Robot Collectives for On-site Construction",
+   "year": "2017",
+   "section": "refs",
+   "href": "/refs/?open=towards-force-aware-robot-collectives-for-on-site-construction"
+  },
+  {
+   "author": "",
+   "title": "Transdisciplinarity: A Review of Its Origins, Development, and Current Issues",
+   "year": "2014",
+   "section": "refs",
+   "href": "/refs/?open=transdisciplinarity-a-review-of-its-origins-development-and-current-issues"
+  },
+  {
+   "author": "Rada Čahtarević",
+   "title": "Extended Reality of Architecture: Beyond Photo-Reality of Architectural Representation and Visualization",
+   "year": "2025",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=cahtarevic-extended-reality-beyond-photorealism"
+  },
+  {
+   "author": "Krzysztof Janas; Ewa Widera; Magdalena Łukasiuk",
+   "title": "Between sketch and bim: freehand drawing and digital infrastructures in everyday architectural practices",
+   "year": "2026",
+   "section": "archrep",
+   "href": "/architecture-representation/?open=janaswideralukasiuk-sketch-and-bim-everyday-practice"
+  }
+ ]
+}

@@ -51,3 +51,5 @@ fetch('/assets/data/refs-v1.json').then(r=>r.json()).then(D=>{
  render();
 }).catch(()=>{document.getElementById('library').innerHTML='<div class="l">&gt;&nbsp; refs data unavailable</div>'});
 function setType(t){filterType=t;document.querySelectorAll('.tchip').forEach(c=>c.classList.toggle('on',c.dataset.t===t));render()}
+
+;(() => {const k=new URLSearchParams(location.search).get('open');if(k)setTimeout(()=>{try{toggle(k)}catch(e){}},400);})();

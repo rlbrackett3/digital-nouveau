@@ -1,0 +1,34 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+import pageCss from "../../assets/page.css?url";
+---
+<SiteLayout title="scifi :: library">
+	<link rel="stylesheet" href={pageCss} />
+	<main class="lib">
+><div class="wrap">
+<div id="zones">
+<div class="zone">
+ <div id="idx-view" style="display:none">
+  <div class="zone-title" id="idx-title"></div>
+  <div class="zone-sub"><a href="/scifi/">&lt; all books</a> · <a href="/skyfi-a-reading-list/">club history</a></div>
+  <div id="idx-grid"></div>
+ </div>
+ <div id="library"></div>
+</div>
+</div>
+<div id="man-view">
+<a onclick="back()">&lt; q &nbsp;close entry</a>
+<div id="man" style="margin-top:16px"></div>
+</div>
+</div>
+<div id="toast"></div>
+<div id="lightbox"><span class="lbclose" onclick="lbclose()">[x] esc</span>
+<img id="lbimg" src="" alt="edition cover">
+<div class="lbnav"><span onclick="lbstep(-1)">&lsaquo;</span><span onclick="lbstep(1)">&rsaquo;</span></div>
+<div id="lstrip" tabindex="0"></div>
+<div id="lbcnt"></div></div>
+
+	</main>
+	<script is:inline>window.PAGE='scifi';</script>
+	<script is:inline src="/assets/split-page.js"></script>
+</SiteLayout>

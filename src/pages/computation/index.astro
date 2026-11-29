@@ -1,0 +1,22 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+import pageCss from "../../assets/page.css?url";
+import kbCss from "../../assets/kb-lib.css?url";
+---
+<SiteLayout title="computation :: library">
+	<link rel="stylesheet" href={pageCss} />
+	<link rel="stylesheet" href={kbCss} />
+	<main class="lib">
+<div class="wrap">
+<div class="zone">
+	<div class="zone-title">COMPUTATION :: GRASSHOPPER + DESIGN TOOLS</div>
+	<div class="zone-sub"><span id="lib-count"></span> &nbsp; <a href="/books/">&lt; books</a></div>
+	<div style="margin:10px 0"><input id="comp-filter" placeholder="/ filter — title, tag, body" style="width:100%;background:#111;color:#ccc;border:1px solid #333;padding:6px 10px;font:inherit"></div>
+	<div id="groups" style="margin-bottom:12px"></div>
+	<div class="dim" style="font-size:.8em;margin-bottom:4px">small working corpus — DRA Lab computational-design notes, growing from the vault.</div>
+	<div id="library" style="margin-top:10px"></div>
+</div>
+</div>
+	</main>
+	<script is:inline src="/assets/computation-page.js"></script>
+</SiteLayout>

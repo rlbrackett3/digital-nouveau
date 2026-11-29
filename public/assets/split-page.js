@@ -115,7 +115,7 @@ document.addEventListener('click',e=>{const k=e.target.closest('.lk');if(k){cons
 /* keys */
 document.addEventListener('keydown',e=>{const lbOn=document.getElementById('lightbox').style.display==='flex';
  if(lbOn){if(e.key==='Escape')lbclose();if(e.key==='ArrowRight')lbstep(1);if(e.key==='ArrowLeft')lbstep(-1);if(e.key==='Home')lbjump(0);if(e.key==='End')lbjump(lbset.length-1);return}
- if(PAGE=='library'&&document.getElementById('man-view').style.display==='block'){
+ if((PAGE=='library'||PAGE=='scifi')&&document.getElementById('man-view').style.display==='block'){
   if(e.key==='q')back();
   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const i=PAGEDATA.BOOKS.findIndex(x=>x.key==curKey),d=e.key==='ArrowRight'?1:-1;show(PAGEDATA.BOOKS[(i+d+PAGEDATA.BOOKS.length)%PAGEDATA.BOOKS.length].key);window.scrollTo(0,0)}}});
 

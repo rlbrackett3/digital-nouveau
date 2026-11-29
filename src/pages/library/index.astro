@@ -1,34 +1,20 @@
 ---
 import SiteLayout from '../../components/SiteLayout.astro';
 import pageCss from "../../assets/page.css?url";
+import kbCss from "../../assets/kb-lib.css?url";
 ---
-<SiteLayout title="skyfi :: library">
+<SiteLayout title="library">
 	<link rel="stylesheet" href={pageCss} />
+	<link rel="stylesheet" href={kbCss} />
 	<main class="lib">
-><div class="wrap">
-<div id="zones">
+<div class="wrap">
 <div class="zone">
- <div id="idx-view" style="display:none">
-  <div class="zone-title" id="idx-title"></div>
-  <div class="zone-sub"><a href="/library/">&lt; all books</a></div>
-  <div id="idx-grid"></div>
- </div>
- <div id="library"></div>
+ <div class="zone-title">library :: all books</div>
+ <div class="zone-sub" id="lib-count"></div>
+ <div id="lib-filter"></div>
+ <div id="lib-list"></div>
 </div>
 </div>
-<div id="man-view">
-<a onclick="back()">&lt; q &nbsp;close entry</a>
-<div id="man" style="margin-top:16px"></div>
-</div>
-</div>
-<div id="toast"></div>
-<div id="lightbox"><span class="lbclose" onclick="lbclose()">[x] esc</span>
-<img id="lbimg" src="" alt="edition cover">
-<div class="lbnav"><span onclick="lbstep(-1)">&lsaquo;</span><span onclick="lbstep(1)">&rsaquo;</span></div>
-<div id="lstrip" tabindex="0"></div>
-<div id="lbcnt"></div></div>
-
 	</main>
-	<script is:inline>window.PAGE='library';</script>
-	<script is:inline src="/assets/split-page.js"></script>
+	<script is:inline src="/assets/library-all-page.js"></script>
 </SiteLayout>
