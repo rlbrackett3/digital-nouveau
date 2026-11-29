@@ -30,9 +30,11 @@ All cut to report mode per Rooks 2026-11-29 ("reduce exposition, factual reporti
 
 ## Next actions
 1. Rooks: title pass on the four posts.
-2. Deploy current build to live (forge pattern per skill digital-nouveau-blog-shipping), then verify live nav + post presence match staging.
-3. Push 52 commits if approved.
-4. SkyFi KB → site propagation: still blocked on Librarian vault build-out. Procedure when unblocked: regenerate `public/assets/data/skyfi-v9.json` (same schema as v8: BOOKS, LEFT, FAVS, SPIN, RADARL, RADARR, RM, intro; new books need cover URLs + tags/genres), harvest missing covers into `public/assets/covers-multi/` (batch-image-harvest pattern), bump `skyfi-v8`→`skyfi-v9` string in `public/assets/split-page.js`, build, header-audit, deploy, verify counts == vault.
+2. Deploy current build to live (forge pattern per skill digital-nouveau-blog-shipping), then verify live nav + post presence match staging. Deploy must start with a fresh `npm run build`.
+3. Push commits if approved (now 54 ahead).
+4. Librarian vault batches 01–06 verified done (b04 frozen-state: 30/30, lint PASS 191 books; 5 orphan-cover WARNs = manifest-vs-disk drift, rebuild manifest from disk). Commit her dirty tree as its own commit when Rooks directs.
+5. Phase B: Post Studio local editor — SPEC at `docs/post-studio-spec.md` (279bdae), awaiting Rooks approval. Phases B0 schema/gating → B1 editor MVP → B2 tailnet service → B3 hardening.
+6. SkyFi KB propagation: superseded — vault sync landed at skyfi-v10 (121 books, +438 edition covers, manifest rebuilt from disk; commit 14dd219). Ongoing loop per skill, not a pending task.
 
 ## Gotchas (carry forward)
 - Scoped CSS reset must be `main:where(.lib) :where(...)` — any class in the anchor beats layout classes like `.wrap{margin:0 auto}`.
