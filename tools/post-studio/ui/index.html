@@ -71,6 +71,8 @@ iframe{flex:1;width:100%;border:0;background:#fff}
         <button id="btn_back">← posts</button>
         <button id="btn_save" class="acc">save (Ctrl+S)</button>
         <button id="btn_pub" class="warn">publish</button>
+        <button id="btn_img">img ⇪</button>
+        <input type="file" id="file_img" accept="image/jpeg,image/png,image/gif,image/webp" multiple style="display:none">
         <button id="btn_popen">preview ↗</button>
         <label style="font-size:12px;color:var(--dim)"><input type="checkbox" id="f_draft"> draft</label>
         <span id="dirtyNote" style="font-size:11px;color:var(--red)"></span>
@@ -232,6 +234,7 @@ document.addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key==="s"){
 
 // ---- image paste / drop -> upload -> insert at cursor ----
 async function uploadFiles(files){
+  if(!CUR){say("open a post first");return;}
   for(const file of files){
     if(!/\.(jpe?g|png|gif|webp)$/i.test(file.name))continue;
     const b64=await new Promise(res=>{const r=new FileReader();r.onload=()=>res(r.result.split(",")[1]);r.readAsDataURL(file);});
@@ -247,6 +250,8 @@ async function uploadFiles(files){
 bodyEl.addEventListener("paste",e=>{const fs=[...e.clipboardData.files];if(fs.length){e.preventDefault();uploadFiles(fs);}});
 bodyEl.addEventListener("drop",e=>{const fs=[...e.dataTransfer.files];if(fs.length){e.preventDefault();uploadFiles(fs);}});
 bodyEl.addEventListener("dragover",e=>e.preventDefault());
+document.getElementById("btn_img").onclick=()=>document.getElementById("file_img").click();
+document.getElementById("file_img").addEventListener("change",e=>{if(e.target.files.length){uploadFiles([...e.target.files]);e.target.value="";}});
 
 async function newPost(){
   const title=prompt("post title");if(!title)return;
