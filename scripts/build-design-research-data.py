@@ -42,6 +42,7 @@ TITLE_TAG_RULES = [
     (r"representation",      "representation",       True),   # representation method vs. mere depiction
     (r"design thesis",       "design thesis",        False),
     (r"epistemic|epistemolog", "epistemology of design", True),
+    (r"reflective|speculative|transdisciplin", "design theory/method (recovered 2026-11-29)", True),
 ]
 
 # NOTE_WEAK_RULES: matched against note/abstract + bib text only. A hit keeps

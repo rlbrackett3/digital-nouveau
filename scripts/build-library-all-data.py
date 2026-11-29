@@ -10,6 +10,13 @@ PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = f"{PROJ}/public/assets/data"
 OUT = sys.argv[1] if len(sys.argv) > 1 else f"{DATA}/library-all-v1.json"
 
+def _latest(paths):
+    import re as _re
+    def n(f):
+        m = _re.search(r"-v(\d+)\.json$", f)
+        return int(m.group(1)) if m else 0
+    return sorted(paths, key=n)[-1] if paths else None
+
 def surname(a):
     a = (a or "").strip()
     if not a: return "zzz"
@@ -22,14 +29,15 @@ entries = []
 # design-research kept-keys decide where a refs entry deep-links
 dr_keys=set()
 try:
-    dr=json.load(open(f"{DATA}/design-research-v1.json"))
+    drs = _latest(glob.glob(f"{DATA}/design-research-v*.json"))
+    dr = json.load(open(drs)) if drs else {}
     de=dr.get("ENTRIES") or dr.get("entries") or dr.get("DESIGN_RESEARCH") or []
     dr_keys={e.get("key") for e in de if e.get("source")=="refs"}
 except FileNotFoundError:
     pass
 
 # --- skyfi books ---
-sky = sorted(glob.glob(f"{DATA}/skyfi-v*.json"))[-1]
+sky = _latest(glob.glob(f"{DATA}/skyfi-v*.json"))
 for b in json.load(open(sky)).get("BOOKS", []):
     entries.append({
         "author": b.get("author", ""), "title": b.get("title", ""),
@@ -58,7 +66,8 @@ except FileNotFoundError:
 
 # --- arch rep (built by build-archrep-data.py) ---
 try:
-    ar = json.load(open(f"{DATA}/archrep-v1.json"))
+    ars = _latest(glob.glob(f"{DATA}/archrep-v*.json"))
+    ar = json.load(open(ars)) if ars else {}
     for a in (ar.get("ARCHREP") or ar.get("entries", [])):
         au = a.get("authors") or ""
         if isinstance(au, list): au = "; ".join(au)

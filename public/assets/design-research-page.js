@@ -54,7 +54,7 @@ function setF(el,v){
  document.querySelectorAll('#'+el+' .tchip').forEach(c=>c.classList.toggle('on',c.dataset.t===v));
  render();
 }
-fetch('/assets/data/design-research-v1.json').then(r=>r.json()).then(D=>{
+fetch('/assets/data/design-research-v2.json').then(r=>r.json()).then(D=>{
  DR.ENTRIES=D.ENTRIES;DR.STATS=D.STATS||{};
  chips('srcs',[['all','all sources'],['refs','refs corpus'],['methodology-kb','methodology kb']]);
  chips('types',[['all',DR.STATS.refs_total?'all types':'all'],...new Set(DR.ENTRIES.map(e=>e.type).filter(Boolean))].map(([v,t])=>[v,TYPES[t]||t]));
