@@ -2,9 +2,12 @@
 // Legacy Wix URL compat: /post/<slug> -> /blog/<slug>
 // Static meta-refresh stub (no JS dependency) + canonical signal for search engines.
 import { getCollection } from 'astro:content';
+import { includeDraftsNow } from '../../utils/drafts';
 
 export async function getStaticPaths() {
-	const posts = await getCollection('blog');
+	const posts = (await getCollection('blog')).filter(
+		(post) => includeDraftsNow() || !post.data.draft
+	);
 	return posts.map((post) => ({
 		params: { slug: post.id },
 	}));

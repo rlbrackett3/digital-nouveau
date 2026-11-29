@@ -9,6 +9,8 @@ const blog = defineCollection({
     pubDate: z.coerce.date().default(new Date('2020-01-01')),
     categories: z.array(z.string()).default(['thinkings']),
     image: z.string().optional(),
+    images: z.array(z.string()).optional(),
+    draft: z.boolean().default(false),
     author: z.string().optional(),
     views: z.number().default(0),
     likes: z.number().default(0),

@@ -7,8 +7,9 @@ import remarkParse from 'remark-parse';
 import remarkRehype from 'remark-rehype';
 import rehypeStringify from 'rehype-stringify';
 import remarkGfm from 'remark-gfm';
+import { notDraft } from '@/utils/drafts';
 
-const posts = await getCollection('blog', () => true);
+const posts = (await getCollection('blog', () => true)).filter(notDraft);
 const sortedPosts = posts.sort((a, b) => {
 	const dateA = a.data.pubDate ? new Date(a.data.pubDate).getTime() : 0;
 	const dateB = b.data.pubDate ? new Date(b.data.pubDate).getTime() : 0;

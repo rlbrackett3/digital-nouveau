@@ -1,9 +1,10 @@
 ---
 // RecentPosts — square cards matching filtered feed grid format
 import { getCollection } from 'astro:content';
+import { notDraft } from '@/utils/drafts';
 
 const currentSlug = Astro.props.slug;
-const allPosts = await getCollection('blog');
+const allPosts = (await getCollection('blog')).filter(notDraft);
 
 // Sort by date descending, exclude current, take 3
 const recent = allPosts

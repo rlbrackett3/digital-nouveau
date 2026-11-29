@@ -2,8 +2,9 @@
 // Drawings gallery — shows only drawings with actual images
 import SiteLayout from '@/components/SiteLayout.astro';
 import { getCollection } from 'astro:content';
+import { notDraft } from '@/utils/drafts';
 
-const allPosts = await getCollection('blog', () => true);
+const allPosts = (await getCollection('blog', () => true)).filter(notDraft);
 
 // Filter to drawings with actual images
 const drawingPosts = allPosts

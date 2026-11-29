@@ -2,8 +2,9 @@
 // Category filter page — unified 3-column square card grid
 import SiteLayout from '@/components/SiteLayout.astro';
 import { getCollection } from 'astro:content';
+import { notDraft } from '@/utils/drafts';
 
-const allPosts = await getCollection('blog', () => true);
+const allPosts = (await getCollection('blog', () => true)).filter(notDraft);
 
 // Get all unique categories from posts
 const categorySet = new Set();
@@ -16,7 +17,7 @@ allPosts.forEach(post => {
 const categories = Array.from(categorySet);
 
 export async function getStaticPaths() {
-	const posts = await getCollection('blog', () => true);
+	const posts = (await getCollection('blog', () => true)).filter(notDraft);
 	const cats = new Set();
 	posts.forEach(p => { if (p.data.categories) p.data.categories.forEach(c => cats.add(c)); });
 	return Array.from(cats).map(cat => ({ params: { category: cat } }));
