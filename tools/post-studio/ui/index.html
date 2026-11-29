@@ -38,7 +38,15 @@ button.warn{color:var(--amber)}
 #preview .pbar{padding:6px 10px;border-bottom:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;gap:10px;background:var(--pan)}
 iframe{flex:1;width:100%;border:0;background:#fff}
 .empty{display:grid;place-items:center;height:100%;color:var(--dim)}
-@media(max-width:1100px){main{grid-template-columns:200px 1fr}#preview{display:none}}
+#btn_back,#btn_popen{display:none}
+@media(max-width:1100px){
+  main{grid-template-columns:1fr;grid-template-rows:1fr}
+  #preview,#edit{display:none}
+  body.m-open #list{display:none}
+  body.m-open #edit{display:flex}
+  #btn_back,#btn_popen{display:inline-block}
+  textarea#body{min-height:50vh}
+}
 </style>
 </head>
 <body>
@@ -60,8 +68,10 @@ iframe{flex:1;width:100%;border:0;background:#fff}
       </div>
       <div><label class="f">categories</label><div class="checks" id="f_cats"></div></div>
       <div class="row">
+        <button id="btn_back">← posts</button>
         <button id="btn_save" class="acc">save (Ctrl+S)</button>
         <button id="btn_pub" class="warn">publish</button>
+        <button id="btn_popen">preview ↗</button>
         <label style="font-size:12px;color:var(--dim)"><input type="checkbox" id="f_draft"> draft</label>
         <span id="dirtyNote" style="font-size:11px;color:var(--red)"></span>
       </div>
@@ -160,9 +170,12 @@ async function open(slug){
   bodyEl.value=p.content;
   fieldsFromDoc(p.content);
   document.getElementById("cur").textContent=slug;
+  if(window.matchMedia("(max-width:1100px)").matches)document.body.classList.add("m-open");
   refreshList();
   openPreview(false);
 }
+document.getElementById("btn_back").onclick=()=>document.body.classList.remove("m-open");
+document.getElementById("btn_popen").onclick=()=>{if(CUR)window.open("/blog/"+CUR+"/?cb="+Date.now(),"_blank");};
 function openPreview(force){
   if(!CUR)return;
   if(force)cbN++;
