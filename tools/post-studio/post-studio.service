@@ -1,0 +1,13 @@
+[Unit]
+Description=Post Studio — digitalnouveau blog editor (tools/post-studio)
+After=network.target
+
+[Service]
+WorkingDirectory=/root/user-files/projects/digital-nouveau/tools/post-studio
+ExecStart=/usr/bin/python3 -m uvicorn app:app --host 127.0.0.1 --port 4201
+Restart=always
+RestartSec=3
+Nice=5
+
+[Install]
+WantedBy=multi-user.target

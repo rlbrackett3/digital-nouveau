@@ -115,9 +115,9 @@ async function refreshList(){
   for(const p of d.posts){
     const div=document.createElement("div");
     div.className="item"+(CUR===p.slug?" sel":"");
-    div.innerHTML='<div class="t"><span class="badge '+(p.draft?"b-draft">draft":"b-pub">live")+'</span>'+
-      (p.dirty?'<span class="badge b-dirty">uncommitted</span>':"")+esc(p.title)+"</div>"+
-      '<div class="m">'+p.pubDate+" · "+p.slug+"</div>";
+    const badge=p.draft?'<span class="badge b-draft">draft</span>':'<span class="badge b-pub">live</span>';
+    const dirty=p.dirty?'<span class="badge b-dirty">uncommitted</span>':'';
+    div.innerHTML=`<div class="t">${badge}${dirty}${esc(p.title)}</div><div class="m">${p.pubDate} · ${esc(p.slug)}</div>`;
     div.onclick=()=>open(p.slug);
     el.appendChild(div);
   }
