@@ -32,6 +32,11 @@ textarea#body{flex:1;min-height:260px;font:13px/1.5 ui-monospace,Menlo,monospace
 .checks label{font-size:12px;color:var(--dim);cursor:pointer}
 .checks input{accent-color:var(--acc)}
 button{background:var(--pan2);border:1px solid var(--line);color:var(--ink);border-radius:5px;padding:6px 12px;font-size:13px;cursor:pointer}
+#toolbar button,#toolbar a{padding:5px 10px}
+details#fpanel{border:1px solid var(--line);border-radius:6px;background:var(--pan)}
+details#fpanel summary{cursor:pointer;padding:7px 10px;font-size:12px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;list-style:none;-webkit-user-select:none;user-select:none}
+details#fpanel summary::-webkit-details-marker{display:none}
+#fpanel>div{padding:0 8px 8px}
 button.acc{color:var(--acc);border-color:#1e4d43}
 button.warn{color:var(--amber)}
 #preview{min-height:0;display:flex;flex-direction:column}
@@ -60,24 +65,30 @@ a#btn_popen:link,a#btn_popen:visited,a#btn_popen:hover,a#btn_popen:active{backgr
   <nav id="list"><button class="newbtn" onclick="newPost()">+ new draft post</button><div id="items"></div></nav>
   <section id="edit">
     <div class="empty" id="edEmpty">pick a post or create one</div>
-    <div id="fields" style="display:none;flex-direction:column;gap:8px;flex:1;min-height:0">
-      <div><label class="f">title</label><input type="text" id="f_title"></div>
-      <div><label class="f">description</label><input type="text" id="f_desc"></div>
-      <div class="row">
-        <div style="flex:1"><label class="f">pubDate</label><input type="date" id="f_date"></div>
-        <div style="flex:1"><label class="f">hero image</label><input type="text" id="f_image"></div>
-      </div>
-      <div><label class="f">categories</label><div class="checks" id="f_cats"></div></div>
-      <div class="row">
-        <button id="btn_back">← posts</button>
-        <button id="btn_save" class="acc">save (Ctrl+S)</button>
+    <div id="fields" style="display:none;flex-direction:column;gap:6px;flex:1;min-height:0">
+      <div class="row" id="toolbar" style="gap:6px">
+        <button id="btn_back">←</button>
+        <button id="btn_save" class="acc">save</button>
         <button id="btn_pub" class="warn">publish</button>
         <button id="btn_img">img ⇪</button>
         <input type="file" id="file_img" accept="image/jpeg,image/png,image/gif,image/webp" multiple style="display:none">
         <a id="btn_popen" href="#" target="_blank" rel="noopener">preview ↗</a>
-        <label style="font-size:12px;color:var(--dim)"><input type="checkbox" id="f_draft"> draft</label>
         <span id="dirtyNote" style="font-size:11px;color:var(--red)"></span>
+        <button id="btn_fields" style="margin-left:auto">▾ fields</button>
       </div>
+      <details id="fpanel">
+        <summary id="fsummary">fields</summary>
+        <div style="display:flex;flex-direction:column;gap:6px;padding-top:6px">
+          <input type="text" id="f_title" placeholder="title">
+          <input type="text" id="f_desc" placeholder="description">
+          <div class="row" style="gap:6px">
+            <input type="date" id="f_date" style="flex:1">
+            <input type="text" id="f_image" placeholder="hero image path" style="flex:2">
+          </div>
+          <div class="checks" id="f_cats"></div>
+          <label style="font-size:12px;color:var(--dim)"><input type="checkbox" id="f_draft"> draft (hidden from feeds)</label>
+        </div>
+      </details>
       <textarea id="body" placeholder="markdown source — frontmatter + body; paste images here"></textarea>
     </div>
   </section>
@@ -174,11 +185,22 @@ async function open(slug){
   fieldsFromDoc(p.content);
   document.getElementById("cur").textContent=slug;
   document.getElementById("btn_popen").href="/blog/"+slug+"/?cb="+Date.now();
-  if(window.matchMedia("(max-width:1100px)").matches)document.body.classList.add("m-open");
+  if(window.matchMedia("(max-width:1100px)").matches){document.body.classList.add("m-open");fpanel.open=false;}
+  else fpanel.open=true;
+  syncSummary();
   refreshList();
   openPreview(false);
 }
 document.getElementById("btn_back").onclick=()=>document.body.classList.remove("m-open");
+const fpanel=document.getElementById("fpanel");
+function syncSummary(){
+  const cats=[...document.querySelectorAll("#f_cats input:checked")].map(c=>c.value).join("/");
+  const bits=[f_title.value||"(untitled)", f_date.value];
+  if(cats)bits.push(cats);
+  if(f_draft.checked)bits.push("DRAFT");
+  document.getElementById("fsummary").textContent=bits.join(" · ");
+}
+document.getElementById("btn_fields").onclick=()=>{fpanel.open=!fpanel.open;};
 function openPreview(force){
   if(!CUR)return;
   if(force)cbN++;
@@ -217,10 +239,10 @@ function pollBuild(){
 // ---- inputs ----
 function scheduleSave(){clearTimeout(saveT);saveT=setTimeout(()=>save(true,true),1800);}
 ["f_title","f_desc","f_date","f_image"].forEach(id=>{
-  document.getElementById(id).addEventListener("input",()=>{fieldsToDoc();scheduleSave();});
+  document.getElementById(id).addEventListener("input",()=>{fieldsToDoc();syncSummary();scheduleSave();});
 });
-document.querySelectorAll("#f_cats input").forEach(c=>c.addEventListener("change",()=>{fieldsToDoc();scheduleSave();}));
-f_draft.addEventListener("change",()=>{fieldsToDoc();scheduleSave();});
+document.querySelectorAll("#f_cats input").forEach(c=>c.addEventListener("change",()=>{fieldsToDoc();syncSummary();scheduleSave();}));
+f_draft.addEventListener("change",()=>{fieldsToDoc();syncSummary();scheduleSave();});
 bodyEl.addEventListener("input",scheduleSave);
 bodyEl.addEventListener("blur",()=>fieldsFromDoc(bodyEl.value));
 document.getElementById("btn_save").onclick=()=>save(true,false);
