@@ -1,9 +1,6 @@
 ---
 title: "Protoform POD Coagulations"
-description: "
-
-Attachment Strategy D-C v01
-"
+description: "Attachment Strategy D-C v01"
 pubDate: '2013-04-14'
 categories: ["design", "drawings"]
 image: "/images/dc9b92_36b51e0f35454026b60e62167cecd5b7~mv2.jpg"

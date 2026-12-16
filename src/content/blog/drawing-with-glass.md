@@ -1,9 +1,6 @@
 ---
 title: "Drawing With Glass"
-description: "
-
-nParticle form refraction
-"
+description: "nParticle form refraction"
 pubDate: '2014-01-04'
 categories: ["drawings"]
 image: "/images/dc9b92_172532d349c64494a146760bdadfd062~mv2.jpg"
