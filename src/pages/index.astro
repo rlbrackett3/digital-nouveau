@@ -29,6 +29,11 @@ const postsData = await Promise.all(sortedPosts.map(async (post) => {
 	bodyContent = bodyContent.replace(/(<img[^>]+src=")([^\/][^"]*?)(")/g, '$1/images/$2$3');
 	bodyContent = bodyContent.replace(/!\[([^\]]*)\]\(([^\/][^)]*?)\)/g, '![$1](/images/$2)');
 	const html = await processor.process(bodyContent);
+	// Feed cards are hidden by the batch loader until scrolled to, but <img> without
+	// loading="lazy" is fetched on page load regardless of visibility. Marking body
+	// images lazy collapses the initial transfer to what is actually on screen.
+	const contentHTML = String(html.value).replace(/<img\b([^>]*?)>/g, (m, attrs) =>
+		/\bloading=/.test(attrs) ? m : `<img${attrs} loading="lazy" decoding="async">`);
 	const dateStr = post.data.pubDate
 		? new Date(post.data.pubDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
 		: '';
@@ -42,7 +47,7 @@ const postsData = await Promise.all(sortedPosts.map(async (post) => {
 		views: (post.data.views as number) || 0,
 		likes: (post.data.likes as number) || 0,
 		comments: (post.data.comments as number) || 0,
-		contentHTML: String(html.value),
+		contentHTML,
 	};
 }));
 ---

@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node tools/postbuild-lazy.cjs",
     "build:preview": "INCLUDE_DRAFTS=1 astro build && python3 scripts/preview-cachebust.py",
     "preview": "astro preview",
     "astro": "astro"
