@@ -1,0 +1,80 @@
+{
+ "dc9b92_3742df22c79643ed9d0b7de1f55d49a8~mv2.gif": {
+  "factor": 2,
+  "framesBefore": 46,
+  "framesAfter": 23,
+  "durationSec": 4.6,
+  "bytesAfter": 1148158,
+  "ranAt": "2026-12-17",
+  "note": "seeded: thinned before the manifest existed"
+ },
+ "dc9b92_48ba661328ff494aab681cfbc2dc60b9~mv2.gif": {
+  "factor": 2,
+  "framesBefore": 80,
+  "framesAfter": 40,
+  "durationSec": 4.8,
+  "bytesAfter": 940279,
+  "ranAt": "2026-12-17",
+  "note": "seeded: thinned before the manifest existed"
+ },
+ "dc9b92_4c5f6231d256461da6f98d7ca774ea82~mv2.gif": {
+  "factor": 4,
+  "framesBefore": 100,
+  "framesAfter": 25,
+  "durationSec": 5,
+  "bytesAfter": 1522062,
+  "ranAt": "2026-12-17",
+  "note": "seeded: thinned before the manifest existed"
+ },
+ "dc9b92_8ba032fe7d6c4f22bef426f46fc4832d~mv2.gif": {
+  "factor": 2,
+  "framesBefore": 48,
+  "framesAfter": 24,
+  "durationSec": 2.4,
+  "bytesAfter": 1501495,
+  "ranAt": "2026-12-17",
+  "note": "seeded: thinned before the manifest existed"
+ },
+ "dc9b92_9cb8a0c678b149228396bee22b40b531~mv2.gif": {
+  "factor": 2,
+  "framesBefore": 42,
+  "framesAfter": 21,
+  "durationSec": 5.46,
+  "bytesAfter": 846317,
+  "ranAt": "2026-12-17",
+  "note": "seeded: thinned before the manifest existed"
+ },
+ "dc9b92_ccfd5760346c441c9c9ceef7144dfe56~mv2.gif": {
+  "factor": 4,
+  "framesBefore": 304,
+  "framesAfter": 76,
+  "durationSec": 21.28,
+  "bytesAfter": 1541313,
+  "ranAt": "2026-12-17",
+  "note": "seeded: thinned before the manifest existed"
+ },
+ "dc9b92_300c897f8e2a4147b6759aaca0060113~mv2.gif": {
+  "factor": 2,
+  "framesBefore": 61,
+  "framesAfter": 31,
+  "durationSec": 5.08,
+  "bytesAfter": 2408633,
+  "ranAt": "2026-12-17"
+ },
+ "dc9b92_57c8016eff654fd2bd131b3efcee9d9b~mv2.gif": {
+  "factor": 4,
+  "framesBefore": 214,
+  "framesAfter": 54,
+  "durationSec": 14.74,
+  "bytesAfter": 520797,
+  "ranAt": "2026-12-17"
+ },
+ "dc9b92_db884d27150145f7b48a523b42884147~mv2.gif": {
+  "factor": 2,
+  "framesBefore": 35,
+  "framesAfter": 18,
+  "durationSec": 2.8,
+  "bytesAfter": 957874,
+  "ranAt": "2026-12-17"
+ }
+}
