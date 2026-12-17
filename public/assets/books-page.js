@@ -38,7 +38,7 @@ function linksOf(cite){
 function detail(b){
  const files=b.covers;
  const cover=files.length
-  ? `<img src="/assets/covers-books/${encodeURIComponent(files[0].f)}" alt="${esc(b.title)} cover">`
+  ? `<img loading="lazy" decoding="async" src="/assets/covers-books/${encodeURIComponent(files[0].f)}" alt="${esc(b.title)} cover">`
    +`<div class="dim" style="margin-top:6px">${files[0].prov==='vault'?'vault-verified scan':'catalog harvest'}${files.length>1?' · +'+(files.length-1)+' edition(s)':''}</div>`
   : '<div class="bmiss tall"><span>no cover<br>librarian queued</span></div>';
  const meta=(h,v)=>v?`<div class="h">${h}</div><div class="l">&gt;&nbsp; ${v}</div>`:'';
