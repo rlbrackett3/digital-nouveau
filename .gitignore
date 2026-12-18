@@ -10,3 +10,9 @@ assets/
 !public/assets/**
 harvest-*.out
 harvest-*.done.json
+
+# never publish: local drafts, and build/editor junk
+drafts-local/
+__pycache__/
+*.pyc
+.DS_Store
